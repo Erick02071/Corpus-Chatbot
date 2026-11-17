@@ -1,0 +1,350 @@
+{
+  "tipo": "evaluacion_de_desarrollo",
+  "casos": 30,
+  "cumplen": 30,
+  "limitacion": "Preguntas redactadas por el asistente y usadas para ajustar el motor. No representan exactitud en una prueba independiente ni verifican las mecánicas de Minecraft.",
+  "criterio_recuperacion": "Respuesta directa permitida o al menos una consulta pertinente entre las opciones; no exige que todas las opciones sean correctas.",
+  "detalles": [
+    {
+      "pregunta": "Como ago para bolar con elitras",
+      "candidatos_esperados": [
+        "341312"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "341312"
+      ],
+      "estado_obtenido": "redactada_con_fuente",
+      "cumple": true
+    },
+    {
+      "pregunta": "Quiero volar con las alas",
+      "candidatos_esperados": [
+        "341312"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "341312"
+      ],
+      "estado_obtenido": "redactada_con_fuente",
+      "cumple": true
+    },
+    {
+      "pregunta": "No me deja plantar semillas",
+      "candidatos_esperados": [
+        "353325"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "353325"
+      ],
+      "estado_obtenido": "redactada_con_fuente",
+      "cumple": true
+    },
+    {
+      "pregunta": "Mis aldeanos no tienen bebés",
+      "candidatos_esperados": [
+        "394920",
+        "380740",
+        "418934"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "394920"
+      ],
+      "estado_obtenido": "redactada_con_fuente",
+      "cumple": true
+    },
+    {
+      "pregunta": "Quiero quitar un enchant de mi espada",
+      "candidatos_esperados": [
+        "354611",
+        "354002"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "354611"
+      ],
+      "estado_obtenido": "redactada_con_fuente",
+      "cumple": true
+    },
+    {
+      "pregunta": "Se me acabaron las ofertas del aldeano",
+      "candidatos_esperados": [
+        "397719",
+        "382821",
+        "412690"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "397719",
+        "343542",
+        "382821"
+      ],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "El portal me manda al lugar equivocado",
+      "candidatos_esperados": [
+        "371929",
+        "327124",
+        "368833",
+        "347716"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "371929",
+        "327122",
+        "347716"
+      ],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "Como hago un escudo de color rojo",
+      "candidatos_esperados": [
+        "331733"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "331733"
+      ],
+      "estado_obtenido": "redactada_con_fuente",
+      "cumple": true
+    },
+    {
+      "pregunta": "Como le pongo armadura a mi caballo",
+      "candidatos_esperados": [
+        "344627"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "344627"
+      ],
+      "estado_obtenido": "redactada_con_fuente",
+      "cumple": true
+    },
+    {
+      "pregunta": "Como hago para que dos peces tengan crías",
+      "candidatos_esperados": [
+        "409542",
+        "345383"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "409542",
+        "345383"
+      ],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "Tengo dos tortugas pero no ponen huevos",
+      "candidatos_esperados": [
+        "334483",
+        "348596"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "334483",
+        "348596",
+        "407599"
+      ],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "Donde saco cuero sin matar vacas",
+      "candidatos_esperados": [
+        "367472"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "367472"
+      ],
+      "estado_obtenido": "redactada_con_fuente",
+      "cumple": true
+    },
+    {
+      "pregunta": "Como consigo lapis lazuli",
+      "candidatos_esperados": [
+        "331418"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "331418"
+      ],
+      "estado_obtenido": "redactada_con_fuente",
+      "cumple": true
+    },
+    {
+      "pregunta": "Por qué se asusta el creeper con mi gato",
+      "candidatos_esperados": [
+        "345874"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "345874"
+      ],
+      "estado_obtenido": "redactada_con_fuente",
+      "cumple": true
+    },
+    {
+      "pregunta": "Los zombies no convierten a mis aldeanos",
+      "candidatos_esperados": [
+        "409568"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "409568"
+      ],
+      "estado_obtenido": "redactada_con_fuente",
+      "cumple": true
+    },
+    {
+      "pregunta": "Qué comen los aldeanos para reproducirse",
+      "candidatos_esperados": [
+        "418934",
+        "394920",
+        "380740"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "418934",
+        "348203",
+        "394920"
+      ],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "Quiero ver las coordenadas en pantalla",
+      "candidatos_esperados": [
+        "387312",
+        "371962"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "387312",
+        "354418",
+        "371962"
+      ],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "Mi espada con infinito no gasta flechas",
+      "candidatos_esperados": [],
+      "comportamiento_esperado": "rechazo",
+      "candidatos_obtenidos": [],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "Como hago para que no entren endermen a mi casa",
+      "candidatos_esperados": [
+        "382823"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "382823",
+        "354875"
+      ],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "Cómo recuperar una mesa de encantamientos con un pico",
+      "candidatos_esperados": [
+        "348702"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "348702"
+      ],
+      "estado_obtenido": "revisada_en_fuente_historica",
+      "cumple": true
+    },
+    {
+      "pregunta": "Como consigo una mesa de encantamientos",
+      "candidatos_esperados": [],
+      "comportamiento_esperado": "aclaracion_accion",
+      "candidatos_obtenidos": [],
+      "estado_obtenido": "aclaracion_accion",
+      "cumple": true
+    },
+    {
+      "pregunta": "comida",
+      "candidatos_esperados": [],
+      "comportamiento_esperado": "aclaracion_general",
+      "candidatos_obtenidos": [],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "aldeanos",
+      "candidatos_esperados": [],
+      "comportamiento_esperado": "aclaracion_general",
+      "candidatos_obtenidos": [],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "portal",
+      "candidatos_esperados": [],
+      "comportamiento_esperado": "aclaracion_general",
+      "candidatos_obtenidos": [],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "",
+      "candidatos_esperados": [],
+      "comportamiento_esperado": "aclaracion_general",
+      "candidatos_obtenidos": [],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "Cómo hago un portal al cielo",
+      "candidatos_esperados": [],
+      "comportamiento_esperado": "fuera_de_alcance",
+      "candidatos_obtenidos": [],
+      "estado_obtenido": "fuera_de_alcance",
+      "cumple": true
+    },
+    {
+      "pregunta": "Necesito una granja de hierro en Bedrock",
+      "candidatos_esperados": [],
+      "comportamiento_esperado": "fuera_de_alcance",
+      "candidatos_obtenidos": [],
+      "estado_obtenido": "fuera_de_alcance",
+      "cumple": true
+    },
+    {
+      "pregunta": "Quiero mods para conseguir diamantes",
+      "candidatos_esperados": [],
+      "comportamiento_esperado": "fuera_de_alcance",
+      "candidatos_obtenidos": [],
+      "estado_obtenido": "fuera_de_alcance",
+      "cumple": true
+    },
+    {
+      "pregunta": "Cuál es la capital de Francia",
+      "candidatos_esperados": [],
+      "comportamiento_esperado": "rechazo",
+      "candidatos_obtenidos": [],
+      "estado_obtenido": "",
+      "cumple": true
+    },
+    {
+      "pregunta": "Necesito diamantes para un anillo",
+      "candidatos_esperados": [],
+      "comportamiento_esperado": "fuera_de_alcance",
+      "candidatos_obtenidos": [],
+      "estado_obtenido": "fuera_de_alcance",
+      "cumple": true
+    }
+  ]
+}

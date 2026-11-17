@@ -1,0 +1,21 @@
+{
+  "total": 819,
+  "estados": {
+    "descartado": 466,
+    "aprobado": 353
+  },
+  "intenciones_aprobadas": {
+    "gestionar_granjas": 56,
+    "sobrevivir_combates": 97,
+    "comerciar_aldeanos": 23,
+    "fabricar_construir": 45,
+    "explorar_mundo": 42,
+    "encantar_equipo": 30,
+    "buscar_diamantes": 8,
+    "sobrevivir_nether": 21,
+    "hacer_portal_nether": 14,
+    "minar_recursos": 12,
+    "conseguir_comida": 5
+  },
+  "intenciones_corregidas": 99
+}

@@ -1,0 +1,18 @@
+{
+  "observaciones_resueltas": 26,
+  "descartadas_tras_contexto": 9,
+  "consultas_conservadas": 344,
+  "respuestas_redactadas": 344,
+  "respuestas_informativas_redactadas": 225,
+  "aclaraciones_redactadas": 119,
+  "respuestas_vacias": 0,
+  "estados_respuestas": {
+    "aclaracion_contextual": 114,
+    "redactada_con_fuente": 213,
+    "revisada_para_version": 5,
+    "revisada_en_fuente_historica": 6,
+    "borrador_con_fuente": 1,
+    "aclaracion_version": 4,
+    "aclaracion_sin_respaldo_suficiente": 1
+  }
+}

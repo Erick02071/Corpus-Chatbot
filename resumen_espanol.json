@@ -1,0 +1,10 @@
+{
+  "preguntas_traducidas": 353,
+  "estados": {
+    "traduccion_revisada": 327,
+    "requiere_contexto": 26
+  },
+  "duplicados_es_exactos_normalizados": 0,
+  "version_expresa_en_titulo": 29,
+  "respuestas_preparadas": 0
+}

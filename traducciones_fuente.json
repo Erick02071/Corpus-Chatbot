@@ -1,0 +1,2123 @@
+{
+  "sha256_corpus_aprobado": "532f247406521a6f9b9d0b8f06cd928cf0b125cdcce81fc4b70862f4456f8766",
+  "traducciones": [
+    {
+      "id_pregunta": "418934",
+      "utterance": "How do I multiply/breed villagers in Minecraft?",
+      "utterance_es": "¿Cómo reproduzco aldeanos en Minecraft?",
+      "palabras_clave_es": "aldeanos | reproducción"
+    },
+    {
+      "id_pregunta": "412714",
+      "utterance": "Do witches and evokers spawn in raids in Minecraft?",
+      "utterance_es": "¿Aparecen brujas y evocadores en las incursiones de Minecraft?",
+      "palabras_clave_es": "brujas | evocadores | incursiones"
+    },
+    {
+      "id_pregunta": "412690",
+      "utterance": "Why do some villagers permanently stop restocking even when their workstation is accessible?",
+      "utterance_es": "¿Por qué algunos aldeanos dejan de reponer sus ofertas aunque pueden acceder a su mesa de trabajo?",
+      "palabras_clave_es": "aldeanos | ofertas | reposición | mesa de trabajo"
+    },
+    {
+      "id_pregunta": "412689",
+      "utterance": "Why do lightning strikes sometimes bypass lightning rods and hit nearby blocks instead?",
+      "utterance_es": "¿Por qué los rayos a veces ignoran los pararrayos y golpean bloques cercanos?",
+      "palabras_clave_es": "rayos | pararrayos | bloques"
+    },
+    {
+      "id_pregunta": "412554",
+      "utterance": "Is Ender Dragon Egg the only item that can be gathered once per world?",
+      "utterance_es": "¿El huevo del dragón del End es el único objeto que se puede conseguir una sola vez por mundo?",
+      "palabras_clave_es": "huevo | dragón del End | objetos únicos"
+    },
+    {
+      "id_pregunta": "412538",
+      "utterance": "Can mobs spawn in my shelter?",
+      "utterance_es": "¿Pueden aparecer criaturas dentro de mi refugio?",
+      "palabras_clave_es": "aparición | criaturas | refugio"
+    },
+    {
+      "id_pregunta": "412532",
+      "utterance": "Can you spawn in water in Minecraft?",
+      "utterance_es": "¿Se puede aparecer dentro del agua en Minecraft?",
+      "palabras_clave_es": "aparición | agua"
+    },
+    {
+      "id_pregunta": "412434",
+      "utterance": "Minecraft effects show that a stronghold is near way",
+      "utterance_es": "¿Hay señales en Minecraft que indiquen que hay una fortaleza del End cerca?",
+      "palabras_clave_es": "señales | fortaleza del End | localización"
+    },
+    {
+      "id_pregunta": "412392",
+      "utterance": "How to stop hostiles from spawning?",
+      "utterance_es": "¿Cómo evito que aparezcan criaturas hostiles?",
+      "palabras_clave_es": "aparición | criaturas hostiles"
+    },
+    {
+      "id_pregunta": "412368",
+      "utterance": "Redstone distance limit",
+      "utterance_es": "¿Cuál es el límite de distancia de una señal de redstone?",
+      "palabras_clave_es": "redstone | señal | distancia"
+    },
+    {
+      "id_pregunta": "412358",
+      "utterance": "What is armour toughness?",
+      "utterance_es": "¿Qué es la dureza de la armadura?",
+      "palabras_clave_es": "armadura | dureza"
+    },
+    {
+      "id_pregunta": "412092",
+      "utterance": "Can wolves spawn in old chunks?",
+      "utterance_es": "¿Pueden aparecer lobos en chunks antiguos?",
+      "palabras_clave_es": "lobos | aparición | chunks"
+    },
+    {
+      "id_pregunta": "410592",
+      "utterance": "How do you stop water from going into your underwater base?",
+      "utterance_es": "¿Cómo evito que entre agua en mi base submarina?",
+      "palabras_clave_es": "agua | base submarina"
+    },
+    {
+      "id_pregunta": "409568",
+      "utterance": "Villager won't turn to zombie",
+      "utterance_es": "Mi aldeano no se convierte en zombi.",
+      "palabras_clave_es": "aldeano | conversión | zombi"
+    },
+    {
+      "id_pregunta": "409542",
+      "utterance": "Can I breed fish in Minecraft?",
+      "utterance_es": "¿Puedo reproducir peces en Minecraft?",
+      "palabras_clave_es": "reproducción | peces"
+    },
+    {
+      "id_pregunta": "409447",
+      "utterance": "Minecraft 1.0 Can't craft flint and steel",
+      "utterance_es": "No puedo fabricar un mechero en Minecraft 1.0.",
+      "palabras_clave_es": "fabricación | mechero | 1.0"
+    },
+    {
+      "id_pregunta": "409094",
+      "utterance": "Does the Unbreaking Enchantment affect how much exp is needed to fully repair equipment with the mending enchantment?",
+      "utterance_es": "¿Irrompibilidad cambia la experiencia necesaria para reparar por completo el equipo con Reparación?",
+      "palabras_clave_es": "Irrompibilidad | Reparación | experiencia"
+    },
+    {
+      "id_pregunta": "407956",
+      "utterance": "Do maps fill out while exploring underground?",
+      "utterance_es": "¿Los mapas se completan al explorar bajo tierra?",
+      "palabras_clave_es": "mapas | exploración | subsuelo"
+    },
+    {
+      "id_pregunta": "407599",
+      "utterance": "Remove turtle from chest boat without breaking the boat?",
+      "utterance_es": "¿Cómo saco una tortuga de una barca con cofre sin romper la barca?",
+      "palabras_clave_es": "tortuga | barca con cofre"
+    },
+    {
+      "id_pregunta": "406168",
+      "utterance": "Hopper minecart not picking items from the block above",
+      "utterance_es": "La vagoneta con tolva no recoge objetos del bloque que tiene encima.",
+      "palabras_clave_es": "vagoneta con tolva | objetos | recogida"
+    },
+    {
+      "id_pregunta": "405792",
+      "utterance": "Why do these Villagers and other mobs want to keep climbing a nearby mountain?",
+      "utterance_es": "¿Por qué estos aldeanos y otras criaturas intentan subir a una montaña cercana?",
+      "palabras_clave_es": "aldeanos | criaturas | comportamiento"
+    },
+    {
+      "id_pregunta": "405491",
+      "utterance": "Is the clay and gravel patch method to find diamonds patched in 1.20 minecraft?",
+      "utterance_es": "¿Dejó de funcionar el método de las manchas de arcilla y grava para encontrar diamantes en Minecraft 1.20?",
+      "palabras_clave_es": "diamantes | arcilla | grava | 1.20"
+    },
+    {
+      "id_pregunta": "404728",
+      "utterance": "How does player distance affect zombie reinforcement spawning in minecraft?",
+      "utterance_es": "¿Cómo afecta la distancia del jugador a la aparición de refuerzos de zombis?",
+      "palabras_clave_es": "zombis | refuerzos | distancia | aparición"
+    },
+    {
+      "id_pregunta": "404403",
+      "utterance": "What Minecraft biomes are hot, temperate, and cold?",
+      "utterance_es": "¿Qué biomas de Minecraft son cálidos, templados y fríos?",
+      "palabras_clave_es": "biomas | temperatura"
+    },
+    {
+      "id_pregunta": "403778",
+      "utterance": "How do I make pillagers to stop spawning?",
+      "utterance_es": "¿Cómo hago que dejen de aparecer saqueadores?",
+      "palabras_clave_es": "saqueadores | aparición"
+    },
+    {
+      "id_pregunta": "403774",
+      "utterance": "Can you hold right-click to place blocks in a line in Java Edition?",
+      "utterance_es": "¿Se puede mantener pulsado el clic derecho para colocar bloques en línea en Java Edition?",
+      "palabras_clave_es": "colocar bloques | clic derecho | Java Edition"
+    },
+    {
+      "id_pregunta": "403664",
+      "utterance": "Is there any way I can make villagers buy items from me?",
+      "utterance_es": "¿Hay alguna forma de conseguir que los aldeanos me compren objetos?",
+      "palabras_clave_es": "aldeanos | comprar | comercio"
+    },
+    {
+      "id_pregunta": "403515",
+      "utterance": "Can Creeper spawn on Netherrack in 1.20.1?",
+      "utterance_es": "¿Pueden aparecer creepers sobre netherrack en la versión 1.20.1?",
+      "palabras_clave_es": "creepers | netherrack | aparición | 1.20.1"
+    },
+    {
+      "id_pregunta": "403199",
+      "utterance": "Villager breeder not working, showing angry particles: 1.17.1",
+      "utterance_es": "Mi criadero de aldeanos no funciona y muestra partículas de enfado en la versión 1.17.1.",
+      "palabras_clave_es": "criadero | aldeanos | partículas | 1.17.1"
+    },
+    {
+      "id_pregunta": "403169",
+      "utterance": "Can you jump over a campfire with only 1 jump and take no damage?",
+      "utterance_es": "¿Puedo saltar una fogata de un solo salto sin recibir daño?",
+      "palabras_clave_es": "fogata | salto | daño"
+    },
+    {
+      "id_pregunta": "402990",
+      "utterance": "Mob Spawning/Despawning",
+      "utterance_es": "Aparición y desaparición de criaturas.",
+      "palabras_clave_es": "criaturas | aparición | desaparición"
+    },
+    {
+      "id_pregunta": "402437",
+      "utterance": "Why does my wheat die immediately upon maturing, even when water is nearby?",
+      "utterance_es": "¿Por qué mi trigo se destruye justo al madurar aunque tiene agua cerca?",
+      "palabras_clave_es": "trigo | maduración | agua"
+    },
+    {
+      "id_pregunta": "401801",
+      "utterance": "What is the chance of having a villager selling 3 mending books at once?",
+      "utterance_es": "¿Qué probabilidad hay de que un aldeano venda tres libros de Reparación a la vez?",
+      "palabras_clave_es": "aldeano | libros | Reparación | ofertas"
+    },
+    {
+      "id_pregunta": "400972",
+      "utterance": "Is it normal for 4 chickens to spawn from one egg?",
+      "utterance_es": "¿Es normal que salgan cuatro pollos de un solo huevo?",
+      "palabras_clave_es": "pollos | huevo | aparición"
+    },
+    {
+      "id_pregunta": "400718",
+      "utterance": "Odds of 9 diamonds from 8 ore with fortune 3?",
+      "utterance_es": "¿Qué probabilidad hay de obtener nueve diamantes de ocho menas con Fortuna III?",
+      "palabras_clave_es": "Fortuna III | diamantes | probabilidad"
+    },
+    {
+      "id_pregunta": "400430",
+      "utterance": "Are blocks in hand considered items?",
+      "utterance_es": "¿Los bloques que llevas en la mano se consideran objetos?",
+      "palabras_clave_es": "bloques | objetos | inventario"
+    },
+    {
+      "id_pregunta": "400113",
+      "utterance": "Skeleton killed by its own arrow achievement?",
+      "utterance_es": "¿Hay un logro por conseguir que un esqueleto muera por su propia flecha?",
+      "palabras_clave_es": "esqueleto | flecha | logro"
+    },
+    {
+      "id_pregunta": "400020",
+      "utterance": "Are there any blocks an enderman can hold but can't place",
+      "utterance_es": "¿Hay bloques que un enderman pueda recoger pero no colocar?",
+      "palabras_clave_es": "enderman | bloques | recoger | colocar"
+    },
+    {
+      "id_pregunta": "400008",
+      "utterance": "What is the fastest way to find an End City in The End dimension?",
+      "utterance_es": "¿Cuál es la forma más rápida de encontrar una ciudad del End?",
+      "palabras_clave_es": "ciudad del End | exploración"
+    },
+    {
+      "id_pregunta": "399601",
+      "utterance": "How do I enable bundles (crafting) in hardcore mode?",
+      "utterance_es": "¿Cómo habilito la fabricación de sacos en modo extremo?",
+      "palabras_clave_es": "sacos | fabricación | modo extremo"
+    },
+    {
+      "id_pregunta": "398676",
+      "utterance": "How often do enderman pick up/place blocks?",
+      "utterance_es": "¿Con qué frecuencia recogen y colocan bloques los endermen?",
+      "palabras_clave_es": "endermen | bloques | frecuencia"
+    },
+    {
+      "id_pregunta": "398507",
+      "utterance": "Can an enderman place blocks while in a boat?",
+      "utterance_es": "¿Puede un enderman colocar bloques mientras está en una barca?",
+      "palabras_clave_es": "enderman | bloques | barca"
+    },
+    {
+      "id_pregunta": "398489",
+      "utterance": "Will villagers die if there are more villagers than beds?",
+      "utterance_es": "¿Mueren los aldeanos si hay más aldeanos que camas?",
+      "palabras_clave_es": "aldeanos | camas | población"
+    },
+    {
+      "id_pregunta": "398379",
+      "utterance": "What loot tables have mending?",
+      "utterance_es": "¿En qué tablas de botín aparece Reparación?",
+      "palabras_clave_es": "Reparación | tablas de botín"
+    },
+    {
+      "id_pregunta": "397875",
+      "utterance": "Are all Minecraft maps the same?",
+      "utterance_es": "¿Todos los mapas de Minecraft son iguales?",
+      "palabras_clave_es": "mapas | diferencias"
+    },
+    {
+      "id_pregunta": "397719",
+      "utterance": "Why won't my villagers restock their trades?",
+      "utterance_es": "¿Por qué mis aldeanos no reponen sus ofertas?",
+      "palabras_clave_es": "aldeanos | ofertas | reposición"
+    },
+    {
+      "id_pregunta": "397522",
+      "utterance": "How do I find bastions?",
+      "utterance_es": "¿Cómo encuentro bastiones?",
+      "palabras_clave_es": "bastiones | localización | Nether"
+    },
+    {
+      "id_pregunta": "396614",
+      "utterance": "How do I get Pillager Patrols to spawn?",
+      "utterance_es": "¿Cómo consigo que aparezcan patrullas de saqueadores?",
+      "palabras_clave_es": "patrullas | saqueadores | aparición"
+    },
+    {
+      "id_pregunta": "396097",
+      "utterance": "Is this villager a nitwit?",
+      "utterance_es": "¿Este aldeano es un simplón?",
+      "palabras_clave_es": "aldeano | simplón | profesión"
+    },
+    {
+      "id_pregunta": "395971",
+      "utterance": "Shearing Multiple Sheep",
+      "utterance_es": "Esquilar varias ovejas.",
+      "palabras_clave_es": "esquilar | ovejas"
+    },
+    {
+      "id_pregunta": "395472",
+      "utterance": "Is it possible to mine 26 diamonds in 40 minutes or less?",
+      "utterance_es": "¿Es posible extraer 26 diamantes en 40 minutos o menos?",
+      "palabras_clave_es": "diamantes | minería | tiempo"
+    },
+    {
+      "id_pregunta": "395461",
+      "utterance": "Best strategy for conquering a Bastion Remnant with the items I have?",
+      "utterance_es": "¿Cuál es la mejor estrategia para conquistar un bastión con los objetos que tengo?",
+      "palabras_clave_es": "bastión | estrategia | equipo"
+    },
+    {
+      "id_pregunta": "395429",
+      "utterance": "Most likely way to find Nether wart if my Nether fortress doesn't have any?",
+      "utterance_es": "¿Cómo puedo encontrar verrugas del Nether si mi fortaleza no tiene ninguna?",
+      "palabras_clave_es": "verrugas del Nether | fortaleza | búsqueda"
+    },
+    {
+      "id_pregunta": "395408",
+      "utterance": "1st 3 Librarian slots are Mending Books?",
+      "utterance_es": "¿Las tres primeras ofertas del bibliotecario son libros de Reparación?",
+      "palabras_clave_es": "bibliotecario | ofertas | Reparación"
+    },
+    {
+      "id_pregunta": "395407",
+      "utterance": "Minecraft Nether ceiling - portals not linking",
+      "utterance_es": "Los portales del techo del Nether no se enlazan.",
+      "palabras_clave_es": "portales | techo del Nether | enlace"
+    },
+    {
+      "id_pregunta": "395209",
+      "utterance": "Is there any other simple way to prevent mob despawning other than using a nametag?",
+      "utterance_es": "¿Hay una forma sencilla de evitar que desaparezcan las criaturas sin usar una etiqueta?",
+      "palabras_clave_es": "criaturas | desaparición | etiqueta"
+    },
+    {
+      "id_pregunta": "395198",
+      "utterance": "Zombie villager stole my items",
+      "utterance_es": "Un aldeano zombi se llevó mis objetos.",
+      "palabras_clave_es": "aldeano zombi | objetos"
+    },
+    {
+      "id_pregunta": "395104",
+      "utterance": "What can mobs see through but can't shoot arrows through?",
+      "utterance_es": "¿A través de qué bloques pueden ver las criaturas pero no disparar flechas?",
+      "palabras_clave_es": "criaturas | visión | bloques | flechas"
+    },
+    {
+      "id_pregunta": "395018",
+      "utterance": "Best way to deal with building full of shulkers?",
+      "utterance_es": "¿Cuál es la mejor forma de enfrentarse a un edificio lleno de shulkers?",
+      "palabras_clave_es": "shulkers | combate | edificio"
+    },
+    {
+      "id_pregunta": "394982",
+      "utterance": "How far (distance) can Minecraft spiders jump?",
+      "utterance_es": "¿Qué distancia pueden saltar las arañas de Minecraft?",
+      "palabras_clave_es": "arañas | salto | distancia"
+    },
+    {
+      "id_pregunta": "394939",
+      "utterance": "Why did my Nether Portal spawn on the roof of the Nether?",
+      "utterance_es": "¿Por qué mi portal apareció sobre el techo del Nether?",
+      "palabras_clave_es": "portal | techo del Nether | generación"
+    },
+    {
+      "id_pregunta": "394920",
+      "utterance": "Why won't my villagers breed?",
+      "utterance_es": "¿Por qué mis aldeanos no se reproducen?",
+      "palabras_clave_es": "aldeanos | reproducción"
+    },
+    {
+      "id_pregunta": "394808",
+      "utterance": "What are the benefits of breaking your first nether portal?",
+      "utterance_es": "¿Qué ventajas tiene romper tu primer portal al Nether?",
+      "palabras_clave_es": "portal | Nether | romper"
+    },
+    {
+      "id_pregunta": "394708",
+      "utterance": "Any methods to obtain nether warts without natural generation?",
+      "utterance_es": "¿Hay formas de conseguir verrugas del Nether sin generación natural?",
+      "palabras_clave_es": "verrugas del Nether | obtención | generación natural"
+    },
+    {
+      "id_pregunta": "392553",
+      "utterance": "Without Haste, what Efficiency level does a Pickaxe need to insta-mine Stone?",
+      "utterance_es": "Sin Prisa, ¿qué nivel de Eficiencia necesita un pico para romper piedra al instante?",
+      "palabras_clave_es": "Eficiencia | Prisa | pico | piedra"
+    },
+    {
+      "id_pregunta": "392015",
+      "utterance": "Is it possible to drop a redstone torch so it powers something?",
+      "utterance_es": "¿Se puede soltar una antorcha de redstone para que active algo?",
+      "palabras_clave_es": "antorcha de redstone | objeto | activación"
+    },
+    {
+      "id_pregunta": "391731",
+      "utterance": "Do horses spawn in desert biomes?",
+      "utterance_es": "¿Aparecen caballos en los biomas de desierto?",
+      "palabras_clave_es": "caballos | desierto | biomas"
+    },
+    {
+      "id_pregunta": "391475",
+      "utterance": "Why won't slime spawn in my slime chunk in the ocean?",
+      "utterance_es": "¿Por qué no aparecen slimes en mi chunk de slimes en el océano?",
+      "palabras_clave_es": "slimes | chunk | océano | aparición"
+    },
+    {
+      "id_pregunta": "391287",
+      "utterance": "Under what conditions do Ender Pearls despawn?",
+      "utterance_es": "¿En qué condiciones desaparecen las perlas de ender?",
+      "palabras_clave_es": "perlas de ender | desaparición"
+    },
+    {
+      "id_pregunta": "391261",
+      "utterance": "Is it necessary to throw a Splash Potion of Weakness to cure a zombie villager?",
+      "utterance_es": "¿Hace falta lanzar una poción arrojadiza de Debilidad para curar a un aldeano zombi?",
+      "palabras_clave_es": "aldeano zombi | curación | poción | Debilidad"
+    },
+    {
+      "id_pregunta": "391203",
+      "utterance": "More specific details on Drowned spawning",
+      "utterance_es": "Necesito detalles más específicos sobre la aparición de ahogados.",
+      "palabras_clave_es": "ahogados | aparición"
+    },
+    {
+      "id_pregunta": "390990",
+      "utterance": "Can a zombie despawn with a item held or an Armour piece on their body within the Spawn Chunks",
+      "utterance_es": "¿Puede desaparecer un zombi que lleva un objeto o una pieza de armadura en los chunks de aparición?",
+      "palabras_clave_es": "zombi | desaparición | armadura | chunks de aparición"
+    },
+    {
+      "id_pregunta": "390975",
+      "utterance": "Can Villager Bed Assignments be Forced?",
+      "utterance_es": "¿Puedo obligar a cada aldeano a usar una cama concreta?",
+      "palabras_clave_es": "aldeanos | camas | asignación"
+    },
+    {
+      "id_pregunta": "390625",
+      "utterance": "Enchanting Netherite sword in 1.16",
+      "utterance_es": "Encantar una espada de netherita en la versión 1.16.",
+      "palabras_clave_es": "encantar | espada | netherita | 1.16"
+    },
+    {
+      "id_pregunta": "390246",
+      "utterance": "Why villager-farmer plants unrelated crops?",
+      "utterance_es": "¿Por qué el aldeano granjero planta cultivos distintos de los esperados?",
+      "palabras_clave_es": "aldeano granjero | cultivos | siembra"
+    },
+    {
+      "id_pregunta": "389727",
+      "utterance": "I never seem to have a farm animal stuck in love mode",
+      "utterance_es": "Nunca consigo que un animal de granja se quede en modo de reproducción.",
+      "palabras_clave_es": "animales | reproducción"
+    },
+    {
+      "id_pregunta": "389522",
+      "utterance": "If a zombie dies without player contact, will it drop a \"rare drop\"?",
+      "utterance_es": "Si un zombi muere sin intervención del jugador, ¿puede soltar un objeto raro?",
+      "palabras_clave_es": "zombi | botín | muerte"
+    },
+    {
+      "id_pregunta": "389463",
+      "utterance": "Pillagers don't attack anymore in Minecraft Java Edition update 1.17",
+      "utterance_es": "Los saqueadores ya no atacan en Minecraft Java Edition 1.17.",
+      "palabras_clave_es": "saqueadores | ataques | 1.17"
+    },
+    {
+      "id_pregunta": "388164",
+      "utterance": "Why do Pillagers keep spawning near my singleplayer Minecraft house? Is there anything I can do about it?",
+      "utterance_es": "¿Por qué siguen apareciendo saqueadores cerca de mi casa en un mundo individual y qué puedo hacer?",
+      "palabras_clave_es": "saqueadores | aparición | casa"
+    },
+    {
+      "id_pregunta": "387866",
+      "utterance": "Can weak attacks disable shields?",
+      "utterance_es": "¿Los ataques débiles pueden desactivar escudos?",
+      "palabras_clave_es": "ataques | escudos"
+    },
+    {
+      "id_pregunta": "387804",
+      "utterance": "Is there a way to hold back water sources without using a bunch of ugly signs or fence gates?",
+      "utterance_es": "¿Hay una forma de contener el agua sin llenar todo de carteles o puertas de valla?",
+      "palabras_clave_es": "agua | carteles | puertas de valla"
+    },
+    {
+      "id_pregunta": "387739",
+      "utterance": "Can you place a Dripstone on a hopper?",
+      "utterance_es": "¿Se puede colocar un espeleotema sobre una tolva?",
+      "palabras_clave_es": "espeleotema | tolva | colocación"
+    },
+    {
+      "id_pregunta": "387693",
+      "utterance": "Why doesn't the diamonds trick work in minecraft 1.17?",
+      "utterance_es": "¿Por qué no funciona el truco para encontrar diamantes en Minecraft 1.17?",
+      "palabras_clave_es": "diamantes | búsqueda | truco | 1.17"
+    },
+    {
+      "id_pregunta": "387600",
+      "utterance": "Minecraft, villages doesn't breed or farm",
+      "utterance_es": "Los aldeanos de Minecraft no se reproducen ni cultivan.",
+      "palabras_clave_es": "aldeanos | reproducción | cultivos"
+    },
+    {
+      "id_pregunta": "387363",
+      "utterance": "Low wither skeleton spawn rates",
+      "utterance_es": "Aparecen muy pocos esqueletos del Wither.",
+      "palabras_clave_es": "esqueletos del Wither | aparición"
+    },
+    {
+      "id_pregunta": "387314",
+      "utterance": "What is the minimal-cost enchanting order with books for the various armor pieces/tools/weapons?",
+      "utterance_es": "¿En qué orden debo encantar con libros las armaduras, herramientas y armas para gastar menos?",
+      "palabras_clave_es": "encantamientos | libros | orden | coste"
+    },
+    {
+      "id_pregunta": "387312",
+      "utterance": "How can I show my coordinates in Minecraft Java Edition?",
+      "utterance_es": "¿Cómo muestro mis coordenadas en Minecraft Java Edition?",
+      "palabras_clave_es": "coordenadas | Java Edition"
+    },
+    {
+      "id_pregunta": "387274",
+      "utterance": "How exactly has Diamond ore generation changed in 1.18?",
+      "utterance_es": "¿Cómo cambió exactamente la generación de menas de diamante en la versión 1.18?",
+      "palabras_clave_es": "diamante | menas | generación | 1.18"
+    },
+    {
+      "id_pregunta": "387174",
+      "utterance": "Is there a way to still have zombie villagers from zombie spawners in 1.17?",
+      "utterance_es": "¿Todavía pueden salir aldeanos zombis de los generadores de zombis en la versión 1.17?",
+      "palabras_clave_es": "aldeanos zombis | generadores | 1.17"
+    },
+    {
+      "id_pregunta": "387162",
+      "utterance": "Temporarily disabling a mob spawner farm?",
+      "utterance_es": "¿Cómo desactivo temporalmente una granja con generador de criaturas?",
+      "palabras_clave_es": "granja | generador | desactivar"
+    },
+    {
+      "id_pregunta": "387073",
+      "utterance": "1.16 - When an invisible mob wears armor, does that increase its detection distance?",
+      "utterance_es": "En la versión 1.16, ¿la armadura aumenta la distancia a la que se detecta una criatura invisible?",
+      "palabras_clave_es": "criatura invisible | armadura | detección | 1.16"
+    },
+    {
+      "id_pregunta": "386771",
+      "utterance": "1.17 enchanting table gives lower efficiency to diamond tools?",
+      "utterance_es": "¿La mesa de encantamientos da menos Eficiencia a las herramientas de diamante en la versión 1.17?",
+      "palabras_clave_es": "mesa de encantamientos | Eficiencia | diamante | 1.17"
+    },
+    {
+      "id_pregunta": "386468",
+      "utterance": "Looking for a list of mob's attack distance for Minecraft",
+      "utterance_es": "Busco una lista de las distancias de ataque de las criaturas de Minecraft.",
+      "palabras_clave_es": "criaturas | ataque | distancia"
+    },
+    {
+      "id_pregunta": "386446",
+      "utterance": "Looking for a list of Minecraft mob heights and hitboxes",
+      "utterance_es": "Busco una lista de alturas y cajas de colisión de las criaturas de Minecraft.",
+      "palabras_clave_es": "criaturas | altura | hitbox"
+    },
+    {
+      "id_pregunta": "386350",
+      "utterance": "Is it better to use an axe or sword in Minecraft?",
+      "utterance_es": "¿Es mejor usar un hacha o una espada en Minecraft?",
+      "palabras_clave_es": "hacha | espada | combate"
+    },
+    {
+      "id_pregunta": "386336",
+      "utterance": "A list of how every neutral mob returns to neutral after they have been provoked",
+      "utterance_es": "Busco una lista de cómo vuelve a ser neutral cada criatura después de provocarla.",
+      "palabras_clave_es": "criaturas neutrales | provocación | agresividad"
+    },
+    {
+      "id_pregunta": "386255",
+      "utterance": "Do villagers take items from chests in 1.16?",
+      "utterance_es": "¿Los aldeanos sacan objetos de los cofres en la versión 1.16?",
+      "palabras_clave_es": "aldeanos | cofres | objetos | 1.16"
+    },
+    {
+      "id_pregunta": "386044",
+      "utterance": "When does a neutral mob become non hostile towards a player?",
+      "utterance_es": "¿Cuándo deja de ser hostil una criatura neutral hacia un jugador?",
+      "palabras_clave_es": "criatura neutral | hostilidad"
+    },
+    {
+      "id_pregunta": "385714",
+      "utterance": "Tips on finding villages easily",
+      "utterance_es": "Consejos para encontrar aldeas fácilmente.",
+      "palabras_clave_es": "aldeas | búsqueda"
+    },
+    {
+      "id_pregunta": "385709",
+      "utterance": "Villager trades rising from trading too much",
+      "utterance_es": "Los precios de los aldeanos suben por comerciar demasiado.",
+      "palabras_clave_es": "aldeanos | precios | comercio"
+    },
+    {
+      "id_pregunta": "385674",
+      "utterance": "Will water flowing directly downwards hydrate my farm?",
+      "utterance_es": "¿El agua que cae verticalmente hidrata los cultivos de mi granja?",
+      "palabras_clave_es": "agua | hidratación | cultivos"
+    },
+    {
+      "id_pregunta": "385488",
+      "utterance": "How much space do I need to grow a dark oak tree with saplings?",
+      "utterance_es": "¿Cuánto espacio necesitan los brotes de roble oscuro para crecer?",
+      "palabras_clave_es": "roble oscuro | brotes | espacio"
+    },
+    {
+      "id_pregunta": "385064",
+      "utterance": "How long until tamed wolves stop attacking in Minecraft?",
+      "utterance_es": "¿Cuánto tardan los lobos domesticados en dejar de atacar?",
+      "palabras_clave_es": "lobos | domesticación | ataques"
+    },
+    {
+      "id_pregunta": "385046",
+      "utterance": "What is the damage of end crystals to players?",
+      "utterance_es": "¿Cuánto daño hacen los cristales del End a los jugadores?",
+      "palabras_clave_es": "cristales del End | daño"
+    },
+    {
+      "id_pregunta": "384927",
+      "utterance": "How to spawn a golem?",
+      "utterance_es": "¿Cómo hago aparecer un gólem?",
+      "palabras_clave_es": "gólem | creación"
+    },
+    {
+      "id_pregunta": "384430",
+      "utterance": "Will saplings drop if leaves are destroyed by piston?",
+      "utterance_es": "¿Las hojas sueltan brotes si las destruye un pistón?",
+      "palabras_clave_es": "hojas | brotes | pistón"
+    },
+    {
+      "id_pregunta": "384315",
+      "utterance": "Minecraft Villagers vanish",
+      "utterance_es": "Mis aldeanos desaparecen.",
+      "palabras_clave_es": "aldeanos | desaparición"
+    },
+    {
+      "id_pregunta": "384043",
+      "utterance": "Can shields block end crystal explosions in 1.16.5 Java?",
+      "utterance_es": "¿Los escudos bloquean las explosiones de cristales del End en Java 1.16.5?",
+      "palabras_clave_es": "escudos | cristales del End | explosiones | 1.16.5"
+    },
+    {
+      "id_pregunta": "383767",
+      "utterance": "Minecraft survival House",
+      "utterance_es": "Una casa en supervivencia de Minecraft.",
+      "palabras_clave_es": "casa | supervivencia"
+    },
+    {
+      "id_pregunta": "383530",
+      "utterance": "How long does it take to break a stone block with an efficiency V (5) diamond pickaxe?",
+      "utterance_es": "¿Cuánto tarda un pico de diamante con Eficiencia V en romper un bloque de piedra?",
+      "palabras_clave_es": "pico de diamante | Eficiencia V | piedra | tiempo"
+    },
+    {
+      "id_pregunta": "383416",
+      "utterance": "How do I remove an armor stand without destroying it (survival mode)",
+      "utterance_es": "¿Cómo retiro un soporte para armaduras sin destruirlo en supervivencia?",
+      "palabras_clave_es": "soporte para armaduras | retirar | supervivencia"
+    },
+    {
+      "id_pregunta": "383380",
+      "utterance": "How can you be immune to damage from bed explosions in the nether/end?",
+      "utterance_es": "¿Cómo evito el daño de las explosiones de camas en el Nether o el End?",
+      "palabras_clave_es": "camas | explosiones | Nether | End"
+    },
+    {
+      "id_pregunta": "383348",
+      "utterance": "What is the most damage possible in Minecraft using a melee weapon?",
+      "utterance_es": "¿Cuál es el mayor daño posible con un arma cuerpo a cuerpo en Minecraft?",
+      "palabras_clave_es": "daño | armas | cuerpo a cuerpo"
+    },
+    {
+      "id_pregunta": "383160",
+      "utterance": "Minimum distance between Minecraft job blocks?",
+      "utterance_es": "¿Qué distancia mínima debe haber entre los bloques de trabajo de los aldeanos?",
+      "palabras_clave_es": "aldeanos | bloques de trabajo | distancia"
+    },
+    {
+      "id_pregunta": "382961",
+      "utterance": "I've just happened to come across some biomes, and I want to know how rare it is",
+      "utterance_es": "Encontré unos biomas y quiero saber qué tan rara es esa combinación.",
+      "palabras_clave_es": "biomas | rareza"
+    },
+    {
+      "id_pregunta": "382823",
+      "utterance": "How do I keep Ender men out of my end shop",
+      "utterance_es": "¿Cómo evito que entren endermen en mi tienda del End?",
+      "palabras_clave_es": "endermen | protección | End"
+    },
+    {
+      "id_pregunta": "382821",
+      "utterance": "Some of my villagers on Minecraft are not restoking",
+      "utterance_es": "Algunos de mis aldeanos no reponen sus ofertas.",
+      "palabras_clave_es": "aldeanos | ofertas | reposición"
+    },
+    {
+      "id_pregunta": "382594",
+      "utterance": "Why do we get negative effects instead of barter discounts with a villager zombification setup?",
+      "utterance_es": "¿Por qué obtenemos efectos negativos en vez de descuentos al zombificar aldeanos?",
+      "palabras_clave_es": "aldeanos | zombificación | descuentos | efectos"
+    },
+    {
+      "id_pregunta": "382457",
+      "utterance": "is it possible to make a sword with all enchantments possible with only books",
+      "utterance_es": "¿Puedo poner todos los encantamientos posibles en una espada usando solo libros?",
+      "palabras_clave_es": "espada | encantamientos | libros"
+    },
+    {
+      "id_pregunta": "382200",
+      "utterance": "MInecraft Java infinity enchant not working",
+      "utterance_es": "El encantamiento Infinidad no funciona en Minecraft Java.",
+      "palabras_clave_es": "Infinidad | encantamiento | Java"
+    },
+    {
+      "id_pregunta": "382111",
+      "utterance": "How do I move horses without golden apples or carrots?",
+      "utterance_es": "¿Cómo traslado caballos sin manzanas doradas ni zanahorias?",
+      "palabras_clave_es": "caballos | traslado | manzanas doradas | zanahorias"
+    },
+    {
+      "id_pregunta": "382015",
+      "utterance": "how do you stop water flowing from a bubble column in minecraft",
+      "utterance_es": "¿Cómo evito que el agua salga de una columna de burbujas?",
+      "palabras_clave_es": "agua | columna de burbujas"
+    },
+    {
+      "id_pregunta": "382000",
+      "utterance": "How likely is it for an end portal to already be \"complete\"?",
+      "utterance_es": "¿Qué probabilidad hay de encontrar un portal del End ya completo?",
+      "palabras_clave_es": "portal del End | probabilidad"
+    },
+    {
+      "id_pregunta": "381785",
+      "utterance": "I bring villagers to my compound but they keep going back to their village. Why is that?",
+      "utterance_es": "Llevo aldeanos a mi base, pero vuelven a su aldea. ¿Por qué?",
+      "palabras_clave_es": "aldeanos | base | aldea | desplazamiento"
+    },
+    {
+      "id_pregunta": "381722",
+      "utterance": "Are there advantages to stacking compatible enchantments on tools, weapons and armour in earlier versions?",
+      "utterance_es": "¿Tiene ventajas acumular encantamientos compatibles en herramientas, armas y armaduras en versiones antiguas?",
+      "palabras_clave_es": "encantamientos | herramientas | armas | versiones antiguas"
+    },
+    {
+      "id_pregunta": "381645",
+      "utterance": "How to not do a sweep attack in Minecraft?",
+      "utterance_es": "¿Cómo evito hacer un ataque de barrido en Minecraft?",
+      "palabras_clave_es": "ataque de barrido | combate"
+    },
+    {
+      "id_pregunta": "381612",
+      "utterance": "Villagers staring in the same spot and not breeding when given food, why is that happening?",
+      "utterance_es": "Mis aldeanos miran al mismo sitio y no se reproducen aunque les doy comida. ¿Por qué?",
+      "palabras_clave_es": "aldeanos | reproducción | comida"
+    },
+    {
+      "id_pregunta": "381607",
+      "utterance": "Why are my villagers attempting to breed (they have the red hearts) but then stop breeding suddenly and gray \"angry\" particles pop up?",
+      "utterance_es": "¿Por qué mis aldeanos muestran corazones al reproducirse y después partículas grises de enfado?",
+      "palabras_clave_es": "aldeanos | reproducción | corazones | partículas"
+    },
+    {
+      "id_pregunta": "381593",
+      "utterance": "Striders no longer ridable in the nether",
+      "utterance_es": "Ya no puedo montar los striders en el Nether.",
+      "palabras_clave_es": "striders | montar | Nether"
+    },
+    {
+      "id_pregunta": "381498",
+      "utterance": "Can wither skeletons spawn on any nether bricks?",
+      "utterance_es": "¿Los esqueletos del Wither pueden aparecer sobre cualquier ladrillo del Nether?",
+      "palabras_clave_es": "esqueletos del Wither | ladrillos del Nether | aparición"
+    },
+    {
+      "id_pregunta": "381113",
+      "utterance": "How do you use a locator map?",
+      "utterance_es": "¿Cómo se usa un mapa localizador?",
+      "palabras_clave_es": "mapa localizador | orientación"
+    },
+    {
+      "id_pregunta": "381021",
+      "utterance": "Can I mine out a big dark place under my village for mobs to spawn in rather than the unlit areas up in the village?",
+      "utterance_es": "¿Puedo excavar un lugar oscuro bajo la aldea para que los monstruos aparezcan allí y no arriba?",
+      "palabras_clave_es": "aldea | criaturas hostiles | aparición | oscuridad"
+    },
+    {
+      "id_pregunta": "380740",
+      "utterance": "Why wont my villagers breed?",
+      "utterance_es": "¿Por qué no se reproducen mis aldeanos?",
+      "palabras_clave_es": "aldeanos | reproducción"
+    },
+    {
+      "id_pregunta": "380519",
+      "utterance": "Is there a block that falls when stepped on in Minecraft?",
+      "utterance_es": "¿Hay algún bloque que caiga cuando un jugador lo pisa?",
+      "palabras_clave_es": "bloques | caída | pisar"
+    },
+    {
+      "id_pregunta": "380002",
+      "utterance": "Why are these sheep crowding into this group?",
+      "utterance_es": "¿Por qué estas ovejas se amontonan en un grupo?",
+      "palabras_clave_es": "ovejas | comportamiento | agrupación"
+    },
+    {
+      "id_pregunta": "379715",
+      "utterance": "What's the fastest way to transport mobs vertically in the Nether?",
+      "utterance_es": "¿Cuál es la forma más rápida de transportar criaturas verticalmente en el Nether?",
+      "palabras_clave_es": "criaturas | transporte vertical | Nether"
+    },
+    {
+      "id_pregunta": "379624",
+      "utterance": "For which blocks is there a difference in actual mining speed between diamond pickaxe with efficiency 4 and 5?",
+      "utterance_es": "¿En qué bloques cambia la velocidad real de minería entre un pico de diamante con Eficiencia IV y uno con Eficiencia V?",
+      "palabras_clave_es": "pico de diamante | Eficiencia IV | Eficiencia V | velocidad"
+    },
+    {
+      "id_pregunta": "379533",
+      "utterance": "Nether Portals not linking 1.16.4",
+      "utterance_es": "Los portales del Nether no se enlazan en la versión 1.16.4.",
+      "palabras_clave_es": "portales del Nether | enlace | 1.16.4"
+    },
+    {
+      "id_pregunta": "379482",
+      "utterance": "How many blocks away will farmer villagers without a village farm?",
+      "utterance_es": "¿A cuántos bloques de distancia cultivan los aldeanos granjeros que no tienen aldea?",
+      "palabras_clave_es": "aldeanos granjeros | cultivos | distancia"
+    },
+    {
+      "id_pregunta": "379329",
+      "utterance": "Do end cities stop spawning after a certain distance?",
+      "utterance_es": "¿Las ciudades del End dejan de generarse a partir de cierta distancia?",
+      "palabras_clave_es": "ciudades del End | generación | distancia"
+    },
+    {
+      "id_pregunta": "379218",
+      "utterance": "Why are mobs disappearing in my Hardcore world?",
+      "utterance_es": "¿Por qué desaparecen las criaturas en mi mundo de modo extremo?",
+      "palabras_clave_es": "criaturas | desaparición | modo extremo"
+    },
+    {
+      "id_pregunta": "379123",
+      "utterance": "How do you defeat the ender dragon with a stone sword",
+      "utterance_es": "¿Cómo derroto al dragón del End con una espada de piedra?",
+      "palabras_clave_es": "dragón del End | espada de piedra | combate"
+    },
+    {
+      "id_pregunta": "378861",
+      "utterance": "My villager his trade is not locked but I can't do the trade",
+      "utterance_es": "La oferta de mi aldeano no está bloqueada, pero no puedo comerciar.",
+      "palabras_clave_es": "aldeano | ofertas | comercio"
+    },
+    {
+      "id_pregunta": "378619",
+      "utterance": "How do I get mushroom blocks to drop when mined?",
+      "utterance_es": "¿Cómo consigo que los bloques de champiñón se suelten al minarlos?",
+      "palabras_clave_es": "bloques de champiñón | minería | obtención"
+    },
+    {
+      "id_pregunta": "378443",
+      "utterance": "Why is my Villager Breeder not working. Minecraft 1.16.4",
+      "utterance_es": "¿Por qué no funciona mi criadero de aldeanos en Minecraft 1.16.4?",
+      "palabras_clave_es": "criadero | aldeanos | 1.16.4"
+    },
+    {
+      "id_pregunta": "378352",
+      "utterance": "Minecraft: Why did a villager brought to deserted village run away?",
+      "utterance_es": "¿Por qué huyó el aldeano que llevé a una aldea abandonada?",
+      "palabras_clave_es": "aldeano | aldea abandonada | desplazamiento"
+    },
+    {
+      "id_pregunta": "378110",
+      "utterance": "Will throwing an ender pearl while holding a lead tied to a mob make the mob teleport with you?",
+      "utterance_es": "Si lanzo una perla de ender mientras llevo una criatura atada con una rienda, ¿se teletransporta conmigo?",
+      "palabras_clave_es": "perla de ender | criatura | rienda | teletransporte"
+    },
+    {
+      "id_pregunta": "378076",
+      "utterance": "Passive mobs not spawning in already-generated chunks",
+      "utterance_es": "No aparecen criaturas pasivas en los chunks ya generados.",
+      "palabras_clave_es": "criaturas pasivas | aparición | chunks"
+    },
+    {
+      "id_pregunta": "378067",
+      "utterance": "How does village expansion work?",
+      "utterance_es": "¿Cómo funciona la expansión de una aldea?",
+      "palabras_clave_es": "aldea | expansión"
+    },
+    {
+      "id_pregunta": "377939",
+      "utterance": "Can you keep a piglin from turning into a zombified-piglin in the overworld?",
+      "utterance_es": "¿Se puede evitar que un piglin se convierta en piglin zombificado en el mundo normal?",
+      "palabras_clave_es": "piglin | zombificación | mundo normal"
+    },
+    {
+      "id_pregunta": "377776",
+      "utterance": "Can mobs in the Nether come to the overworld when there isn't an active portal in the Nether?",
+      "utterance_es": "¿Pueden pasar criaturas del Nether al mundo normal sin un portal activo en el Nether?",
+      "palabras_clave_es": "criaturas | Nether | mundo normal | portal"
+    },
+    {
+      "id_pregunta": "377481",
+      "utterance": "Do end ships spawn on north or south",
+      "utterance_es": "¿Los barcos del End se generan al norte o al sur?",
+      "palabras_clave_es": "barcos del End | generación | orientación"
+    },
+    {
+      "id_pregunta": "377133",
+      "utterance": "Can a hopper take away the fuel from furnaces?",
+      "utterance_es": "¿Una tolva puede sacar el combustible de los hornos?",
+      "palabras_clave_es": "tolva | combustible | horno"
+    },
+    {
+      "id_pregunta": "377094",
+      "utterance": "Does the position of the beds affect the amount of damage the dragon takes?",
+      "utterance_es": "¿La posición de las camas afecta al daño que recibe el dragón?",
+      "palabras_clave_es": "camas | posición | dragón | daño"
+    },
+    {
+      "id_pregunta": "377054",
+      "utterance": "Minecraft WallMap with Zoomed out MAPS",
+      "utterance_es": "Un mapa de pared con mapas de escala ampliada en Minecraft.",
+      "palabras_clave_es": "mapa de pared | escala"
+    },
+    {
+      "id_pregunta": "376708",
+      "utterance": "Nether Portal Linking for nether Roof and bottom Nether",
+      "utterance_es": "Enlazar portales con el techo y la parte inferior del Nether.",
+      "palabras_clave_es": "portales | enlace | techo del Nether"
+    },
+    {
+      "id_pregunta": "376601",
+      "utterance": "Which items cannot be smelted in neither the smoker nor the blast furnace?",
+      "utterance_es": "¿Qué objetos no se pueden procesar ni en el ahumador ni en el alto horno?",
+      "palabras_clave_es": "objetos | ahumador | alto horno"
+    },
+    {
+      "id_pregunta": "376042",
+      "utterance": "What's the best way to find your base in Minecraft?",
+      "utterance_es": "¿Cuál es la mejor forma de encontrar mi base en Minecraft?",
+      "palabras_clave_es": "base | búsqueda | orientación"
+    },
+    {
+      "id_pregunta": "376021",
+      "utterance": "What is the maximum number of blocks you can reach/hit a player in PvP?",
+      "utterance_es": "¿Cuál es el alcance máximo en bloques para golpear a otro jugador en PvP?",
+      "palabras_clave_es": "alcance | golpes | PvP"
+    },
+    {
+      "id_pregunta": "375755",
+      "utterance": "How do you turn off a redstone torch?",
+      "utterance_es": "¿Cómo apago una antorcha de redstone?",
+      "palabras_clave_es": "antorcha de redstone | apagar"
+    },
+    {
+      "id_pregunta": "375681",
+      "utterance": "Is there any use to mushroom blocks in Minecraft JE?",
+      "utterance_es": "¿Para qué sirven los bloques de champiñón en Minecraft Java Edition?",
+      "palabras_clave_es": "bloques de champiñón | usos"
+    },
+    {
+      "id_pregunta": "375679",
+      "utterance": "is there a way to light up a room without using torches, glowstone or sea lanterns?",
+      "utterance_es": "¿Puedo iluminar una habitación sin antorchas, piedra luminosa ni linternas marinas?",
+      "palabras_clave_es": "iluminación | habitación | fuentes de luz"
+    },
+    {
+      "id_pregunta": "375623",
+      "utterance": "Is there any use to poisonous potatoes in Minecraft?",
+      "utterance_es": "¿Para qué sirven las patatas venenosas en Minecraft?",
+      "palabras_clave_es": "patatas venenosas | comida | usos"
+    },
+    {
+      "id_pregunta": "375575",
+      "utterance": "Can you get a dragon head by killing it with charged creepers?",
+      "utterance_es": "¿Se puede obtener una cabeza de dragón matándolo con creepers cargados?",
+      "palabras_clave_es": "cabeza de dragón | creepers cargados | botín"
+    },
+    {
+      "id_pregunta": "375498",
+      "utterance": "Why is there storm clouds above my villagers heads?",
+      "utterance_es": "¿Por qué hay nubes de tormenta sobre las cabezas de mis aldeanos?",
+      "palabras_clave_es": "aldeanos | partículas | enfado"
+    },
+    {
+      "id_pregunta": "375396",
+      "utterance": "How do I bypass the to expensive error in the minecraft anvil?",
+      "utterance_es": "¿Cómo evito el mensaje de demasiado caro en el yunque de Minecraft?",
+      "palabras_clave_es": "yunque | demasiado caro | coste"
+    },
+    {
+      "id_pregunta": "375259",
+      "utterance": "Minecraft Java Map indicator not moving while in the nether",
+      "utterance_es": "El indicador de mi mapa no se mueve en el Nether en Minecraft Java.",
+      "palabras_clave_es": "mapa | indicador | Nether"
+    },
+    {
+      "id_pregunta": "375028",
+      "utterance": "Why is this redstone dust not powered?",
+      "utterance_es": "¿Por qué este polvo de redstone no recibe energía?",
+      "palabras_clave_es": "redstone | energía"
+    },
+    {
+      "id_pregunta": "374249",
+      "utterance": "Can mobs spawn on string?",
+      "utterance_es": "¿Pueden aparecer criaturas sobre hilo?",
+      "palabras_clave_es": "criaturas | aparición | hilo"
+    },
+    {
+      "id_pregunta": "373155",
+      "utterance": "Why can't I craft a notch apple now?",
+      "utterance_es": "¿Por qué ya no puedo fabricar una manzana de Notch?",
+      "palabras_clave_es": "fabricación | manzana de Notch"
+    },
+    {
+      "id_pregunta": "373026",
+      "utterance": "When you cure a zombie-villager, do they retain their levels/mastery?",
+      "utterance_es": "¿Los aldeanos zombis conservan sus niveles al curarse?",
+      "palabras_clave_es": "aldeanos zombis | curación | niveles"
+    },
+    {
+      "id_pregunta": "372958",
+      "utterance": "What is destroyed when resummoning/respawning the Ender Dragon?",
+      "utterance_es": "¿Qué se destruye al volver a invocar al dragón del End?",
+      "palabras_clave_es": "dragón del End | reinvocación | destrucción"
+    },
+    {
+      "id_pregunta": "372934",
+      "utterance": "Can we place directional blocks backwards in Minecraft?",
+      "utterance_es": "¿Podemos colocar al revés los bloques que tienen orientación?",
+      "palabras_clave_es": "bloques | orientación | colocación"
+    },
+    {
+      "id_pregunta": "372114",
+      "utterance": "ImpulseSV's villager breeder not working in 1.16.1?",
+      "utterance_es": "¿Por qué no funciona el criadero de aldeanos de ImpulseSV en la versión 1.16.1?",
+      "palabras_clave_es": "criadero | aldeanos | ImpulseSV | 1.16.1"
+    },
+    {
+      "id_pregunta": "372002",
+      "utterance": "Double enchantment glitch in Minecraft",
+      "utterance_es": "Un posible fallo de encantamientos dobles en Minecraft.",
+      "palabras_clave_es": "encantamientos dobles | fallo"
+    },
+    {
+      "id_pregunta": "371962",
+      "utterance": "How to show coordinates in Minecraft PC without F3 button on my Gaming keyboard",
+      "utterance_es": "¿Cómo muestro las coordenadas en Minecraft para PC sin la tecla F3 de mi teclado?",
+      "palabras_clave_es": "coordenadas | PC | F3"
+    },
+    {
+      "id_pregunta": "371944",
+      "utterance": "Slimes barely spawn",
+      "utterance_es": "Casi no aparecen slimes.",
+      "palabras_clave_es": "slimes | aparición"
+    },
+    {
+      "id_pregunta": "371929",
+      "utterance": "Why does half of my nether portal lead to a different portal?",
+      "utterance_es": "¿Por qué una mitad de mi portal del Nether lleva a un portal distinto?",
+      "palabras_clave_es": "portal del Nether | enlace | destino"
+    },
+    {
+      "id_pregunta": "371824",
+      "utterance": "Help with my villager breeder",
+      "utterance_es": "Necesito ayuda con mi criadero de aldeanos.",
+      "palabras_clave_es": "criadero | aldeanos"
+    },
+    {
+      "id_pregunta": "371756",
+      "utterance": "Minecraft 1.16 Nether Fortress Location/Generation",
+      "utterance_es": "Localización y generación de fortalezas del Nether en Minecraft 1.16.",
+      "palabras_clave_es": "fortalezas del Nether | localización | generación | 1.16"
+    },
+    {
+      "id_pregunta": "371448",
+      "utterance": "Which Y level should I build my glass roof on to prevent lightning from hitting my house?",
+      "utterance_es": "¿A qué altura Y debo construir mi techo de cristal para que los rayos no golpeen mi casa?",
+      "palabras_clave_es": "altura Y | techo de cristal | rayos | casa"
+    },
+    {
+      "id_pregunta": "371391",
+      "utterance": "Can the farmer villager plant crops without composter?",
+      "utterance_es": "¿Puede un aldeano granjero plantar cultivos sin compostador?",
+      "palabras_clave_es": "aldeano granjero | cultivos | compostador"
+    },
+    {
+      "id_pregunta": "371231",
+      "utterance": "Why is gold so useless?",
+      "utterance_es": "¿Por qué el oro sirve de tan poco?",
+      "palabras_clave_es": "oro | utilidad"
+    },
+    {
+      "id_pregunta": "371014",
+      "utterance": "Building bridges while walking forwards",
+      "utterance_es": "Construir puentes mientras camino hacia delante.",
+      "palabras_clave_es": "puentes | construcción | desplazamiento"
+    },
+    {
+      "id_pregunta": "369851",
+      "utterance": "Can an enderman teleport onto leaf blocks?",
+      "utterance_es": "¿Un enderman puede teletransportarse sobre bloques de hojas?",
+      "palabras_clave_es": "enderman | teletransporte | hojas"
+    },
+    {
+      "id_pregunta": "369685",
+      "utterance": "Do zombie villager spawners exist in survival mode?",
+      "utterance_es": "¿Existen generadores de aldeanos zombis en supervivencia?",
+      "palabras_clave_es": "generadores | aldeanos zombis | supervivencia"
+    },
+    {
+      "id_pregunta": "369414",
+      "utterance": "How long does it take a hopper to deposit ONE item into a chest?",
+      "utterance_es": "¿Cuánto tarda una tolva en depositar un objeto en un cofre?",
+      "palabras_clave_es": "tolva | objeto | cofre | tiempo"
+    },
+    {
+      "id_pregunta": "369172",
+      "utterance": "Why is villager breeding failing in a village?",
+      "utterance_es": "¿Por qué falla la reproducción de aldeanos en una aldea?",
+      "palabras_clave_es": "aldeanos | reproducción | aldea"
+    },
+    {
+      "id_pregunta": "368833",
+      "utterance": "Second Nether portal links back to original portal location in the Overworld",
+      "utterance_es": "Mi segundo portal del Nether regresa a la ubicación del primer portal en el mundo normal.",
+      "palabras_clave_es": "portales del Nether | enlace | mundo normal"
+    },
+    {
+      "id_pregunta": "368356",
+      "utterance": "Stop slime spawning with string?",
+      "utterance_es": "¿Se puede impedir que aparezcan slimes usando hilo?",
+      "palabras_clave_es": "slimes | aparición | hilo"
+    },
+    {
+      "id_pregunta": "368191",
+      "utterance": "Do diamonds spawn less in the mountains and extreme hills biomes?",
+      "utterance_es": "¿Se generan menos diamantes en montañas y colinas extremas?",
+      "palabras_clave_es": "diamantes | generación | montañas | colinas extremas"
+    },
+    {
+      "id_pregunta": "367954",
+      "utterance": "Is there a blaze spawning Y requirement?",
+      "utterance_es": "¿Los blazes necesitan una altura Y concreta para aparecer?",
+      "palabras_clave_es": "blazes | aparición | altura Y"
+    },
+    {
+      "id_pregunta": "367848",
+      "utterance": "How do use elytra wings in minecraft java edition. I’m in1.14.30",
+      "utterance_es": "¿Cómo uso las élitros en Minecraft Java Edition? Estoy en la versión 1.14.30.",
+      "palabras_clave_es": "élitros | vuelo | Java Edition | 1.14.30"
+    },
+    {
+      "id_pregunta": "367721",
+      "utterance": "How to link the nether portals in 1.15.2",
+      "utterance_es": "¿Cómo enlazo portales del Nether en la versión 1.15.2?",
+      "palabras_clave_es": "portales del Nether | enlace | 1.15.2"
+    },
+    {
+      "id_pregunta": "367548",
+      "utterance": "Why are Pigmen spawning on Slabs?",
+      "utterance_es": "¿Por qué aparecen hombres cerdo sobre losas?",
+      "palabras_clave_es": "hombres cerdo | aparición | losas"
+    },
+    {
+      "id_pregunta": "367472",
+      "utterance": "How to get minecraft leather without cows or rabbits",
+      "utterance_es": "¿Cómo consigo cuero en Minecraft sin vacas ni conejos?",
+      "palabras_clave_es": "cuero | obtención | vacas | conejos"
+    },
+    {
+      "id_pregunta": "367464",
+      "utterance": "How to stop endermen from taking blocks without cheats",
+      "utterance_es": "¿Cómo evito que los endermen se lleven bloques sin usar trucos?",
+      "palabras_clave_es": "endermen | bloques | protección"
+    },
+    {
+      "id_pregunta": "367206",
+      "utterance": "Ways to respawn Ender Dragon after it has been killed",
+      "utterance_es": "Formas de volver a invocar al dragón del End después de matarlo.",
+      "palabras_clave_es": "dragón del End | reinvocación"
+    },
+    {
+      "id_pregunta": "365645",
+      "utterance": "Finite outer islands in the Minecraft End?",
+      "utterance_es": "¿Las islas exteriores del End son finitas?",
+      "palabras_clave_es": "End | islas exteriores | límites"
+    },
+    {
+      "id_pregunta": "365462",
+      "utterance": "What specific criteria are required to create a house for a villager in Minecraft?",
+      "utterance_es": "¿Qué requisitos debe cumplir una casa para que la reconozca un aldeano?",
+      "palabras_clave_es": "aldeano | casa | requisitos"
+    },
+    {
+      "id_pregunta": "365379",
+      "utterance": "Why is Iron Ore so rare at Y Coordinate equal to 5?",
+      "utterance_es": "¿Por qué hay tan poca mena de hierro en la coordenada Y igual a 5?",
+      "palabras_clave_es": "mena de hierro | altura Y | distribución"
+    },
+    {
+      "id_pregunta": "365159",
+      "utterance": "Why won't my villagers breed in Vanilla Minecraft 1.15.2?",
+      "utterance_es": "¿Por qué mis aldeanos no se reproducen en Minecraft vanilla 1.15.2?",
+      "palabras_clave_es": "aldeanos | reproducción | vanilla | 1.15.2"
+    },
+    {
+      "id_pregunta": "364598",
+      "utterance": "Can mobs spawn in water near Mushroom Islands?",
+      "utterance_es": "¿Pueden aparecer criaturas en el agua cerca de las islas de champiñones?",
+      "palabras_clave_es": "criaturas | aparición | agua | islas de champiñones"
+    },
+    {
+      "id_pregunta": "363772",
+      "utterance": "How to get a zombie pigman from the nether into the overworld?",
+      "utterance_es": "¿Cómo llevo un hombre cerdo zombi del Nether al mundo normal?",
+      "palabras_clave_es": "hombre cerdo zombi | transporte | Nether | mundo normal"
+    },
+    {
+      "id_pregunta": "363730",
+      "utterance": "What is the best strategy to mine diamonds in Minecraft?",
+      "utterance_es": "¿Cuál es la mejor estrategia para extraer diamantes en Minecraft?",
+      "palabras_clave_es": "diamantes | minería | estrategia"
+    },
+    {
+      "id_pregunta": "362541",
+      "utterance": "Do difficulty or local difficulty affect spawn rates?",
+      "utterance_es": "¿La dificultad general o local afecta a la aparición de criaturas?",
+      "palabras_clave_es": "dificultad | aparición | criaturas"
+    },
+    {
+      "id_pregunta": "361998",
+      "utterance": "What ocean biome spawns the most fish?",
+      "utterance_es": "¿En qué bioma oceánico aparecen más peces?",
+      "palabras_clave_es": "peces | océano | biomas"
+    },
+    {
+      "id_pregunta": "361991",
+      "utterance": "My hopper doesn't work even I made sure it pointed to the chest",
+      "utterance_es": "Mi tolva no funciona aunque está orientada hacia el cofre.",
+      "palabras_clave_es": "tolva | cofre | orientación"
+    },
+    {
+      "id_pregunta": "361855",
+      "utterance": "Which ghastproof block is easiest to obtain renewably in the Nether?",
+      "utterance_es": "¿Qué bloque resistente a los ghasts es más fácil de obtener de forma renovable en el Nether?",
+      "palabras_clave_es": "ghasts | bloques resistentes | renovable | Nether"
+    },
+    {
+      "id_pregunta": "361692",
+      "utterance": "What tool should I use to harvest cocoa beans?",
+      "utterance_es": "¿Qué herramienta debo usar para cosechar cacao?",
+      "palabras_clave_es": "herramienta | cosecha | cacao"
+    },
+    {
+      "id_pregunta": "361663",
+      "utterance": "Where do emeralds appear most often?",
+      "utterance_es": "¿Dónde aparecen más esmeraldas?",
+      "palabras_clave_es": "esmeraldas | minería | distribución"
+    },
+    {
+      "id_pregunta": "360740",
+      "utterance": "Is it possible to trap yourself in the Nether?",
+      "utterance_es": "¿Es posible quedarse atrapado en el Nether?",
+      "palabras_clave_es": "Nether | atrapado | salida"
+    },
+    {
+      "id_pregunta": "360690",
+      "utterance": "How do you escape falling to your death in Minecraft?",
+      "utterance_es": "¿Cómo evito morir al caer desde una gran altura en Minecraft?",
+      "palabras_clave_es": "caída | supervivencia | daño"
+    },
+    {
+      "id_pregunta": "360684",
+      "utterance": "How can I identify a Taiga Biome so I can find a wolf?",
+      "utterance_es": "¿Cómo reconozco un bioma de taiga para encontrar un lobo?",
+      "palabras_clave_es": "taiga | bioma | lobo"
+    },
+    {
+      "id_pregunta": "359370",
+      "utterance": "Chunk loading with farms",
+      "utterance_es": "Carga de chunks y funcionamiento de las granjas.",
+      "palabras_clave_es": "chunks | carga | granjas"
+    },
+    {
+      "id_pregunta": "359172",
+      "utterance": "How to find a nether fortress in Minecraft",
+      "utterance_es": "¿Cómo encuentro una fortaleza del Nether en Minecraft?",
+      "palabras_clave_es": "fortaleza del Nether | búsqueda"
+    },
+    {
+      "id_pregunta": "359102",
+      "utterance": "My villager has disappeared he was in a one by two area and I don’t know what happened",
+      "utterance_es": "Mi aldeano desapareció de un espacio de uno por dos bloques y no sé qué ocurrió.",
+      "palabras_clave_es": "aldeano | desaparición | espacio"
+    },
+    {
+      "id_pregunta": "358449",
+      "utterance": "Does a player get credit for a kill if an environmental block actually does the final kill?",
+      "utterance_es": "¿Se atribuye una muerte al jugador si el golpe final lo da un bloque del entorno?",
+      "palabras_clave_es": "jugador | muerte | entorno | atribución"
+    },
+    {
+      "id_pregunta": "358088",
+      "utterance": "Are fences enough for protecting village from raids?",
+      "utterance_es": "¿Bastan las vallas para proteger una aldea de las incursiones?",
+      "palabras_clave_es": "vallas | aldea | incursiones | protección"
+    },
+    {
+      "id_pregunta": "357775",
+      "utterance": "What is the minecraft armor equation",
+      "utterance_es": "¿Cuál es la fórmula de la armadura en Minecraft?",
+      "palabras_clave_es": "armadura | fórmula | daño"
+    },
+    {
+      "id_pregunta": "357543",
+      "utterance": "My nether portal spawned inside of a cave?",
+      "utterance_es": "¿Por qué mi portal del Nether apareció dentro de una cueva?",
+      "palabras_clave_es": "portal del Nether | cueva | generación"
+    },
+    {
+      "id_pregunta": "357512",
+      "utterance": "How are unemployed villagers claiming job site blocks claimed by other traded villagers?",
+      "utterance_es": "¿Cómo reclaman los aldeanos desempleados bloques de trabajo que ya pertenecen a aldeanos con los que he comerciado?",
+      "palabras_clave_es": "aldeanos | bloques de trabajo | profesión"
+    },
+    {
+      "id_pregunta": "357290",
+      "utterance": "Villager breeding",
+      "utterance_es": "Reproducción de aldeanos.",
+      "palabras_clave_es": "aldeanos | reproducción"
+    },
+    {
+      "id_pregunta": "357033",
+      "utterance": "Do pillagers prefer any one specific type of biome?",
+      "utterance_es": "¿Prefieren los saqueadores algún bioma en particular?",
+      "palabras_clave_es": "saqueadores | biomas"
+    },
+    {
+      "id_pregunta": "356897",
+      "utterance": "How do I separate an enchantment book with multiple enchantments?",
+      "utterance_es": "¿Cómo separo un libro que contiene varios encantamientos?",
+      "palabras_clave_es": "libro | encantamientos | separación"
+    },
+    {
+      "id_pregunta": "356864",
+      "utterance": "Durability not shown even not after using items for a while",
+      "utterance_es": "No se muestra la durabilidad de los objetos aunque llevo un rato usándolos.",
+      "palabras_clave_es": "durabilidad | objetos | visualización"
+    },
+    {
+      "id_pregunta": "356726",
+      "utterance": "Nether warts x villagers?",
+      "utterance_es": "¿Se pueden conseguir verrugas del Nether de los aldeanos?",
+      "palabras_clave_es": "verrugas del Nether | aldeanos | comercio"
+    },
+    {
+      "id_pregunta": "356688",
+      "utterance": "Villagers fail to breed",
+      "utterance_es": "Los aldeanos no consiguen reproducirse.",
+      "palabras_clave_es": "aldeanos | reproducción"
+    },
+    {
+      "id_pregunta": "356635",
+      "utterance": "How can you place a block on a block with right click action without using shift?",
+      "utterance_es": "¿Cómo coloco un bloque sobre otro que tiene una acción de clic derecho sin usar Mayús?",
+      "palabras_clave_es": "colocación | bloques | clic derecho | Mayús"
+    },
+    {
+      "id_pregunta": "356367",
+      "utterance": "Does lava include similar pattern of flowing just like water?",
+      "utterance_es": "¿La lava sigue patrones de flujo parecidos a los del agua?",
+      "palabras_clave_es": "lava | agua | flujo"
+    },
+    {
+      "id_pregunta": "356350",
+      "utterance": "Can villagers open chests?",
+      "utterance_es": "¿Los aldeanos pueden abrir cofres?",
+      "palabras_clave_es": "aldeanos | cofres"
+    },
+    {
+      "id_pregunta": "356338",
+      "utterance": "Is it possible to remove a boat with a villager in it without damaging the villager?",
+      "utterance_es": "¿Puedo quitar una barca con un aldeano dentro sin hacerle daño?",
+      "palabras_clave_es": "barca | aldeano | daño"
+    },
+    {
+      "id_pregunta": "356318",
+      "utterance": "How many end ships can you find in an end city?",
+      "utterance_es": "¿Cuántos barcos del End pueden encontrarse en una ciudad del End?",
+      "palabras_clave_es": "barcos del End | ciudad del End"
+    },
+    {
+      "id_pregunta": "356189",
+      "utterance": "Combining enchantments on different types of armor",
+      "utterance_es": "Combinar encantamientos de distintos tipos de armadura.",
+      "palabras_clave_es": "encantamientos | armadura | combinación"
+    },
+    {
+      "id_pregunta": "355814",
+      "utterance": "Do wolf kills count towards the looting enchantment?",
+      "utterance_es": "¿Las muertes causadas por lobos cuentan para el encantamiento Botín?",
+      "palabras_clave_es": "lobos | muertes | Botín"
+    },
+    {
+      "id_pregunta": "355697",
+      "utterance": "Minecraft 1.14.4 villager won't collect 8 seed packs",
+      "utterance_es": "Mi aldeano no recoge ocho paquetes de semillas en Minecraft 1.14.4.",
+      "palabras_clave_es": "aldeano | semillas | recogida | 1.14.4"
+    },
+    {
+      "id_pregunta": "355526",
+      "utterance": "How to let cacti grow even if no player is near?",
+      "utterance_es": "¿Cómo hago que crezcan los cactus cuando no hay ningún jugador cerca?",
+      "palabras_clave_es": "cactus | crecimiento | distancia"
+    },
+    {
+      "id_pregunta": "355436",
+      "utterance": "Minecraft 1.14.4 Horse Not Going Through Nether Portal",
+      "utterance_es": "Mi caballo no atraviesa el portal del Nether en Minecraft 1.14.4.",
+      "palabras_clave_es": "caballo | portal del Nether | 1.14.4"
+    },
+    {
+      "id_pregunta": "355328",
+      "utterance": "( Java Minecraft 1.14.3 ) Is there any block that spiders can´t climb?",
+      "utterance_es": "En Minecraft Java 1.14.3, ¿hay algún bloque que las arañas no puedan trepar?",
+      "palabras_clave_es": "arañas | bloques | trepar | 1.14.3"
+    },
+    {
+      "id_pregunta": "355129",
+      "utterance": "Multiple enchantments in enchantment tables",
+      "utterance_es": "Varios encantamientos en las mesas de encantamientos.",
+      "palabras_clave_es": "mesa de encantamientos | encantamientos múltiples"
+    },
+    {
+      "id_pregunta": "355094",
+      "utterance": "How to make farmer villagers plant other plants (mine are only planting beetroot)",
+      "utterance_es": "¿Cómo hago que los aldeanos granjeros planten otros cultivos? Los míos solo plantan remolacha.",
+      "palabras_clave_es": "aldeanos granjeros | cultivos | remolacha"
+    },
+    {
+      "id_pregunta": "354962",
+      "utterance": "Missing end portal. It's impossible to beat my Minecraft world",
+      "utterance_es": "Falta el portal del End y no puedo terminar mi mundo de Minecraft.",
+      "palabras_clave_es": "portal del End | búsqueda"
+    },
+    {
+      "id_pregunta": "354875",
+      "utterance": "Enderman won't leave my house but didn't attack me?",
+      "utterance_es": "Un enderman no sale de mi casa, pero tampoco me ataca.",
+      "palabras_clave_es": "enderman | casa | comportamiento"
+    },
+    {
+      "id_pregunta": "354870",
+      "utterance": "Sheep eating grass with fences on it?",
+      "utterance_es": "¿Las ovejas comen hierba si hay vallas encima?",
+      "palabras_clave_es": "ovejas | hierba | vallas"
+    },
+    {
+      "id_pregunta": "354611",
+      "utterance": "How do I remove a specific enchantment?",
+      "utterance_es": "¿Cómo quito un encantamiento concreto?",
+      "palabras_clave_es": "encantamiento | quitar"
+    },
+    {
+      "id_pregunta": "354505",
+      "utterance": "Do abandoned mineshafts have a higher spawn rate for ores?",
+      "utterance_es": "¿Se generan más minerales en las minas abandonadas?",
+      "palabras_clave_es": "minerales | minas abandonadas | generación"
+    },
+    {
+      "id_pregunta": "354432",
+      "utterance": "Are villager price increases due to killing them temporary?",
+      "utterance_es": "¿Son temporales las subidas de precios de los aldeanos por matarlos?",
+      "palabras_clave_es": "aldeanos | precios | reputación"
+    },
+    {
+      "id_pregunta": "354418",
+      "utterance": "Are the coordinates 0 0 always in a spawn chunk?",
+      "utterance_es": "¿Las coordenadas 0, 0 siempre están en un chunk de aparición?",
+      "palabras_clave_es": "coordenadas | chunks de aparición"
+    },
+    {
+      "id_pregunta": "354263",
+      "utterance": "Isn’t the nether above the overworld?",
+      "utterance_es": "¿El Nether no está encima del mundo normal?",
+      "palabras_clave_es": "Nether | mundo normal | dimensiones"
+    },
+    {
+      "id_pregunta": "354163",
+      "utterance": "What is the hardest to kill zombie that can spawn naturally?",
+      "utterance_es": "¿Cuál es el zombi más difícil de matar que puede aparecer de forma natural?",
+      "palabras_clave_es": "zombi | aparición natural | combate"
+    },
+    {
+      "id_pregunta": "354099",
+      "utterance": "What is this small gray rat-like mob that emerges from stone in Minecraft?",
+      "utterance_es": "¿Qué criatura pequeña y gris, parecida a una rata, sale de la piedra en Minecraft?",
+      "palabras_clave_es": "criatura | piedra | identificación"
+    },
+    {
+      "id_pregunta": "354002",
+      "utterance": "How do I separate enchants from items?",
+      "utterance_es": "¿Cómo separo los encantamientos de los objetos?",
+      "palabras_clave_es": "encantamientos | objetos | separación"
+    },
+    {
+      "id_pregunta": "353815",
+      "utterance": "How long does it take to mine a piece of cobblestone with a diamond pickaxe?",
+      "utterance_es": "¿Cuánto tarda un pico de diamante en extraer un bloque de roca?",
+      "palabras_clave_es": "pico de diamante | roca | minería | tiempo"
+    },
+    {
+      "id_pregunta": "353812",
+      "utterance": "How often are End Portal rooms inaccessible?",
+      "utterance_es": "¿Con qué frecuencia son inaccesibles las salas del portal del End?",
+      "palabras_clave_es": "portal del End | sala | accesibilidad"
+    },
+    {
+      "id_pregunta": "353776",
+      "utterance": "What is the maximum amount of diamond in one Minecraft game?",
+      "utterance_es": "¿Cuál es la cantidad máxima de diamantes en un mundo de Minecraft?",
+      "palabras_clave_es": "diamantes | cantidad máxima | mundo"
+    },
+    {
+      "id_pregunta": "353705",
+      "utterance": "How do I prevent villager children from disappearing?",
+      "utterance_es": "¿Cómo evito que desaparezcan los aldeanos bebés?",
+      "palabras_clave_es": "aldeanos bebés | desaparición"
+    },
+    {
+      "id_pregunta": "353633",
+      "utterance": "What blocks are iron golem spawn proof?",
+      "utterance_es": "¿Qué bloques impiden la aparición de gólems de hierro?",
+      "palabras_clave_es": "gólems de hierro | bloques | aparición"
+    },
+    {
+      "id_pregunta": "353582",
+      "utterance": "Minecraft Villager for Farming Potatoes",
+      "utterance_es": "Un aldeano de Minecraft para cultivar patatas.",
+      "palabras_clave_es": "aldeano | cultivo | patatas"
+    },
+    {
+      "id_pregunta": "353570",
+      "utterance": "Can mobs spawn on carpets?",
+      "utterance_es": "¿Pueden aparecer criaturas sobre alfombras?",
+      "palabras_clave_es": "criaturas | aparición | alfombras"
+    },
+    {
+      "id_pregunta": "353329",
+      "utterance": "Minecraft - Is there an ingame way to learn how to build a nether portal",
+      "utterance_es": "¿Hay alguna forma de aprender dentro del juego cómo construir un portal al Nether?",
+      "palabras_clave_es": "portal al Nether | construcción | aprendizaje"
+    },
+    {
+      "id_pregunta": "353325",
+      "utterance": "Why won’t the ground take my seed?",
+      "utterance_es": "¿Por qué no puedo plantar mi semilla en el suelo?",
+      "palabras_clave_es": "semilla | suelo | siembra"
+    },
+    {
+      "id_pregunta": "353318",
+      "utterance": "Why are some mobs disappearing?",
+      "utterance_es": "¿Por qué desaparecen algunas criaturas?",
+      "palabras_clave_es": "criaturas | desaparición"
+    },
+    {
+      "id_pregunta": "353192",
+      "utterance": "How many bookcases do you need to get a fortune enchantment (in minecraft)?",
+      "utterance_es": "¿Cuántas librerías necesito para conseguir el encantamiento Fortuna?",
+      "palabras_clave_es": "librerías | encantamiento | Fortuna"
+    },
+    {
+      "id_pregunta": "353071",
+      "utterance": "Can't find nether warts",
+      "utterance_es": "No encuentro verrugas del Nether.",
+      "palabras_clave_es": "verrugas del Nether | búsqueda"
+    },
+    {
+      "id_pregunta": "353067",
+      "utterance": "Is there a way to get yourself to show up on a map?",
+      "utterance_es": "¿Hay alguna forma de que mi ubicación aparezca en un mapa?",
+      "palabras_clave_es": "mapa | ubicación | indicador"
+    },
+    {
+      "id_pregunta": "352898",
+      "utterance": "Minecraft-Lapis Luzuli Drop Distribution",
+      "utterance_es": "Distribución de las cantidades de lapislázuli que suelta una mena en Minecraft.",
+      "palabras_clave_es": "lapislázuli | mena | distribución"
+    },
+    {
+      "id_pregunta": "352860",
+      "utterance": "Is possible to revert a Grass Path to a Grass Block without removing it?",
+      "utterance_es": "¿Puedo convertir un camino de hierba en un bloque de hierba sin quitarlo?",
+      "palabras_clave_es": "camino de hierba | bloque de hierba | conversión"
+    },
+    {
+      "id_pregunta": "352776",
+      "utterance": "Why can't I craft scaffolding in Minecraft 1.14?",
+      "utterance_es": "¿Por qué no puedo fabricar andamios en Minecraft 1.14?",
+      "palabras_clave_es": "andamios | fabricación | 1.14"
+    },
+    {
+      "id_pregunta": "352397",
+      "utterance": "Cactus grows faster with more chunks rendered?",
+      "utterance_es": "¿Los cactus crecen más rápido si se renderizan más chunks?",
+      "palabras_clave_es": "cactus | crecimiento | chunks"
+    },
+    {
+      "id_pregunta": "352133",
+      "utterance": "Is it possible to transfer an enchantment?",
+      "utterance_es": "¿Es posible transferir un encantamiento?",
+      "palabras_clave_es": "encantamiento | transferencia"
+    },
+    {
+      "id_pregunta": "352044",
+      "utterance": "Observer block never working in minecraft",
+      "utterance_es": "El observador nunca funciona en Minecraft.",
+      "palabras_clave_es": "observador | funcionamiento"
+    },
+    {
+      "id_pregunta": "351828",
+      "utterance": "How long does it take for hostile mobs to spawn in Minecraft?",
+      "utterance_es": "¿Cuánto tardan en aparecer las criaturas hostiles en Minecraft?",
+      "palabras_clave_es": "criaturas hostiles | aparición | tiempo"
+    },
+    {
+      "id_pregunta": "351724",
+      "utterance": "Are pre-existing Villagers affected by workstations?",
+      "utterance_es": "¿Los bloques de trabajo afectan a los aldeanos que ya existían?",
+      "palabras_clave_es": "aldeanos | bloques de trabajo"
+    },
+    {
+      "id_pregunta": "351713",
+      "utterance": "How to unassign a 1.14 Minecraft Villager's career in survival, no villager farm",
+      "utterance_es": "¿Cómo le quito la profesión a un aldeano en supervivencia en Minecraft 1.14 sin una granja de aldeanos?",
+      "palabras_clave_es": "aldeano | profesión | supervivencia | 1.14"
+    },
+    {
+      "id_pregunta": "351438",
+      "utterance": "What does this death message mean?",
+      "utterance_es": "¿Qué significa este mensaje de muerte?",
+      "palabras_clave_es": "mensaje de muerte | significado"
+    },
+    {
+      "id_pregunta": "351408",
+      "utterance": "How to view durability again?",
+      "utterance_es": "¿Cómo vuelvo a ver la durabilidad?",
+      "palabras_clave_es": "durabilidad | visualización"
+    },
+    {
+      "id_pregunta": "351294",
+      "utterance": "Building on top of Trapdoors in Vanilla?",
+      "utterance_es": "¿Se puede construir encima de trampillas en Minecraft vanilla?",
+      "palabras_clave_es": "construcción | trampillas | vanilla"
+    },
+    {
+      "id_pregunta": "351044",
+      "utterance": "Is there a way to still have zombie villagers from zombie spawners?",
+      "utterance_es": "¿Todavía pueden salir aldeanos zombis de los generadores de zombis?",
+      "palabras_clave_es": "aldeanos zombis | generadores"
+    },
+    {
+      "id_pregunta": "350642",
+      "utterance": "Wandering Trader Spawning?",
+      "utterance_es": "¿Cómo aparecen los vendedores ambulantes?",
+      "palabras_clave_es": "vendedores ambulantes | aparición"
+    },
+    {
+      "id_pregunta": "350634",
+      "utterance": "Why won't my dark oak saplings grow when placed in a 2x2 square?",
+      "utterance_es": "¿Por qué mis brotes de roble oscuro no crecen en un cuadrado de dos por dos?",
+      "palabras_clave_es": "roble oscuro | brotes | crecimiento"
+    },
+    {
+      "id_pregunta": "350517",
+      "utterance": "Will Villagers maintain their Profession from 1.13?",
+      "utterance_es": "¿Conservarán los aldeanos su profesión de la versión 1.13?",
+      "palabras_clave_es": "aldeanos | profesión | 1.13"
+    },
+    {
+      "id_pregunta": "349323",
+      "utterance": "How the snow/ice patches in mountain biomes are calculated?",
+      "utterance_es": "¿Cómo se determinan las zonas de nieve y hielo en los biomas de montaña?",
+      "palabras_clave_es": "nieve | hielo | montañas"
+    },
+    {
+      "id_pregunta": "349257",
+      "utterance": "Out of every 100 hostile mobs that spawn during the night, how many on average are enderman?",
+      "utterance_es": "De cada cien criaturas hostiles que aparecen por la noche, ¿cuántas son endermen en promedio?",
+      "palabras_clave_es": "criaturas hostiles | endermen | noche | proporción"
+    },
+    {
+      "id_pregunta": "349234",
+      "utterance": "Villagers 'willing' but no hearts...what's wrong?",
+      "utterance_es": "Mis aldeanos están dispuestos a reproducirse, pero no muestran corazones. ¿Qué ocurre?",
+      "palabras_clave_es": "aldeanos | reproducción | corazones"
+    },
+    {
+      "id_pregunta": "349186",
+      "utterance": "Do cave spiders only spawn from their respective spawners or do they also spawn naturally in abandoned mineshafts?",
+      "utterance_es": "¿Las arañas de cueva solo salen de generadores o también aparecen naturalmente en minas abandonadas?",
+      "palabras_clave_es": "arañas de cueva | generadores | minas abandonadas"
+    },
+    {
+      "id_pregunta": "349119",
+      "utterance": "Villager not breeding still",
+      "utterance_es": "Mi aldeano sigue sin reproducirse.",
+      "palabras_clave_es": "aldeano | reproducción"
+    },
+    {
+      "id_pregunta": "349057",
+      "utterance": "Do carrots need to be within a certain range of the player to grow?",
+      "utterance_es": "¿Las zanahorias necesitan estar a cierta distancia del jugador para crecer?",
+      "palabras_clave_es": "zanahorias | crecimiento | distancia"
+    },
+    {
+      "id_pregunta": "348766",
+      "utterance": "How to get rid of blazes near a spawner",
+      "utterance_es": "¿Cómo elimino los blazes que hay cerca de un generador?",
+      "palabras_clave_es": "blazes | generador | combate"
+    },
+    {
+      "id_pregunta": "348702",
+      "utterance": "Minecraft, mining a enchantment table",
+      "utterance_es": "Romper una mesa de encantamientos en Minecraft.",
+      "palabras_clave_es": "mesa de encantamientos | romper"
+    },
+    {
+      "id_pregunta": "348596",
+      "utterance": "Breeding turtles",
+      "utterance_es": "Reproducción de tortugas.",
+      "palabras_clave_es": "tortugas | reproducción"
+    },
+    {
+      "id_pregunta": "348453",
+      "utterance": "My Minecraft villagers won't stop throwing food at each other",
+      "utterance_es": "Mis aldeanos no dejan de lanzarse comida unos a otros.",
+      "palabras_clave_es": "aldeanos | comida | intercambio"
+    },
+    {
+      "id_pregunta": "348422",
+      "utterance": "Too many iron golems in snapshot 19w13b",
+      "utterance_es": "Hay demasiados gólems de hierro en la snapshot 19w13b.",
+      "palabras_clave_es": "gólems de hierro | población | 19w13b"
+    },
+    {
+      "id_pregunta": "348203",
+      "utterance": "Minecraft villagers won’t breed",
+      "utterance_es": "Mis aldeanos no se reproducen en Minecraft.",
+      "palabras_clave_es": "aldeanos | reproducción"
+    },
+    {
+      "id_pregunta": "348067",
+      "utterance": "What makes a building classify as a house for villagers in 1.14",
+      "utterance_es": "¿Qué hace que un edificio cuente como casa para los aldeanos en la versión 1.14?",
+      "palabras_clave_es": "aldeanos | casa | requisitos | 1.14"
+    },
+    {
+      "id_pregunta": "347903",
+      "utterance": "Does fire aspect on a sword destroy mob drops?",
+      "utterance_es": "¿Aspecto Ígneo en una espada destruye el botín de las criaturas?",
+      "palabras_clave_es": "Aspecto Ígneo | espada | botín"
+    },
+    {
+      "id_pregunta": "347716",
+      "utterance": "Portal doesn't look to above the Nether ceiling",
+      "utterance_es": "Mi portal no se enlaza con el que está sobre el techo del Nether.",
+      "palabras_clave_es": "portal | enlace | techo del Nether"
+    },
+    {
+      "id_pregunta": "347244",
+      "utterance": "Why are slimes not spawning in a slime chunk?",
+      "utterance_es": "¿Por qué no aparecen slimes en un chunk de slimes?",
+      "palabras_clave_es": "slimes | chunk | aparición"
+    },
+    {
+      "id_pregunta": "346974",
+      "utterance": "Random spawn location despite sleeping in a bed",
+      "utterance_es": "Aparezco en un lugar aleatorio aunque dormí en una cama.",
+      "palabras_clave_es": "aparición | cama | ubicación"
+    },
+    {
+      "id_pregunta": "346017",
+      "utterance": "In Minecraft, how can I merge info from two map items while exploring?",
+      "utterance_es": "¿Cómo combino la información de dos mapas mientras exploro?",
+      "palabras_clave_es": "mapas | exploración | combinación"
+    },
+    {
+      "id_pregunta": "345874",
+      "utterance": "Why are creepers afraid of cats?",
+      "utterance_es": "¿Por qué los creepers tienen miedo de los gatos?",
+      "palabras_clave_es": "creepers | gatos | comportamiento"
+    },
+    {
+      "id_pregunta": "345719",
+      "utterance": "What block is the slowest to break with pickaxe?",
+      "utterance_es": "¿Qué bloque tarda más en romperse con un pico?",
+      "palabras_clave_es": "bloques | pico | tiempo de minería"
+    },
+    {
+      "id_pregunta": "345616",
+      "utterance": "Will armor protection enchantments stack in minecraft",
+      "utterance_es": "¿Se acumulan los encantamientos de Protección de la armadura?",
+      "palabras_clave_es": "Protección | encantamientos | armadura"
+    },
+    {
+      "id_pregunta": "345444",
+      "utterance": "Are you more likely to find a monster in a cave during the day?",
+      "utterance_es": "¿Es más probable encontrar un monstruo en una cueva durante el día?",
+      "palabras_clave_es": "monstruos | cueva | día"
+    },
+    {
+      "id_pregunta": "345383",
+      "utterance": "Can you breed fish in Minecraft?",
+      "utterance_es": "¿Se pueden reproducir peces en Minecraft?",
+      "palabras_clave_es": "peces | reproducción"
+    },
+    {
+      "id_pregunta": "345360",
+      "utterance": "Can I get a lightning with chanelling trident during a storm in a no-rain biome?",
+      "utterance_es": "¿Puedo invocar un rayo con un tridente con Canalización durante una tormenta en un bioma sin lluvia?",
+      "palabras_clave_es": "tridente | Canalización | rayo | bioma"
+    },
+    {
+      "id_pregunta": "345235",
+      "utterance": "Iron golem fall damage",
+      "utterance_es": "Daño por caída de los gólems de hierro.",
+      "palabras_clave_es": "gólems de hierro | caída | daño"
+    },
+    {
+      "id_pregunta": "345188",
+      "utterance": "What counts as a 'player kill' for purposes of mob loot/XP?",
+      "utterance_es": "¿Qué cuenta como una muerte causada por el jugador para obtener botín o experiencia?",
+      "palabras_clave_es": "jugador | muerte | botín | experiencia"
+    },
+    {
+      "id_pregunta": "345168",
+      "utterance": "Is there a way to turn a witch into a villager?",
+      "utterance_es": "¿Hay alguna forma de convertir una bruja en aldeano?",
+      "palabras_clave_es": "bruja | aldeano | conversión"
+    },
+    {
+      "id_pregunta": "345040",
+      "utterance": "Why are my creepers not spawning?",
+      "utterance_es": "¿Por qué no aparecen mis creepers?",
+      "palabras_clave_es": "creepers | aparición"
+    },
+    {
+      "id_pregunta": "344627",
+      "utterance": "How do you put armor on a Horse in Minecraft 1.12.2",
+      "utterance_es": "¿Cómo le pongo armadura a un caballo en Minecraft 1.12.2?",
+      "palabras_clave_es": "caballo | armadura | 1.12.2"
+    },
+    {
+      "id_pregunta": "344544",
+      "utterance": "I killed a naturally spawning iron golem. How do I fix my village reputation?",
+      "utterance_es": "Maté a un gólem de hierro que apareció naturalmente. ¿Cómo recupero mi reputación en la aldea?",
+      "palabras_clave_es": "gólem de hierro | reputación | aldea"
+    },
+    {
+      "id_pregunta": "344356",
+      "utterance": "I found a stronghold, searched for more than an hour, but I CANNOT FIND THE END PORTAL!",
+      "utterance_es": "Encontré una fortaleza y llevo más de una hora buscando, pero no encuentro el portal del End.",
+      "palabras_clave_es": "fortaleza | portal del End | búsqueda"
+    },
+    {
+      "id_pregunta": "344300",
+      "utterance": "How do protective enchantments work on equippable non-armor items (elytra, mob/player heads)?",
+      "utterance_es": "¿Cómo funcionan los encantamientos de protección en objetos equipables que no son armaduras, como élitros o cabezas?",
+      "palabras_clave_es": "encantamientos | protección | élitros | cabezas"
+    },
+    {
+      "id_pregunta": "344297",
+      "utterance": "In minecraft, how does armor and the unbreaking enchantment work, specifically?",
+      "utterance_es": "¿Cómo interactúan exactamente la armadura y el encantamiento Irrompibilidad?",
+      "palabras_clave_es": "armadura | Irrompibilidad"
+    },
+    {
+      "id_pregunta": "344138",
+      "utterance": "My woodland explorer map doesn't have an icon on it",
+      "utterance_es": "Mi mapa de exploración del bosque no tiene ningún icono.",
+      "palabras_clave_es": "mapa de exploración | bosque | icono"
+    },
+    {
+      "id_pregunta": "344134",
+      "utterance": "What's the proper name for the 'Food Bars'",
+      "utterance_es": "¿Cómo se llama correctamente la barra de comida?",
+      "palabras_clave_es": "barra de comida | nombre"
+    },
+    {
+      "id_pregunta": "343542",
+      "utterance": "Is it possible to change villager trades?",
+      "utterance_es": "¿Se pueden cambiar las ofertas de los aldeanos?",
+      "palabras_clave_es": "aldeanos | ofertas | comercio"
+    },
+    {
+      "id_pregunta": "341869",
+      "utterance": "How do I easily dispatch a ghast in Minecraft?",
+      "utterance_es": "¿Cómo derroto fácilmente a un ghast en Minecraft?",
+      "palabras_clave_es": "ghast | combate | Nether"
+    },
+    {
+      "id_pregunta": "341312",
+      "utterance": "How do you fly with elytra wings",
+      "utterance_es": "¿Cómo vuelo con las élitros?",
+      "palabras_clave_es": "élitros | vuelo"
+    },
+    {
+      "id_pregunta": "339536",
+      "utterance": "Minecraft 1.13.1 Villagers won't breed",
+      "utterance_es": "Mis aldeanos no se reproducen en Minecraft 1.13.1.",
+      "palabras_clave_es": "aldeanos | reproducción | 1.13.1"
+    },
+    {
+      "id_pregunta": "339402",
+      "utterance": "Invisible spiders?",
+      "utterance_es": "¿Existen arañas invisibles?",
+      "palabras_clave_es": "arañas | invisibilidad"
+    },
+    {
+      "id_pregunta": "338271",
+      "utterance": "Can minecraft endermen spawn with dirt or grass?",
+      "utterance_es": "¿Pueden aparecer endermen con bloques de tierra o hierba?",
+      "palabras_clave_es": "endermen | aparición | tierra | hierba"
+    },
+    {
+      "id_pregunta": "338171",
+      "utterance": "Is it possible to get monster spawners in minecraft",
+      "utterance_es": "¿Es posible conseguir generadores de monstruos en Minecraft?",
+      "palabras_clave_es": "generadores de monstruos | obtención"
+    },
+    {
+      "id_pregunta": "337340",
+      "utterance": "Is It Possible To Light The End Portal With A Flint And Steel",
+      "utterance_es": "¿Se puede encender el portal del End con un mechero?",
+      "palabras_clave_es": "portal del End | mechero | activación"
+    },
+    {
+      "id_pregunta": "337314",
+      "utterance": "In an extreme hills biome, at what level does snow appear?",
+      "utterance_es": "¿A qué altura aparece la nieve en un bioma de colinas extremas?",
+      "palabras_clave_es": "nieve | altura | colinas extremas"
+    },
+    {
+      "id_pregunta": "336311",
+      "utterance": "Is snow a transparent block?",
+      "utterance_es": "¿La nieve es un bloque transparente?",
+      "palabras_clave_es": "nieve | transparencia | bloques"
+    },
+    {
+      "id_pregunta": "334483",
+      "utterance": "Why aren't my turtles breeding?",
+      "utterance_es": "¿Por qué mis tortugas no se reproducen?",
+      "palabras_clave_es": "tortugas | reproducción"
+    },
+    {
+      "id_pregunta": "334322",
+      "utterance": "Minecraft Pushable Blocks",
+      "utterance_es": "Bloques que se pueden empujar en Minecraft.",
+      "palabras_clave_es": "bloques | empujar"
+    },
+    {
+      "id_pregunta": "333810",
+      "utterance": "Why does this piston get power?",
+      "utterance_es": "¿Por qué recibe energía este pistón?",
+      "palabras_clave_es": "pistón | energía"
+    },
+    {
+      "id_pregunta": "333588",
+      "utterance": "Why can't I mine Iron Ore in Minecraft?",
+      "utterance_es": "¿Por qué no puedo extraer mena de hierro en Minecraft?",
+      "palabras_clave_es": "mena de hierro | minería | herramienta"
+    },
+    {
+      "id_pregunta": "333254",
+      "utterance": "Why do my villagers run towards zombies",
+      "utterance_es": "¿Por qué mis aldeanos corren hacia los zombis?",
+      "palabras_clave_es": "aldeanos | zombis | comportamiento"
+    },
+    {
+      "id_pregunta": "333231",
+      "utterance": "Can I find sugarcane in Mutated Mesa Forest Plateau biome?",
+      "utterance_es": "¿Puedo encontrar caña de azúcar en el bioma de meseta boscosa de mesa mutada?",
+      "palabras_clave_es": "caña de azúcar | bioma | meseta boscosa de mesa mutada"
+    },
+    {
+      "id_pregunta": "332795",
+      "utterance": "Why are my villagers acting so strangely?",
+      "utterance_es": "¿Por qué mis aldeanos se comportan de forma tan extraña?",
+      "palabras_clave_es": "aldeanos | comportamiento"
+    },
+    {
+      "id_pregunta": "332022",
+      "utterance": "My Villagers won't breed",
+      "utterance_es": "Mis aldeanos no se reproducen.",
+      "palabras_clave_es": "aldeanos | reproducción"
+    },
+    {
+      "id_pregunta": "331775",
+      "utterance": "Dealing with angry iron golems without a bow",
+      "utterance_es": "¿Cómo me enfrento a gólems de hierro enfadados sin usar un arco?",
+      "palabras_clave_es": "gólems de hierro | combate | arco"
+    },
+    {
+      "id_pregunta": "331733",
+      "utterance": "How to make a red shield",
+      "utterance_es": "¿Cómo hago un escudo rojo?",
+      "palabras_clave_es": "escudo | rojo | fabricación"
+    },
+    {
+      "id_pregunta": "331418",
+      "utterance": "Where do you get Lapis Lazuli on Minecraft?",
+      "utterance_es": "¿Dónde consigo lapislázuli en Minecraft?",
+      "palabras_clave_es": "lapislázuli | búsqueda | minería"
+    },
+    {
+      "id_pregunta": "331350",
+      "utterance": "How do you respawn the Ender Dragon?",
+      "utterance_es": "¿Cómo vuelvo a invocar al dragón del End?",
+      "palabras_clave_es": "dragón del End | reinvocación"
+    },
+    {
+      "id_pregunta": "329672",
+      "utterance": "Minecraft : nether portals issues",
+      "utterance_es": "Problemas con los portales del Nether en Minecraft.",
+      "palabras_clave_es": "portales del Nether | problemas"
+    },
+    {
+      "id_pregunta": "328386",
+      "utterance": "How can I bypass the \"too expensive\" cap for the anvil in Minecraft?",
+      "utterance_es": "¿Cómo evito el límite de demasiado caro del yunque en Minecraft?",
+      "palabras_clave_es": "yunque | demasiado caro | límite"
+    },
+    {
+      "id_pregunta": "327826",
+      "utterance": "What will happen if I move a villager out of his village?",
+      "utterance_es": "¿Qué pasa si saco a un aldeano de su aldea?",
+      "palabras_clave_es": "aldeano | aldea | traslado"
+    },
+    {
+      "id_pregunta": "327343",
+      "utterance": "Do villagers lose food every time they enter breeding mode?",
+      "utterance_es": "¿Los aldeanos gastan comida cada vez que entran en modo de reproducción?",
+      "palabras_clave_es": "aldeanos | comida | reproducción"
+    },
+    {
+      "id_pregunta": "327122",
+      "utterance": "Nether portal mismatches",
+      "utterance_es": "Los portales del Nether no coinciden.",
+      "palabras_clave_es": "portales del Nether | enlace | destino"
+    },
+    {
+      "id_pregunta": "326756",
+      "utterance": "How do you prevent monster spawn but not animals?",
+      "utterance_es": "¿Cómo evito que aparezcan monstruos sin impedir que aparezcan animales?",
+      "palabras_clave_es": "monstruos | animales | aparición"
+    },
+    {
+      "id_pregunta": "326699",
+      "utterance": "In what blocks could mobs spawn?",
+      "utterance_es": "¿Sobre qué bloques pueden aparecer criaturas?",
+      "palabras_clave_es": "bloques | criaturas | aparición"
+    },
+    {
+      "id_pregunta": "326307",
+      "utterance": "Could two packs spawn in the exact same block within seconds?",
+      "utterance_es": "¿Pueden aparecer dos grupos de criaturas en el mismo bloque con segundos de diferencia?",
+      "palabras_clave_es": "criaturas | grupos | aparición"
+    },
+    {
+      "id_pregunta": "325251",
+      "utterance": "How can you spawn ender dragon after you kill it?",
+      "utterance_es": "¿Cómo hago aparecer otra vez al dragón del End después de matarlo?",
+      "palabras_clave_es": "dragón del End | reinvocación"
+    },
+    {
+      "id_pregunta": "324866",
+      "utterance": "Myth: Will low light reduce spawn rates?",
+      "utterance_es": "¿Es un mito que la poca luz reduce la aparición de criaturas?",
+      "palabras_clave_es": "luz | criaturas | aparición"
+    },
+    {
+      "id_pregunta": "324024",
+      "utterance": "How many times do you have to hit an Enderman with a diamond sword?",
+      "utterance_es": "¿Cuántos golpes con una espada de diamante hacen falta para matar a un enderman?",
+      "palabras_clave_es": "enderman | espada de diamante | golpes"
+    },
+    {
+      "id_pregunta": "323421",
+      "utterance": "How to kill creepers without dying?",
+      "utterance_es": "¿Cómo mato creepers sin morir?",
+      "palabras_clave_es": "creepers | combate | supervivencia"
+    },
+    {
+      "id_pregunta": "323034",
+      "utterance": "Can't mine diamond in Minecraft?",
+      "utterance_es": "No puedo extraer diamante en Minecraft.",
+      "palabras_clave_es": "diamante | minería | herramienta"
+    },
+    {
+      "id_pregunta": "323024",
+      "utterance": "What is the average number of chests that generate per mineshaft?",
+      "utterance_es": "¿Cuántos cofres se generan en promedio en una mina abandonada?",
+      "palabras_clave_es": "cofres | mina abandonada | generación"
+    },
+    {
+      "id_pregunta": "322494",
+      "utterance": "What is the exact spawning area of an iron golem within a village?",
+      "utterance_es": "¿Cuál es la zona exacta en la que puede aparecer un gólem de hierro dentro de una aldea?",
+      "palabras_clave_es": "gólem de hierro | aldea | zona de aparición"
+    }
+  ]
+}

@@ -1,0 +1,1521 @@
+{
+  "412689": {
+    "utterance": "Why do lightning strikes sometimes bypass lightning rods and hit nearby blocks instead?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "fabricar_construir",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "412368": {
+    "utterance": "Redstone distance limit",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "fabricar_construir",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "409447": {
+    "utterance": "Minecraft 1.0 Can't craft flint and steel",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "fabricar_construir",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "400430": {
+    "utterance": "Are blocks in hand considered items?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "fabricar_construir",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "392015": {
+    "utterance": "Is it possible to drop a redstone torch so it powers something?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "fabricar_construir",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "387804": {
+    "utterance": "Is there a way to hold back water sources without using a bunch of ugly signs or fence gates?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "fabricar_construir",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "382015": {
+    "utterance": "how do you stop water flowing from a bubble column in minecraft",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "fabricar_construir",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "380519": {
+    "utterance": "Is there a block that falls when stepped on in Minecraft?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "fabricar_construir",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "375028": {
+    "utterance": "Why is this redstone dust not powered?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "fabricar_construir",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "356367": {
+    "utterance": "Does lava include similar pattern of flowing just like water?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "fabricar_construir",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "352044": {
+    "utterance": "Observer block never working in minecraft",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "fabricar_construir",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "333810": {
+    "utterance": "Why does this piston get power?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "fabricar_construir",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "412532": {
+    "utterance": "Can you spawn in water in Minecraft?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "explorar_mundo",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "412434": {
+    "utterance": "Minecraft effects show that a stronghold is near way",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "explorar_mundo",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "360684": {
+    "utterance": "How can I identify a Taiga Biome so I can find a wolf?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "explorar_mundo",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "354418": {
+    "utterance": "Are the coordinates 0 0 always in a spawn chunk?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "explorar_mundo",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "402990": {
+    "utterance": "Mob Spawning/Despawning",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "sobrevivir_combates",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "389463": {
+    "utterance": "Pillagers don't attack anymore in Minecraft Java Edition update 1.17",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "sobrevivir_combates",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "387363": {
+    "utterance": "Low wither skeleton spawn rates",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "sobrevivir_combates",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "384315": {
+    "utterance": "Minecraft Villagers vanish",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "sobrevivir_combates",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "383767": {
+    "utterance": "Minecraft survival House",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "sobrevivir_combates",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "367464": {
+    "utterance": "How to stop endermen from taking blocks without cheats",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "sobrevivir_combates",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "357775": {
+    "utterance": "What is the minecraft armor equation",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "sobrevivir_combates",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "351438": {
+    "utterance": "What does this death message mean?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "sobrevivir_combates",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "345168": {
+    "utterance": "Is there a way to turn a witch into a villager?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "sobrevivir_combates",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "339402": {
+    "utterance": "Invisible spiders?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "sobrevivir_combates",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "326307": {
+    "utterance": "Could two packs spawn in the exact same block within seconds?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "sobrevivir_combates",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "400718": {
+    "utterance": "Odds of 9 diamonds from 8 ore with fortune 3?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "encantar_equipo",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "372002": {
+    "utterance": "Double enchantment glitch in Minecraft",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "encantar_equipo",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "356864": {
+    "utterance": "Durability not shown even not after using items for a while",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "encantar_equipo",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "328386": {
+    "utterance": "How can I bypass the \"too expensive\" cap for the anvil in Minecraft?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "encantar_equipo",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "395407": {
+    "utterance": "Minecraft Nether ceiling - portals not linking",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "hacer_portal_nether",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "394808": {
+    "utterance": "What are the benefits of breaking your first nether portal?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "hacer_portal_nether",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "355436": {
+    "utterance": "Minecraft 1.14.4 Horse Not Going Through Nether Portal",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "hacer_portal_nether",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "347716": {
+    "utterance": "Portal doesn't look to above the Nether ceiling",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "hacer_portal_nether",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "329672": {
+    "utterance": "Minecraft : nether portals issues",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "hacer_portal_nether",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "379715": {
+    "utterance": "What's the fastest way to transport mobs vertically in the Nether?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "sobrevivir_nether",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "387693": {
+    "utterance": "Why doesn't the diamonds trick work in minecraft 1.17?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "buscar_diamantes",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "390975": {
+    "utterance": "Can Villager Bed Assignments be Forced?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "gestionar_granjas",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "387162": {
+    "utterance": "Temporarily disabling a mob spawner farm?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "gestionar_granjas",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "384927": {
+    "utterance": "How to spawn a golem?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "gestionar_granjas",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "372114": {
+    "utterance": "ImpulseSV's villager breeder not working in 1.16.1?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "gestionar_granjas",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "359370": {
+    "utterance": "Chunk loading with farms",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "gestionar_granjas",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "352397": {
+    "utterance": "Cactus grows faster with more chunks rendered?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "gestionar_granjas",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "349323": {
+    "utterance": "How the snow/ice patches in mountain biomes are calculated?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "gestionar_granjas",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "348422": {
+    "utterance": "Too many iron golems in snapshot 19w13b",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "gestionar_granjas",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "332795": {
+    "utterance": "Why are my villagers acting so strangely?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "gestionar_granjas",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "365462": {
+    "utterance": "What specific criteria are required to create a house for a villager in Minecraft?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "comerciar_aldeanos",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "356726": {
+    "utterance": "Nether warts x villagers?",
+    "estado_revision": "aprobado",
+    "intencion_revisada": "comerciar_aldeanos",
+    "observaciones": "El cuerpo confirma una consulta de supervivencia dentro del alcance. Respuesta y versión pendientes de verificar.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "418944": {
+    "utterance": "Hoppers chain from cactus autofarm to my house is not working",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "418242": {
+    "utterance": "What are the distributions of blocks in a tree?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "417783": {
+    "utterance": "How can auto-bridge builders exist in vanilla Java Minecraft?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "413581": {
+    "utterance": "How do I make a target activate a piston floor door?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "412688": {
+    "utterance": "Why do mobs in my mob farm freeze mid-air when I’m nearby, but move normally when I leave?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "405586": {
+    "utterance": "How do I prevent endermen from teleporting on the top of my XP farm?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "404267": {
+    "utterance": "What is the easiest and fastest way to spawn ghasts on the Nether roof?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "403880": {
+    "utterance": "How do I attach 2 buttons to 2 piston doors?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "403551": {
+    "utterance": "How to get the items in multiple hopper minecarts to end up in one double chest?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "402891": {
+    "utterance": "How do I forcefully duplicate a nether portal?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "402354": {
+    "utterance": "Dropper/Hopper system not working",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "402082": {
+    "utterance": "Why is my Wither Skeleton Farm not working?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "401793": {
+    "utterance": "How can I find Wither kill spots in the nether bedrock roof?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "401377": {
+    "utterance": "Can a cart system between 2 spawners work?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "400258": {
+    "utterance": "How can I prevent a piston from staying extended when a nearby pressure plate is activated?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "396945": {
+    "utterance": "Minecraft Java Simple Raid farm goes directly to \"win\" - raiders unable to spawn?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "395809": {
+    "utterance": "Minecraft fishing problem",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "395282": {
+    "utterance": "Do the spawn chunks stay loaded across dimensions?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "394698": {
+    "utterance": "Can you make a pillager farm with snow blocks?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "394695": {
+    "utterance": "In 1.18.1 is the mob generation different for my mob farms?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "394343": {
+    "utterance": "Effective Path Finding Mob Farm",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "394066": {
+    "utterance": "How does Pistons priority work?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "392635": {
+    "utterance": "What to do with a village too close to my Iron Farm?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "391314": {
+    "utterance": "Hopper disabling with redstone",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "390340": {
+    "utterance": "Mob Farm Spawning Issues",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "388015": {
+    "utterance": "Minecraft(Java edition) Mob farm will not kill spiders",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "387990": {
+    "utterance": "Help with comparator and Hopper (Minecraft Java edition)",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "387952": {
+    "utterance": "Is there a way to keep this redstone separated?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "384708": {
+    "utterance": "Why doesn't my mob grinder work?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "383400": {
+    "utterance": "Would a normal spider spawner work if I built a farm meant for cave spiders",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "383295": {
+    "utterance": "How can you build a moving ship in Minecraft?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "383272": {
+    "utterance": "How to break a sand block without touching it in Minecraft?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "382667": {
+    "utterance": "Wither skeleton spawning",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "381194": {
+    "utterance": "Iron golem farm doesnt work",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "380327": {
+    "utterance": "When did redstone dust change its redirection behavior with torches?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "380161": {
+    "utterance": "What is the rarest item you can find while fishing in Minecraft?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "379847": {
+    "utterance": "Is it possible to suppress damage from a falling anvil?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "378407": {
+    "utterance": "Minecraft: If you only want mobs to spawn from y = 63 and above, what is the optimal y level in the sky to AFK at?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "377928": {
+    "utterance": "How often is the village census taken?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "375048": {
+    "utterance": "Which blocks are soft powered?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "372588": {
+    "utterance": "Which changes from updates will break (semi-)automated farms when upgrading from 1.8.8 to 1.16.1+ in Minecraft Java Edition?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "371879": {
+    "utterance": "How to lock a hopper once it has picked up an item?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "371800": {
+    "utterance": "Viability of quickly farming ender eyes from pre-1.8 villager trades",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "370854": {
+    "utterance": "How to enable redstone wiring with a flick of a lever?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "368525": {
+    "utterance": "Mob Spawner not spawning anything",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "367950": {
+    "utterance": "Can I automate crafting in Minecraft Java edition?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "367947": {
+    "utterance": "Keep the Nether loaded",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "365950": {
+    "utterance": "Is it possible to destroy a village?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "365734": {
+    "utterance": "How could I make a spawn platform for wandering traders in order to get Nautilus shells?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "364439": {
+    "utterance": "Why is my sticky piston not extending?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "363748": {
+    "utterance": "Why does my mob farm not work?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "362832": {
+    "utterance": "Some pistons won't extend in complex creations",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "362724": {
+    "utterance": "How to alternate redstone signal?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "361985": {
+    "utterance": "Redstone Torch activating pistons - bug or feature?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "360502": {
+    "utterance": "Eject a villager from a minecart to the left",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "359627": {
+    "utterance": "Water stream push force too small",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "357530": {
+    "utterance": "The case of the dead sheep",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "357306": {
+    "utterance": "My pistons will not move unless I change the delay of a repeater",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "357291": {
+    "utterance": "Having trouble positioning my map art in Minecraft",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "356708": {
+    "utterance": "Skeleton Spawner - How far do you need to move skeletons to spawn more?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "356655": {
+    "utterance": "Minecraft 1.14.4 Sky Mob Farms?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "356520": {
+    "utterance": "Witches not spawning as they should",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "355954": {
+    "utterance": "Squid isn't spawning in my farm (plz help)",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "355715": {
+    "utterance": "Does the iron weighted pressure plate work under blocks. If not? How can i get it to work?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "355325": {
+    "utterance": "No Mobs Spawning in Mob Grinder",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "355260": {
+    "utterance": "Why is my squid farm not spawning squids?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "355087": {
+    "utterance": "What 2 block tall mob in Minecraft drops the most xp?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "354567": {
+    "utterance": "Why won't my piston push?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "349014": {
+    "utterance": "What fraction of all possible crafting recipes in Minecraft are currently used?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "348862": {
+    "utterance": "How can I get water to fill a volume in Minecraft",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "348495": {
+    "utterance": "Village Validation Distance Criteria",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "346669": {
+    "utterance": "In survival, how many blocks away from a mob spawner do i have to be for it to work?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "343504": {
+    "utterance": "Redstone to detect \"falling\" (self closing trapdoor)",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "340201": {
+    "utterance": "Mobs won’t spawn in mob spawner in the sky, but they do spawn on sea level",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "338508": {
+    "utterance": "Is there any information about the coral reef generation algorithm or a reference of possible coral structures?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "336546": {
+    "utterance": "What Makes Chunks Eligible for Spawning?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "336508": {
+    "utterance": "Did Minecraft 1.13 change the way iron golems spawn?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "332011": {
+    "utterance": "No slime spawning in slime chunk 2018 1.12.1",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "325566": {
+    "utterance": "Can I make my nether tunnel work in unloaded chunks?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Circuitos, granjas especializadas, estadísticas o automatizaciones que exceden el nivel inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "409785": {
+    "utterance": "How to get end portal to generate outside the frame",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "405704": {
+    "utterance": "Can I orientate blocks that have the same texture?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "404555": {
+    "utterance": "Why is the fishing rod so helpful for PvP in old combat?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "404378": {
+    "utterance": "How do I find spectral arrows in Survival mode and in the Creative inventory?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "403389": {
+    "utterance": "Is it still possible to see where mobs can spawn by pressing F7 in Minecraft?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "402349": {
+    "utterance": "Ruined portal Nether in overworld",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "399992": {
+    "utterance": "How to completely get rid of the ice in the biome?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "399121": {
+    "utterance": "Nether roof portal is generating new portals in trees instead of linking to existing one",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "398091": {
+    "utterance": "Minecraft all mob farm not working on 1.19",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "396238": {
+    "utterance": "How to get rid of the Ender Dragon spawned under the bedrock?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "394848": {
+    "utterance": "How does the underside End Portal glitch work?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "392735": {
+    "utterance": "Find a Minecraft base with just an image and world seed",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "391766": {
+    "utterance": "No mobs are spawning in my mob farm",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "390924": {
+    "utterance": "How long does it take to break obsidian with Mining Fatigue 255?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "390886": {
+    "utterance": "How does minecraft generate biomes in 1.17",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "389392": {
+    "utterance": "Unlock a redstone repeater after a period of time",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "387922": {
+    "utterance": "Minecraft melee mobs don't attack",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "387606": {
+    "utterance": "Is there a way to get my librarians back after they were just killed by zombies?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "386881": {
+    "utterance": "How can I heal the most health while outside of the world border?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "386356": {
+    "utterance": "Hostile Mobs not Spawning in An Area (Edited with WorldEdit)",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "383847": {
+    "utterance": "Why can't a hopper deposit into Large Chests?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "378837": {
+    "utterance": "I have reset my world spawn to a distant place. how can I get back to the original world spawn area?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "369894": {
+    "utterance": "My spawnpoint is the same coords as an End Portal. How do I return to the overworld?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "369146": {
+    "utterance": "Why does Minecraft keep spawn chunks loaded?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "367825": {
+    "utterance": "What do new blocks look like in an earlier version of Minecraft?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "367781": {
+    "utterance": "How to change a block texture but not the item?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "367693": {
+    "utterance": "how to re-texture armor with transparency",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "363376": {
+    "utterance": "How to make army to help in survival mode",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "362698": {
+    "utterance": "Is there a way to prevent water from being placed in front of an observer?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "359976": {
+    "utterance": "Why is my mob farm nor producing any mobs?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "358711": {
+    "utterance": "trapped by a redstone signal?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "358307": {
+    "utterance": "Why can't I break blocks but can place blocks?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "356854": {
+    "utterance": "How do I see item ids and durability?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "355856": {
+    "utterance": "an issue with shields in minecraft 1.14.4",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "355704": {
+    "utterance": "Why isn't my mob spawner working properly in Minecraft 1.14.3?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "355511": {
+    "utterance": "How to make End Portal?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "355415": {
+    "utterance": "Minecraft 1.14.3: Why are hostile mobs not spawning?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "353467": {
+    "utterance": "Iron Golem Spawner Blocks In air?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "352596": {
+    "utterance": "I accidentally set my spawn in the end and I want to get out!",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "347911": {
+    "utterance": "In vanilla Minecraft 1.12.2, without using other tools, is there a way to remove one block and change it with another?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "346923": {
+    "utterance": "How do I get a pig past the world border in Minecraft?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "346916": {
+    "utterance": "Potions of harming won't do damage",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "342171": {
+    "utterance": "Where can I get fish for my Ocelot in a superflat world?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "339687": {
+    "utterance": "Is it possible to manipulate certain areas to spawn structure specific mobs?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "338686": {
+    "utterance": "I think I broke my elytra",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "333878": {
+    "utterance": "When build it breaks the block I just built in minecraft",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "322017": {
+    "utterance": "When a chest is broken in Minecraft how is the location of the dropped items determined?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "El cuerpo confirma comandos, personalización, creativo, mods, servidores específicos u otras ediciones.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "419143": {
+    "utterance": "Why does the same seed and coordinates generate different terrain after upgrading a Minecraft Java world?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "413558": {
+    "utterance": "My Coordinates got moved to the right side. Why? And how do I move them back? (Java 1.21.9)",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "401414": {
+    "utterance": "Why aren’t I getting any new blocks or items in the new snapshots of Minecraft 1.20?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "399087": {
+    "utterance": "Why am I getting attack cooldown when mining if I set attack to a keyboard?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "397645": {
+    "utterance": "Under what conditions will caves be filled with blocks that are not cave_air?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "397427": {
+    "utterance": "Seed generates a completely different world on the same version",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "383882": {
+    "utterance": "I can’t mine or place blocks",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "383327": {
+    "utterance": "Why is my Nether portal warping effect messed up?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "377643": {
+    "utterance": "Shield Attack Glitch. macOS Minecraft glitch",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "375346": {
+    "utterance": "I can't seem to break any blocks while in sneak mode",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "372076": {
+    "utterance": "Why cant I break blocks in minecraft? I can place blocks but i cant break them. Im ready to smash my computer!",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "371969": {
+    "utterance": "Is there a way to get the missing End Exit Gateway Portal back?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "370433": {
+    "utterance": "How to make attack strength icon more visible minecraft 1.15.2",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "367984": {
+    "utterance": "I can't check my coordinates",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "365072": {
+    "utterance": "How do you get new items or blocks on older versions of Minecraft?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "364829": {
+    "utterance": "Im wondering, Can your buildings mess with the world seed in minecraft",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "362753": {
+    "utterance": "Why aren't my mobs spawning?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "356508": {
+    "utterance": "Why do Minecraft coordinates change when I copy my world?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "353757": {
+    "utterance": "I try using the F3 key on Minecraft to look at coordinates but it's not working",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "341605": {
+    "utterance": "Minecraft blocks disappearing",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "340977": {
+    "utterance": "My armor stand continues to keep disappearing",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "337096": {
+    "utterance": "My Minecraft Won't let me break blocks in Survival",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "336352": {
+    "utterance": "Why are end cities not generated in survival, though in creative they are?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "334355": {
+    "utterance": "My F3 Key Won't Show My XYZ Coordinates and Everything I Try Doesn't Work",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "333163": {
+    "utterance": "Will New Chunks Contain New Blocks?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "330322": {
+    "utterance": "Do World customizations affect the seed?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "326880": {
+    "utterance": "Can break but not place Blocks",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "324799": {
+    "utterance": "my stuff keeps being deleted from the nether",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "324642": {
+    "utterance": "How to fix a broken End Gateway in Minecraft Survival?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "322318": {
+    "utterance": "BLOCKS ARE NOT BRAKING",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Diagnóstico técnico, controles, fallos gráficos, archivos o configuración fuera del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "401207": {
+    "utterance": "How did GeorgeNotFound use water on leaves without waterlogging it?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Curiosidades, desafíos, peticiones ambiguas o múltiples objetivos sin una intención única dentro del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "398147": {
+    "utterance": "Which Minecraft Java version first included the Ender Dragon?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Curiosidades, desafíos, peticiones ambiguas o múltiples objetivos sin una intención única dentro del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "392327": {
+    "utterance": "Can you leash the Ender Dragon?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Curiosidades, desafíos, peticiones ambiguas o múltiples objetivos sin una intención única dentro del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "382132": {
+    "utterance": "How can I move within a block?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Curiosidades, desafíos, peticiones ambiguas o múltiples objetivos sin una intención única dentro del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "381426": {
+    "utterance": "Is there a Minecraft seed with a jungle island and a mushroom island in a warm ocean?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Curiosidades, desafíos, peticiones ambiguas o múltiples objetivos sin una intención única dentro del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "380865": {
+    "utterance": "What does it mean when I hear giant gates and chains while mining?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Curiosidades, desafíos, peticiones ambiguas o múltiples objetivos sin una intención única dentro del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "380769": {
+    "utterance": "Least amount of ender pearls and blaze rods to leave the nether? (speedrun)",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Curiosidades, desafíos, peticiones ambiguas o múltiples objetivos sin una intención única dentro del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "375310": {
+    "utterance": "What is the most difficult block to obtain in Minecraft?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Curiosidades, desafíos, peticiones ambiguas o múltiples objetivos sin una intención única dentro del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "372461": {
+    "utterance": "Is a five-block horizontal jump in minecraft legitimately real?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Curiosidades, desafíos, peticiones ambiguas o múltiples objetivos sin una intención única dentro del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "364931": {
+    "utterance": "Why is Mining Fatigue depicted as a spoon?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Curiosidades, desafíos, peticiones ambiguas o múltiples objetivos sin una intención única dentro del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "358981": {
+    "utterance": "How to make slime block not bouncy?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Curiosidades, desafíos, peticiones ambiguas o múltiples objetivos sin una intención única dentro del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  },
+  "330411": {
+    "utterance": "Can anyone tell me where to find/dig in order to find: gold, diamond etc.. in Minecraft?",
+    "estado_revision": "descartado",
+    "intencion_revisada": "",
+    "observaciones": "Curiosidades, desafíos, peticiones ambiguas o múltiples objetivos sin una intención única dentro del alcance inicial.",
+    "metodo_revision": "revision_titulo_y_cuerpo"
+  }
+}

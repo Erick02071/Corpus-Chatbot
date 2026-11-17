@@ -1,0 +1,353 @@
+0|¿Cómo reproduzco aldeanos en Minecraft?|aldeanos, reproducción
+1|¿Aparecen brujas y evocadores en las incursiones de Minecraft?|brujas, evocadores, incursiones
+2|¿Por qué algunos aldeanos dejan de reponer sus ofertas aunque pueden acceder a su mesa de trabajo?|aldeanos, ofertas, reposición, mesa de trabajo
+3|¿Por qué los rayos a veces ignoran los pararrayos y golpean bloques cercanos?|rayos, pararrayos, bloques
+4|¿El huevo del dragón del End es el único objeto que se puede conseguir una sola vez por mundo?|huevo, dragón del End, objetos únicos
+5|¿Pueden aparecer criaturas dentro de mi refugio?|aparición, criaturas, refugio
+6|¿Se puede aparecer dentro del agua en Minecraft?|aparición, agua
+7|¿Hay señales en Minecraft que indiquen que hay una fortaleza del End cerca?|señales, fortaleza del End, localización
+8|¿Cómo evito que aparezcan criaturas hostiles?|aparición, criaturas hostiles
+9|¿Cuál es el límite de distancia de una señal de redstone?|redstone, señal, distancia
+10|¿Qué es la dureza de la armadura?|armadura, dureza
+11|¿Pueden aparecer lobos en chunks antiguos?|lobos, aparición, chunks
+12|¿Cómo evito que entre agua en mi base submarina?|agua, base submarina
+13|Mi aldeano no se convierte en zombi.|aldeano, conversión, zombi
+14|¿Puedo reproducir peces en Minecraft?|reproducción, peces
+15|No puedo fabricar un mechero en Minecraft 1.0.|fabricación, mechero, 1.0
+16|¿Irrompibilidad cambia la experiencia necesaria para reparar por completo el equipo con Reparación?|Irrompibilidad, Reparación, experiencia
+17|¿Los mapas se completan al explorar bajo tierra?|mapas, exploración, subsuelo
+18|¿Cómo saco una tortuga de una barca con cofre sin romper la barca?|tortuga, barca con cofre
+19|La vagoneta con tolva no recoge objetos del bloque que tiene encima.|vagoneta con tolva, objetos, recogida
+20|¿Por qué estos aldeanos y otras criaturas intentan subir a una montaña cercana?|aldeanos, criaturas, comportamiento
+21|¿Dejó de funcionar el método de las manchas de arcilla y grava para encontrar diamantes en Minecraft 1.20?|diamantes, arcilla, grava, 1.20
+22|¿Cómo afecta la distancia del jugador a la aparición de refuerzos de zombis?|zombis, refuerzos, distancia, aparición
+23|¿Qué biomas de Minecraft son cálidos, templados y fríos?|biomas, temperatura
+24|¿Cómo hago que dejen de aparecer saqueadores?|saqueadores, aparición
+25|¿Se puede mantener pulsado el clic derecho para colocar bloques en línea en Java Edition?|colocar bloques, clic derecho, Java Edition
+26|¿Hay alguna forma de conseguir que los aldeanos me compren objetos?|aldeanos, comprar, comercio
+27|¿Pueden aparecer creepers sobre netherrack en la versión 1.20.1?|creepers, netherrack, aparición, 1.20.1
+28|Mi criadero de aldeanos no funciona y muestra partículas de enfado en la versión 1.17.1.|criadero, aldeanos, partículas, 1.17.1
+29|¿Puedo saltar una fogata de un solo salto sin recibir daño?|fogata, salto, daño
+30|Aparición y desaparición de criaturas.|criaturas, aparición, desaparición
+31|¿Por qué mi trigo se destruye justo al madurar aunque tiene agua cerca?|trigo, maduración, agua
+32|¿Qué probabilidad hay de que un aldeano venda tres libros de Reparación a la vez?|aldeano, libros, Reparación, ofertas
+33|¿Es normal que salgan cuatro pollos de un solo huevo?|pollos, huevo, aparición
+34|¿Qué probabilidad hay de obtener nueve diamantes de ocho menas con Fortuna III?|Fortuna III, diamantes, probabilidad
+35|¿Los bloques que llevas en la mano se consideran objetos?|bloques, objetos, inventario
+36|¿Hay un logro por conseguir que un esqueleto muera por su propia flecha?|esqueleto, flecha, logro
+37|¿Hay bloques que un enderman pueda recoger pero no colocar?|enderman, bloques, recoger, colocar
+38|¿Cuál es la forma más rápida de encontrar una ciudad del End?|ciudad del End, exploración
+39|¿Cómo habilito la fabricación de sacos en modo extremo?|sacos, fabricación, modo extremo
+40|¿Con qué frecuencia recogen y colocan bloques los endermen?|endermen, bloques, frecuencia
+41|¿Puede un enderman colocar bloques mientras está en una barca?|enderman, bloques, barca
+42|¿Mueren los aldeanos si hay más aldeanos que camas?|aldeanos, camas, población
+43|¿En qué tablas de botín aparece Reparación?|Reparación, tablas de botín
+44|¿Todos los mapas de Minecraft son iguales?|mapas, diferencias
+45|¿Por qué mis aldeanos no reponen sus ofertas?|aldeanos, ofertas, reposición
+46|¿Cómo encuentro bastiones?|bastiones, localización, Nether
+47|¿Cómo consigo que aparezcan patrullas de saqueadores?|patrullas, saqueadores, aparición
+48|¿Este aldeano es un simplón?|aldeano, simplón, profesión
+49|Esquilar varias ovejas.|esquilar, ovejas
+50|¿Es posible extraer 26 diamantes en 40 minutos o menos?|diamantes, minería, tiempo
+51|¿Cuál es la mejor estrategia para conquistar un bastión con los objetos que tengo?|bastión, estrategia, equipo
+52|¿Cómo puedo encontrar verrugas del Nether si mi fortaleza no tiene ninguna?|verrugas del Nether, fortaleza, búsqueda
+53|¿Las tres primeras ofertas del bibliotecario son libros de Reparación?|bibliotecario, ofertas, Reparación
+54|Los portales del techo del Nether no se enlazan.|portales, techo del Nether, enlace
+55|¿Hay una forma sencilla de evitar que desaparezcan las criaturas sin usar una etiqueta?|criaturas, desaparición, etiqueta
+56|Un aldeano zombi se llevó mis objetos.|aldeano zombi, objetos
+57|¿A través de qué bloques pueden ver las criaturas pero no disparar flechas?|criaturas, visión, bloques, flechas
+58|¿Cuál es la mejor forma de enfrentarse a un edificio lleno de shulkers?|shulkers, combate, edificio
+59|¿Qué distancia pueden saltar las arañas de Minecraft?|arañas, salto, distancia
+60|¿Por qué mi portal apareció sobre el techo del Nether?|portal, techo del Nether, generación
+61|¿Por qué mis aldeanos no se reproducen?|aldeanos, reproducción
+62|¿Qué ventajas tiene romper tu primer portal al Nether?|portal, Nether, romper
+63|¿Hay formas de conseguir verrugas del Nether sin generación natural?|verrugas del Nether, obtención, generación natural
+64|Sin Prisa, ¿qué nivel de Eficiencia necesita un pico para romper piedra al instante?|Eficiencia, Prisa, pico, piedra
+65|¿Se puede soltar una antorcha de redstone para que active algo?|antorcha de redstone, objeto, activación
+66|¿Aparecen caballos en los biomas de desierto?|caballos, desierto, biomas
+67|¿Por qué no aparecen slimes en mi chunk de slimes en el océano?|slimes, chunk, océano, aparición
+68|¿En qué condiciones desaparecen las perlas de ender?|perlas de ender, desaparición
+69|¿Hace falta lanzar una poción arrojadiza de Debilidad para curar a un aldeano zombi?|aldeano zombi, curación, poción, Debilidad
+70|Necesito detalles más específicos sobre la aparición de ahogados.|ahogados, aparición
+71|¿Puede desaparecer un zombi que lleva un objeto o una pieza de armadura en los chunks de aparición?|zombi, desaparición, armadura, chunks de aparición
+72|¿Puedo obligar a cada aldeano a usar una cama concreta?|aldeanos, camas, asignación
+73|Encantar una espada de netherita en la versión 1.16.|encantar, espada, netherita, 1.16
+74|¿Por qué el aldeano granjero planta cultivos distintos de los esperados?|aldeano granjero, cultivos, siembra
+75|Nunca consigo que un animal de granja se quede en modo de reproducción.|animales, reproducción
+76|Si un zombi muere sin intervención del jugador, ¿puede soltar un objeto raro?|zombi, botín, muerte
+77|Los saqueadores ya no atacan en Minecraft Java Edition 1.17.|saqueadores, ataques, 1.17
+78|¿Por qué siguen apareciendo saqueadores cerca de mi casa en un mundo individual y qué puedo hacer?|saqueadores, aparición, casa
+79|¿Los ataques débiles pueden desactivar escudos?|ataques, escudos
+80|¿Hay una forma de contener el agua sin llenar todo de carteles o puertas de valla?|agua, carteles, puertas de valla
+81|¿Se puede colocar un espeleotema sobre una tolva?|espeleotema, tolva, colocación
+82|¿Por qué no funciona el truco para encontrar diamantes en Minecraft 1.17?|diamantes, búsqueda, truco, 1.17
+83|Los aldeanos de Minecraft no se reproducen ni cultivan.|aldeanos, reproducción, cultivos
+84|Aparecen muy pocos esqueletos del Wither.|esqueletos del Wither, aparición
+85|¿En qué orden debo encantar con libros las armaduras, herramientas y armas para gastar menos?|encantamientos, libros, orden, coste
+86|¿Cómo muestro mis coordenadas en Minecraft Java Edition?|coordenadas, Java Edition
+87|¿Cómo cambió exactamente la generación de menas de diamante en la versión 1.18?|diamante, menas, generación, 1.18
+88|¿Todavía pueden salir aldeanos zombis de los generadores de zombis en la versión 1.17?|aldeanos zombis, generadores, 1.17
+89|¿Cómo desactivo temporalmente una granja con generador de criaturas?|granja, generador, desactivar
+90|En la versión 1.16, ¿la armadura aumenta la distancia a la que se detecta una criatura invisible?|criatura invisible, armadura, detección, 1.16
+91|¿La mesa de encantamientos da menos Eficiencia a las herramientas de diamante en la versión 1.17?|mesa de encantamientos, Eficiencia, diamante, 1.17
+92|Busco una lista de las distancias de ataque de las criaturas de Minecraft.|criaturas, ataque, distancia
+93|Busco una lista de alturas y cajas de colisión de las criaturas de Minecraft.|criaturas, altura, hitbox
+94|¿Es mejor usar un hacha o una espada en Minecraft?|hacha, espada, combate
+95|Busco una lista de cómo vuelve a ser neutral cada criatura después de provocarla.|criaturas neutrales, provocación, agresividad
+96|¿Los aldeanos sacan objetos de los cofres en la versión 1.16?|aldeanos, cofres, objetos, 1.16
+97|¿Cuándo deja de ser hostil una criatura neutral hacia un jugador?|criatura neutral, hostilidad
+98|Consejos para encontrar aldeas fácilmente.|aldeas, búsqueda
+99|Los precios de los aldeanos suben por comerciar demasiado.|aldeanos, precios, comercio
+100|¿El agua que cae verticalmente hidrata los cultivos de mi granja?|agua, hidratación, cultivos
+101|¿Cuánto espacio necesitan los brotes de roble oscuro para crecer?|roble oscuro, brotes, espacio
+102|¿Cuánto tardan los lobos domesticados en dejar de atacar?|lobos, domesticación, ataques
+103|¿Cuánto daño hacen los cristales del End a los jugadores?|cristales del End, daño
+104|¿Cómo hago aparecer un gólem?|gólem, creación
+105|¿Las hojas sueltan brotes si las destruye un pistón?|hojas, brotes, pistón
+106|Mis aldeanos desaparecen.|aldeanos, desaparición
+107|¿Los escudos bloquean las explosiones de cristales del End en Java 1.16.5?|escudos, cristales del End, explosiones, 1.16.5
+108|Una casa en supervivencia de Minecraft.|casa, supervivencia
+109|¿Cuánto tarda un pico de diamante con Eficiencia V en romper un bloque de piedra?|pico de diamante, Eficiencia V, piedra, tiempo
+110|¿Cómo retiro un soporte para armaduras sin destruirlo en supervivencia?|soporte para armaduras, retirar, supervivencia
+111|¿Cómo evito el daño de las explosiones de camas en el Nether o el End?|camas, explosiones, Nether, End
+112|¿Cuál es el mayor daño posible con un arma cuerpo a cuerpo en Minecraft?|daño, armas, cuerpo a cuerpo
+113|¿Qué distancia mínima debe haber entre los bloques de trabajo de los aldeanos?|aldeanos, bloques de trabajo, distancia
+114|Encontré unos biomas y quiero saber qué tan rara es esa combinación.|biomas, rareza
+115|¿Cómo evito que entren endermen en mi tienda del End?|endermen, protección, End
+116|Algunos de mis aldeanos no reponen sus ofertas.|aldeanos, ofertas, reposición
+117|¿Por qué obtenemos efectos negativos en vez de descuentos al zombificar aldeanos?|aldeanos, zombificación, descuentos, efectos
+118|¿Puedo poner todos los encantamientos posibles en una espada usando solo libros?|espada, encantamientos, libros
+119|El encantamiento Infinidad no funciona en Minecraft Java.|Infinidad, encantamiento, Java
+120|¿Cómo traslado caballos sin manzanas doradas ni zanahorias?|caballos, traslado, manzanas doradas, zanahorias
+121|¿Cómo evito que el agua salga de una columna de burbujas?|agua, columna de burbujas
+122|¿Qué probabilidad hay de encontrar un portal del End ya completo?|portal del End, probabilidad
+123|Llevo aldeanos a mi base, pero vuelven a su aldea. ¿Por qué?|aldeanos, base, aldea, desplazamiento
+124|¿Tiene ventajas acumular encantamientos compatibles en herramientas, armas y armaduras en versiones antiguas?|encantamientos, herramientas, armas, versiones antiguas
+125|¿Cómo evito hacer un ataque de barrido en Minecraft?|ataque de barrido, combate
+126|Mis aldeanos miran al mismo sitio y no se reproducen aunque les doy comida. ¿Por qué?|aldeanos, reproducción, comida
+127|¿Por qué mis aldeanos muestran corazones al reproducirse y después partículas grises de enfado?|aldeanos, reproducción, corazones, partículas
+128|Ya no puedo montar los striders en el Nether.|striders, montar, Nether
+129|¿Los esqueletos del Wither pueden aparecer sobre cualquier ladrillo del Nether?|esqueletos del Wither, ladrillos del Nether, aparición
+130|¿Cómo se usa un mapa localizador?|mapa localizador, orientación
+131|¿Puedo excavar un lugar oscuro bajo la aldea para que los monstruos aparezcan allí y no arriba?|aldea, criaturas hostiles, aparición, oscuridad
+132|¿Por qué no se reproducen mis aldeanos?|aldeanos, reproducción
+133|¿Hay algún bloque que caiga cuando un jugador lo pisa?|bloques, caída, pisar
+134|¿Por qué estas ovejas se amontonan en un grupo?|ovejas, comportamiento, agrupación
+135|¿Cuál es la forma más rápida de transportar criaturas verticalmente en el Nether?|criaturas, transporte vertical, Nether
+136|¿En qué bloques cambia la velocidad real de minería entre un pico de diamante con Eficiencia IV y uno con Eficiencia V?|pico de diamante, Eficiencia IV, Eficiencia V, velocidad
+137|Los portales del Nether no se enlazan en la versión 1.16.4.|portales del Nether, enlace, 1.16.4
+138|¿A cuántos bloques de distancia cultivan los aldeanos granjeros que no tienen aldea?|aldeanos granjeros, cultivos, distancia
+139|¿Las ciudades del End dejan de generarse a partir de cierta distancia?|ciudades del End, generación, distancia
+140|¿Por qué desaparecen las criaturas en mi mundo de modo extremo?|criaturas, desaparición, modo extremo
+141|¿Cómo derroto al dragón del End con una espada de piedra?|dragón del End, espada de piedra, combate
+142|La oferta de mi aldeano no está bloqueada, pero no puedo comerciar.|aldeano, ofertas, comercio
+143|¿Cómo consigo que los bloques de champiñón se suelten al minarlos?|bloques de champiñón, minería, obtención
+144|¿Por qué no funciona mi criadero de aldeanos en Minecraft 1.16.4?|criadero, aldeanos, 1.16.4
+145|¿Por qué huyó el aldeano que llevé a una aldea abandonada?|aldeano, aldea abandonada, desplazamiento
+146|Si lanzo una perla de ender mientras llevo una criatura atada con una rienda, ¿se teletransporta conmigo?|perla de ender, criatura, rienda, teletransporte
+147|No aparecen criaturas pasivas en los chunks ya generados.|criaturas pasivas, aparición, chunks
+148|¿Cómo funciona la expansión de una aldea?|aldea, expansión
+149|¿Se puede evitar que un piglin se convierta en piglin zombificado en el mundo normal?|piglin, zombificación, mundo normal
+150|¿Pueden pasar criaturas del Nether al mundo normal sin un portal activo en el Nether?|criaturas, Nether, mundo normal, portal
+151|¿Los barcos del End se generan al norte o al sur?|barcos del End, generación, orientación
+152|¿Una tolva puede sacar el combustible de los hornos?|tolva, combustible, horno
+153|¿La posición de las camas afecta al daño que recibe el dragón?|camas, posición, dragón, daño
+154|Un mapa de pared con mapas de escala ampliada en Minecraft.|mapa de pared, escala
+155|Enlazar portales con el techo y la parte inferior del Nether.|portales, enlace, techo del Nether
+156|¿Qué objetos no se pueden procesar ni en el ahumador ni en el alto horno?|objetos, ahumador, alto horno
+157|¿Cuál es la mejor forma de encontrar mi base en Minecraft?|base, búsqueda, orientación
+158|¿Cuál es el alcance máximo en bloques para golpear a otro jugador en PvP?|alcance, golpes, PvP
+159|¿Cómo apago una antorcha de redstone?|antorcha de redstone, apagar
+160|¿Para qué sirven los bloques de champiñón en Minecraft Java Edition?|bloques de champiñón, usos
+161|¿Puedo iluminar una habitación sin antorchas, piedra luminosa ni linternas marinas?|iluminación, habitación, fuentes de luz
+162|¿Para qué sirven las patatas venenosas en Minecraft?|patatas venenosas, comida, usos
+163|¿Se puede obtener una cabeza de dragón matándolo con creepers cargados?|cabeza de dragón, creepers cargados, botín
+164|¿Por qué hay nubes de tormenta sobre las cabezas de mis aldeanos?|aldeanos, partículas, enfado
+165|¿Cómo evito el mensaje de demasiado caro en el yunque de Minecraft?|yunque, demasiado caro, coste
+166|El indicador de mi mapa no se mueve en el Nether en Minecraft Java.|mapa, indicador, Nether
+167|¿Por qué este polvo de redstone no recibe energía?|redstone, energía
+168|¿Pueden aparecer criaturas sobre hilo?|criaturas, aparición, hilo
+169|¿Por qué ya no puedo fabricar una manzana de Notch?|fabricación, manzana de Notch
+170|¿Los aldeanos zombis conservan sus niveles al curarse?|aldeanos zombis, curación, niveles
+171|¿Qué se destruye al volver a invocar al dragón del End?|dragón del End, reinvocación, destrucción
+172|¿Podemos colocar al revés los bloques que tienen orientación?|bloques, orientación, colocación
+173|¿Por qué no funciona el criadero de aldeanos de ImpulseSV en la versión 1.16.1?|criadero, aldeanos, ImpulseSV, 1.16.1
+174|Un posible fallo de encantamientos dobles en Minecraft.|encantamientos dobles, fallo
+175|¿Cómo muestro las coordenadas en Minecraft para PC sin la tecla F3 de mi teclado?|coordenadas, PC, F3
+176|Casi no aparecen slimes.|slimes, aparición
+177|¿Por qué una mitad de mi portal del Nether lleva a un portal distinto?|portal del Nether, enlace, destino
+178|Necesito ayuda con mi criadero de aldeanos.|criadero, aldeanos
+179|Localización y generación de fortalezas del Nether en Minecraft 1.16.|fortalezas del Nether, localización, generación, 1.16
+180|¿A qué altura Y debo construir mi techo de cristal para que los rayos no golpeen mi casa?|altura Y, techo de cristal, rayos, casa
+181|¿Puede un aldeano granjero plantar cultivos sin compostador?|aldeano granjero, cultivos, compostador
+182|¿Por qué el oro sirve de tan poco?|oro, utilidad
+183|Construir puentes mientras camino hacia delante.|puentes, construcción, desplazamiento
+184|¿Un enderman puede teletransportarse sobre bloques de hojas?|enderman, teletransporte, hojas
+185|¿Existen generadores de aldeanos zombis en supervivencia?|generadores, aldeanos zombis, supervivencia
+186|¿Cuánto tarda una tolva en depositar un objeto en un cofre?|tolva, objeto, cofre, tiempo
+187|¿Por qué falla la reproducción de aldeanos en una aldea?|aldeanos, reproducción, aldea
+188|Mi segundo portal del Nether regresa a la ubicación del primer portal en el mundo normal.|portales del Nether, enlace, mundo normal
+189|¿Se puede impedir que aparezcan slimes usando hilo?|slimes, aparición, hilo
+190|¿Se generan menos diamantes en montañas y colinas extremas?|diamantes, generación, montañas, colinas extremas
+191|¿Los blazes necesitan una altura Y concreta para aparecer?|blazes, aparición, altura Y
+192|¿Cómo uso las élitros en Minecraft Java Edition? Estoy en la versión 1.14.30.|élitros, vuelo, Java Edition, 1.14.30
+193|¿Cómo enlazo portales del Nether en la versión 1.15.2?|portales del Nether, enlace, 1.15.2
+194|¿Por qué aparecen hombres cerdo sobre losas?|hombres cerdo, aparición, losas
+195|¿Cómo consigo cuero en Minecraft sin vacas ni conejos?|cuero, obtención, vacas, conejos
+196|¿Cómo evito que los endermen se lleven bloques sin usar trucos?|endermen, bloques, protección
+197|Formas de volver a invocar al dragón del End después de matarlo.|dragón del End, reinvocación
+198|¿Las islas exteriores del End son finitas?|End, islas exteriores, límites
+199|¿Qué requisitos debe cumplir una casa para que la reconozca un aldeano?|aldeano, casa, requisitos
+200|¿Por qué hay tan poca mena de hierro en la coordenada Y igual a 5?|mena de hierro, altura Y, distribución
+201|¿Por qué mis aldeanos no se reproducen en Minecraft vanilla 1.15.2?|aldeanos, reproducción, vanilla, 1.15.2
+202|¿Pueden aparecer criaturas en el agua cerca de las islas de champiñones?|criaturas, aparición, agua, islas de champiñones
+203|¿Cómo llevo un hombre cerdo zombi del Nether al mundo normal?|hombre cerdo zombi, transporte, Nether, mundo normal
+204|¿Cuál es la mejor estrategia para extraer diamantes en Minecraft?|diamantes, minería, estrategia
+205|¿La dificultad general o local afecta a la aparición de criaturas?|dificultad, aparición, criaturas
+206|¿En qué bioma oceánico aparecen más peces?|peces, océano, biomas
+207|Mi tolva no funciona aunque está orientada hacia el cofre.|tolva, cofre, orientación
+208|¿Qué bloque resistente a los ghasts es más fácil de obtener de forma renovable en el Nether?|ghasts, bloques resistentes, renovable, Nether
+209|¿Qué herramienta debo usar para cosechar cacao?|herramienta, cosecha, cacao
+210|¿Dónde aparecen más esmeraldas?|esmeraldas, minería, distribución
+211|¿Es posible quedarse atrapado en el Nether?|Nether, atrapado, salida
+212|¿Cómo evito morir al caer desde una gran altura en Minecraft?|caída, supervivencia, daño
+213|¿Cómo reconozco un bioma de taiga para encontrar un lobo?|taiga, bioma, lobo
+214|Carga de chunks y funcionamiento de las granjas.|chunks, carga, granjas
+215|¿Cómo encuentro una fortaleza del Nether en Minecraft?|fortaleza del Nether, búsqueda
+216|Mi aldeano desapareció de un espacio de uno por dos bloques y no sé qué ocurrió.|aldeano, desaparición, espacio
+217|¿Se atribuye una muerte al jugador si el golpe final lo da un bloque del entorno?|jugador, muerte, entorno, atribución
+218|¿Bastan las vallas para proteger una aldea de las incursiones?|vallas, aldea, incursiones, protección
+219|¿Cuál es la fórmula de la armadura en Minecraft?|armadura, fórmula, daño
+220|¿Por qué mi portal del Nether apareció dentro de una cueva?|portal del Nether, cueva, generación
+221|¿Cómo reclaman los aldeanos desempleados bloques de trabajo que ya pertenecen a aldeanos con los que he comerciado?|aldeanos, bloques de trabajo, profesión
+222|Reproducción de aldeanos.|aldeanos, reproducción
+223|¿Prefieren los saqueadores algún bioma en particular?|saqueadores, biomas
+224|¿Cómo separo un libro que contiene varios encantamientos?|libro, encantamientos, separación
+225|No se muestra la durabilidad de los objetos aunque llevo un rato usándolos.|durabilidad, objetos, visualización
+226|¿Se pueden conseguir verrugas del Nether de los aldeanos?|verrugas del Nether, aldeanos, comercio
+227|Los aldeanos no consiguen reproducirse.|aldeanos, reproducción
+228|¿Cómo coloco un bloque sobre otro que tiene una acción de clic derecho sin usar Mayús?|colocación, bloques, clic derecho, Mayús
+229|¿La lava sigue patrones de flujo parecidos a los del agua?|lava, agua, flujo
+230|¿Los aldeanos pueden abrir cofres?|aldeanos, cofres
+231|¿Puedo quitar una barca con un aldeano dentro sin hacerle daño?|barca, aldeano, daño
+232|¿Cuántos barcos del End pueden encontrarse en una ciudad del End?|barcos del End, ciudad del End
+233|Combinar encantamientos de distintos tipos de armadura.|encantamientos, armadura, combinación
+234|¿Las muertes causadas por lobos cuentan para el encantamiento Botín?|lobos, muertes, Botín
+235|Mi aldeano no recoge ocho paquetes de semillas en Minecraft 1.14.4.|aldeano, semillas, recogida, 1.14.4
+236|¿Cómo hago que crezcan los cactus cuando no hay ningún jugador cerca?|cactus, crecimiento, distancia
+237|Mi caballo no atraviesa el portal del Nether en Minecraft 1.14.4.|caballo, portal del Nether, 1.14.4
+238|En Minecraft Java 1.14.3, ¿hay algún bloque que las arañas no puedan trepar?|arañas, bloques, trepar, 1.14.3
+239|Varios encantamientos en las mesas de encantamientos.|mesa de encantamientos, encantamientos múltiples
+240|¿Cómo hago que los aldeanos granjeros planten otros cultivos? Los míos solo plantan remolacha.|aldeanos granjeros, cultivos, remolacha
+241|Falta el portal del End y no puedo terminar mi mundo de Minecraft.|portal del End, búsqueda
+242|Un enderman no sale de mi casa, pero tampoco me ataca.|enderman, casa, comportamiento
+243|¿Las ovejas comen hierba si hay vallas encima?|ovejas, hierba, vallas
+244|¿Cómo quito un encantamiento concreto?|encantamiento, quitar
+245|¿Se generan más minerales en las minas abandonadas?|minerales, minas abandonadas, generación
+246|¿Son temporales las subidas de precios de los aldeanos por matarlos?|aldeanos, precios, reputación
+247|¿Las coordenadas 0, 0 siempre están en un chunk de aparición?|coordenadas, chunks de aparición
+248|¿El Nether no está encima del mundo normal?|Nether, mundo normal, dimensiones
+249|¿Cuál es el zombi más difícil de matar que puede aparecer de forma natural?|zombi, aparición natural, combate
+250|¿Qué criatura pequeña y gris, parecida a una rata, sale de la piedra en Minecraft?|criatura, piedra, identificación
+251|¿Cómo separo los encantamientos de los objetos?|encantamientos, objetos, separación
+252|¿Cuánto tarda un pico de diamante en extraer un bloque de roca?|pico de diamante, roca, minería, tiempo
+253|¿Con qué frecuencia son inaccesibles las salas del portal del End?|portal del End, sala, accesibilidad
+254|¿Cuál es la cantidad máxima de diamantes en un mundo de Minecraft?|diamantes, cantidad máxima, mundo
+255|¿Cómo evito que desaparezcan los aldeanos bebés?|aldeanos bebés, desaparición
+256|¿Qué bloques impiden la aparición de gólems de hierro?|gólems de hierro, bloques, aparición
+257|Un aldeano de Minecraft para cultivar patatas.|aldeano, cultivo, patatas
+258|¿Pueden aparecer criaturas sobre alfombras?|criaturas, aparición, alfombras
+259|¿Hay alguna forma de aprender dentro del juego cómo construir un portal al Nether?|portal al Nether, construcción, aprendizaje
+260|¿Por qué no puedo plantar mi semilla en el suelo?|semilla, suelo, siembra
+261|¿Por qué desaparecen algunas criaturas?|criaturas, desaparición
+262|¿Cuántas librerías necesito para conseguir el encantamiento Fortuna?|librerías, encantamiento, Fortuna
+263|No encuentro verrugas del Nether.|verrugas del Nether, búsqueda
+264|¿Hay alguna forma de que mi ubicación aparezca en un mapa?|mapa, ubicación, indicador
+265|Distribución de las cantidades de lapislázuli que suelta una mena en Minecraft.|lapislázuli, mena, distribución
+266|¿Puedo convertir un camino de hierba en un bloque de hierba sin quitarlo?|camino de hierba, bloque de hierba, conversión
+267|¿Por qué no puedo fabricar andamios en Minecraft 1.14?|andamios, fabricación, 1.14
+268|¿Los cactus crecen más rápido si se renderizan más chunks?|cactus, crecimiento, chunks
+269|¿Es posible transferir un encantamiento?|encantamiento, transferencia
+270|El observador nunca funciona en Minecraft.|observador, funcionamiento
+271|¿Cuánto tardan en aparecer las criaturas hostiles en Minecraft?|criaturas hostiles, aparición, tiempo
+272|¿Los bloques de trabajo afectan a los aldeanos que ya existían?|aldeanos, bloques de trabajo
+273|¿Cómo le quito la profesión a un aldeano en supervivencia en Minecraft 1.14 sin una granja de aldeanos?|aldeano, profesión, supervivencia, 1.14
+274|¿Qué significa este mensaje de muerte?|mensaje de muerte, significado
+275|¿Cómo vuelvo a ver la durabilidad?|durabilidad, visualización
+276|¿Se puede construir encima de trampillas en Minecraft vanilla?|construcción, trampillas, vanilla
+277|¿Todavía pueden salir aldeanos zombis de los generadores de zombis?|aldeanos zombis, generadores
+278|¿Cómo aparecen los vendedores ambulantes?|vendedores ambulantes, aparición
+279|¿Por qué mis brotes de roble oscuro no crecen en un cuadrado de dos por dos?|roble oscuro, brotes, crecimiento
+280|¿Conservarán los aldeanos su profesión de la versión 1.13?|aldeanos, profesión, 1.13
+281|¿Cómo se determinan las zonas de nieve y hielo en los biomas de montaña?|nieve, hielo, montañas
+282|De cada cien criaturas hostiles que aparecen por la noche, ¿cuántas son endermen en promedio?|criaturas hostiles, endermen, noche, proporción
+283|Mis aldeanos están dispuestos a reproducirse, pero no muestran corazones. ¿Qué ocurre?|aldeanos, reproducción, corazones
+284|¿Las arañas de cueva solo salen de generadores o también aparecen naturalmente en minas abandonadas?|arañas de cueva, generadores, minas abandonadas
+285|Mi aldeano sigue sin reproducirse.|aldeano, reproducción
+286|¿Las zanahorias necesitan estar a cierta distancia del jugador para crecer?|zanahorias, crecimiento, distancia
+287|¿Cómo elimino los blazes que hay cerca de un generador?|blazes, generador, combate
+288|Romper una mesa de encantamientos en Minecraft.|mesa de encantamientos, romper
+289|Reproducción de tortugas.|tortugas, reproducción
+290|Mis aldeanos no dejan de lanzarse comida unos a otros.|aldeanos, comida, intercambio
+291|Hay demasiados gólems de hierro en la snapshot 19w13b.|gólems de hierro, población, 19w13b
+292|Mis aldeanos no se reproducen en Minecraft.|aldeanos, reproducción
+293|¿Qué hace que un edificio cuente como casa para los aldeanos en la versión 1.14?|aldeanos, casa, requisitos, 1.14
+294|¿Aspecto Ígneo en una espada destruye el botín de las criaturas?|Aspecto Ígneo, espada, botín
+295|Mi portal no se enlaza con el que está sobre el techo del Nether.|portal, enlace, techo del Nether
+296|¿Por qué no aparecen slimes en un chunk de slimes?|slimes, chunk, aparición
+297|Aparezco en un lugar aleatorio aunque dormí en una cama.|aparición, cama, ubicación
+298|¿Cómo combino la información de dos mapas mientras exploro?|mapas, exploración, combinación
+299|¿Por qué los creepers tienen miedo de los gatos?|creepers, gatos, comportamiento
+300|¿Qué bloque tarda más en romperse con un pico?|bloques, pico, tiempo de minería
+301|¿Se acumulan los encantamientos de Protección de la armadura?|Protección, encantamientos, armadura
+302|¿Es más probable encontrar un monstruo en una cueva durante el día?|monstruos, cueva, día
+303|¿Se pueden reproducir peces en Minecraft?|peces, reproducción
+304|¿Puedo invocar un rayo con un tridente con Canalización durante una tormenta en un bioma sin lluvia?|tridente, Canalización, rayo, bioma
+305|Daño por caída de los gólems de hierro.|gólems de hierro, caída, daño
+306|¿Qué cuenta como una muerte causada por el jugador para obtener botín o experiencia?|jugador, muerte, botín, experiencia
+307|¿Hay alguna forma de convertir una bruja en aldeano?|bruja, aldeano, conversión
+308|¿Por qué no aparecen mis creepers?|creepers, aparición
+309|¿Cómo le pongo armadura a un caballo en Minecraft 1.12.2?|caballo, armadura, 1.12.2
+310|Maté a un gólem de hierro que apareció naturalmente. ¿Cómo recupero mi reputación en la aldea?|gólem de hierro, reputación, aldea
+311|Encontré una fortaleza y llevo más de una hora buscando, pero no encuentro el portal del End.|fortaleza, portal del End, búsqueda
+312|¿Cómo funcionan los encantamientos de protección en objetos equipables que no son armaduras, como élitros o cabezas?|encantamientos, protección, élitros, cabezas
+313|¿Cómo interactúan exactamente la armadura y el encantamiento Irrompibilidad?|armadura, Irrompibilidad
+314|Mi mapa de exploración del bosque no tiene ningún icono.|mapa de exploración, bosque, icono
+315|¿Cómo se llama correctamente la barra de comida?|barra de comida, nombre
+316|¿Se pueden cambiar las ofertas de los aldeanos?|aldeanos, ofertas, comercio
+317|¿Cómo derroto fácilmente a un ghast en Minecraft?|ghast, combate, Nether
+318|¿Cómo vuelo con las élitros?|élitros, vuelo
+319|Mis aldeanos no se reproducen en Minecraft 1.13.1.|aldeanos, reproducción, 1.13.1
+320|¿Existen arañas invisibles?|arañas, invisibilidad
+321|¿Pueden aparecer endermen con bloques de tierra o hierba?|endermen, aparición, tierra, hierba
+322|¿Es posible conseguir generadores de monstruos en Minecraft?|generadores de monstruos, obtención
+323|¿Se puede encender el portal del End con un mechero?|portal del End, mechero, activación
+324|¿A qué altura aparece la nieve en un bioma de colinas extremas?|nieve, altura, colinas extremas
+325|¿La nieve es un bloque transparente?|nieve, transparencia, bloques
+326|¿Por qué mis tortugas no se reproducen?|tortugas, reproducción
+327|Bloques que se pueden empujar en Minecraft.|bloques, empujar
+328|¿Por qué recibe energía este pistón?|pistón, energía
+329|¿Por qué no puedo extraer mena de hierro en Minecraft?|mena de hierro, minería, herramienta
+330|¿Por qué mis aldeanos corren hacia los zombis?|aldeanos, zombis, comportamiento
+331|¿Puedo encontrar caña de azúcar en el bioma de meseta boscosa de mesa mutada?|caña de azúcar, bioma, meseta boscosa de mesa mutada
+332|¿Por qué mis aldeanos se comportan de forma tan extraña?|aldeanos, comportamiento
+333|Mis aldeanos no se reproducen.|aldeanos, reproducción
+334|¿Cómo me enfrento a gólems de hierro enfadados sin usar un arco?|gólems de hierro, combate, arco
+335|¿Cómo hago un escudo rojo?|escudo, rojo, fabricación
+336|¿Dónde consigo lapislázuli en Minecraft?|lapislázuli, búsqueda, minería
+337|¿Cómo vuelvo a invocar al dragón del End?|dragón del End, reinvocación
+338|Problemas con los portales del Nether en Minecraft.|portales del Nether, problemas
+339|¿Cómo evito el límite de demasiado caro del yunque en Minecraft?|yunque, demasiado caro, límite
+340|¿Qué pasa si saco a un aldeano de su aldea?|aldeano, aldea, traslado
+341|¿Los aldeanos gastan comida cada vez que entran en modo de reproducción?|aldeanos, comida, reproducción
+342|Los portales del Nether no coinciden.|portales del Nether, enlace, destino
+343|¿Cómo evito que aparezcan monstruos sin impedir que aparezcan animales?|monstruos, animales, aparición
+344|¿Sobre qué bloques pueden aparecer criaturas?|bloques, criaturas, aparición
+345|¿Pueden aparecer dos grupos de criaturas en el mismo bloque con segundos de diferencia?|criaturas, grupos, aparición
+346|¿Cómo hago aparecer otra vez al dragón del End después de matarlo?|dragón del End, reinvocación
+347|¿Es un mito que la poca luz reduce la aparición de criaturas?|luz, criaturas, aparición
+348|¿Cuántos golpes con una espada de diamante hacen falta para matar a un enderman?|enderman, espada de diamante, golpes
+349|¿Cómo mato creepers sin morir?|creepers, combate, supervivencia
+350|No puedo extraer diamante en Minecraft.|diamante, minería, herramienta
+351|¿Cuántos cofres se generan en promedio en una mina abandonada?|cofres, mina abandonada, generación
+352|¿Cuál es la zona exacta en la que puede aparecer un gólem de hierro dentro de una aldea?|gólem de hierro, aldea, zona de aparición
