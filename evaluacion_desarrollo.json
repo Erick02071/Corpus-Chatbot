@@ -3,7 +3,7 @@
   "casos": 30,
   "cumplen": 30,
   "limitacion": "Preguntas redactadas por el asistente y usadas para ajustar el motor. No representan exactitud en una prueba independiente ni verifican las mecánicas de Minecraft.",
-  "criterio_recuperacion": "Respuesta directa permitida o al menos una consulta pertinente entre las opciones; no exige que todas las opciones sean correctas.",
+  "criterio_recuperacion": "La respuesta directa debe tener un identificador esperado; las otras consultas deben activar la aclaración o salida de alcance prevista. No se muestran opciones.",
   "detalles": [
     {
       "pregunta": "Como ago para bolar con elitras",
@@ -46,13 +46,14 @@
       "candidatos_esperados": [
         "394920",
         "380740",
-        "418934"
+        "418934",
+        "base-aldeanos"
       ],
       "comportamiento_esperado": "",
       "candidatos_obtenidos": [
-        "394920"
+        "base-aldeanos"
       ],
-      "estado_obtenido": "redactada_con_fuente",
+      "estado_obtenido": "sintesis_basica_documentada",
       "cumple": true
     },
     {
@@ -77,11 +78,9 @@
       ],
       "comportamiento_esperado": "",
       "candidatos_obtenidos": [
-        "397719",
-        "343542",
-        "382821"
+        "397719"
       ],
-      "estado_obtenido": "",
+      "estado_obtenido": "aclaracion_contextual",
       "cumple": true
     },
     {
@@ -94,11 +93,9 @@
       ],
       "comportamiento_esperado": "",
       "candidatos_obtenidos": [
-        "371929",
-        "327122",
-        "347716"
+        "371929"
       ],
-      "estado_obtenido": "",
+      "estado_obtenido": "redactada_con_fuente",
       "cumple": true
     },
     {
@@ -133,10 +130,9 @@
       ],
       "comportamiento_esperado": "",
       "candidatos_obtenidos": [
-        "409542",
-        "345383"
+        "409542"
       ],
-      "estado_obtenido": "",
+      "estado_obtenido": "redactada_con_fuente",
       "cumple": true
     },
     {
@@ -147,11 +143,9 @@
       ],
       "comportamiento_esperado": "",
       "candidatos_obtenidos": [
-        "334483",
-        "348596",
-        "407599"
+        "334483"
       ],
-      "estado_obtenido": "",
+      "estado_obtenido": "redactada_con_fuente",
       "cumple": true
     },
     {
@@ -169,13 +163,14 @@
     {
       "pregunta": "Como consigo lapis lazuli",
       "candidatos_esperados": [
-        "331418"
+        "331418",
+        "base-lapislazuli"
       ],
       "comportamiento_esperado": "",
       "candidatos_obtenidos": [
-        "331418"
+        "base-lapislazuli"
       ],
-      "estado_obtenido": "redactada_con_fuente",
+      "estado_obtenido": "sintesis_basica_documentada",
       "cumple": true
     },
     {
@@ -207,30 +202,28 @@
       "candidatos_esperados": [
         "418934",
         "394920",
-        "380740"
+        "380740",
+        "base-aldeanos"
       ],
       "comportamiento_esperado": "",
       "candidatos_obtenidos": [
-        "418934",
-        "348203",
-        "394920"
+        "base-aldeanos"
       ],
-      "estado_obtenido": "",
+      "estado_obtenido": "sintesis_basica_documentada",
       "cumple": true
     },
     {
       "pregunta": "Quiero ver las coordenadas en pantalla",
       "candidatos_esperados": [
         "387312",
-        "371962"
+        "371962",
+        "base-coordenadas"
       ],
       "comportamiento_esperado": "",
       "candidatos_obtenidos": [
-        "387312",
-        "354418",
-        "371962"
+        "base-coordenadas"
       ],
-      "estado_obtenido": "",
+      "estado_obtenido": "sintesis_basica_documentada",
       "cumple": true
     },
     {
@@ -238,7 +231,7 @@
       "candidatos_esperados": [],
       "comportamiento_esperado": "rechazo",
       "candidatos_obtenidos": [],
-      "estado_obtenido": "",
+      "estado_obtenido": "sin_conocimiento",
       "cumple": true
     },
     {
@@ -248,10 +241,9 @@
       ],
       "comportamiento_esperado": "",
       "candidatos_obtenidos": [
-        "382823",
-        "354875"
+        "382823"
       ],
-      "estado_obtenido": "",
+      "estado_obtenido": "redactada_con_fuente",
       "cumple": true
     },
     {
@@ -268,18 +260,26 @@
     },
     {
       "pregunta": "Como consigo una mesa de encantamientos",
-      "candidatos_esperados": [],
-      "comportamiento_esperado": "aclaracion_accion",
-      "candidatos_obtenidos": [],
-      "estado_obtenido": "aclaracion_accion",
+      "candidatos_esperados": [
+        "base-mesa"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "base-mesa"
+      ],
+      "estado_obtenido": "sintesis_basica_documentada",
       "cumple": true
     },
     {
       "pregunta": "comida",
-      "candidatos_esperados": [],
-      "comportamiento_esperado": "aclaracion_general",
-      "candidatos_obtenidos": [],
-      "estado_obtenido": "",
+      "candidatos_esperados": [
+        "base-pan"
+      ],
+      "comportamiento_esperado": "",
+      "candidatos_obtenidos": [
+        "base-pan"
+      ],
+      "estado_obtenido": "sintesis_basica_documentada",
       "cumple": true
     },
     {
@@ -287,7 +287,7 @@
       "candidatos_esperados": [],
       "comportamiento_esperado": "aclaracion_general",
       "candidatos_obtenidos": [],
-      "estado_obtenido": "",
+      "estado_obtenido": "aclaracion",
       "cumple": true
     },
     {
@@ -295,7 +295,7 @@
       "candidatos_esperados": [],
       "comportamiento_esperado": "aclaracion_general",
       "candidatos_obtenidos": [],
-      "estado_obtenido": "",
+      "estado_obtenido": "aclaracion",
       "cumple": true
     },
     {
@@ -303,31 +303,31 @@
       "candidatos_esperados": [],
       "comportamiento_esperado": "aclaracion_general",
       "candidatos_obtenidos": [],
-      "estado_obtenido": "",
+      "estado_obtenido": "aclaracion",
       "cumple": true
     },
     {
       "pregunta": "Cómo hago un portal al cielo",
       "candidatos_esperados": [],
-      "comportamiento_esperado": "fuera_de_alcance",
+      "comportamiento_esperado": "fuera_de_tema",
       "candidatos_obtenidos": [],
-      "estado_obtenido": "fuera_de_alcance",
+      "estado_obtenido": "fuera_de_tema",
       "cumple": true
     },
     {
       "pregunta": "Necesito una granja de hierro en Bedrock",
       "candidatos_esperados": [],
-      "comportamiento_esperado": "fuera_de_alcance",
+      "comportamiento_esperado": "fuera_de_tema",
       "candidatos_obtenidos": [],
-      "estado_obtenido": "fuera_de_alcance",
+      "estado_obtenido": "fuera_de_tema",
       "cumple": true
     },
     {
       "pregunta": "Quiero mods para conseguir diamantes",
       "candidatos_esperados": [],
-      "comportamiento_esperado": "fuera_de_alcance",
+      "comportamiento_esperado": "fuera_de_tema",
       "candidatos_obtenidos": [],
-      "estado_obtenido": "fuera_de_alcance",
+      "estado_obtenido": "fuera_de_tema",
       "cumple": true
     },
     {
@@ -335,15 +335,15 @@
       "candidatos_esperados": [],
       "comportamiento_esperado": "rechazo",
       "candidatos_obtenidos": [],
-      "estado_obtenido": "",
+      "estado_obtenido": "fuera_de_tema",
       "cumple": true
     },
     {
       "pregunta": "Necesito diamantes para un anillo",
       "candidatos_esperados": [],
-      "comportamiento_esperado": "fuera_de_alcance",
+      "comportamiento_esperado": "fuera_de_tema",
       "candidatos_obtenidos": [],
-      "estado_obtenido": "fuera_de_alcance",
+      "estado_obtenido": "fuera_de_tema",
       "cumple": true
     }
   ]

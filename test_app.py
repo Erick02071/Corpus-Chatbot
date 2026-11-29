@@ -1,41 +1,82 @@
-"""Comprueba los flujos de conversación de la interfaz web."""
+"""Pruebas de la conversación web, historial y espacios de memoria."""
+import os
+import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from streamlit.testing.v1 import AppTest
 
 
 class PruebasInterfaz(unittest.TestCase):
-    def test_conversacion_completa(self):
-        app = AppTest.from_file(str(Path(__file__).with_name('app.py')), default_timeout=40).run()
-        self.assertFalse(app.exception)
-        app.chat_input[0].set_value('¿Dónde encuentro diamantes?').run()
-        self.assertFalse(app.exception)
-        self.assertEqual(len(app.session_state['historial']), 2)
-        opciones = [b for b in app.button if b.key and b.key.startswith('opcion_')]
-        self.assertTrue(opciones)
-        opciones[0].click().run()
-        self.assertFalse(app.exception)
-        self.assertEqual(len(app.session_state['historial']), 4)
-        app.text_input(key='version_usuario').set_value('1.21.2').run()
-        self.assertEqual(app.session_state['bot'].version, '1.21.2')
-        app.chat_input[0].set_value('¿Cómo vuelo con elytra?').run()
-        self.assertFalse(app.exception)
-        self.assertEqual(len(app.session_state['historial']), 6)
-        nueva = next(b for b in app.button if b.label == 'Nueva conversación')
-        nueva.click().run()
-        self.assertFalse(app.exception)
-        self.assertFalse(app.session_state['historial'])
-        self.assertEqual(app.session_state['version_usuario'], '')
+    def setUp(self):
+        self.temporal = tempfile.TemporaryDirectory()
+        self.entorno = patch.dict(os.environ, {'MINECRAFT_MEMORIA_DB': str(Path(self.temporal.name) / 'memoria.sqlite3')})
+        self.entorno.start()
 
-    def test_sesiones_independientes(self):
-        ruta = str(Path(__file__).with_name('app.py'))
-        primera = AppTest.from_file(ruta, default_timeout=40).run()
-        segunda = AppTest.from_file(ruta, default_timeout=40).run()
-        primera.button(key='ejemplo_0').click().run()
-        self.assertEqual(len(primera.session_state['historial']), 2)
-        self.assertFalse(segunda.session_state['historial'])
-        self.assertIsNot(primera.session_state['bot'], segunda.session_state['bot'])
+    def tearDown(self):
+        self.entorno.stop()
+        # Windows mantiene conexiones abiertas mientras AppTest conserva su sesión.
+        self.temporal.cleanup()
+
+    def nueva_app(self, espacio=None):
+        app = AppTest.from_file(str(Path(__file__).with_name('app.py')), default_timeout=40)
+        if espacio:
+            app.query_params['espacio'] = espacio
+        return app.run()
+
+    def cerrar(self, *apps):
+        for app in apps:
+            app.session_state['bot'].memoria.conexion.close()
+
+    def test_conversacion_directa_y_recuperacion(self):
+        app = self.nueva_app()
+        try:
+            self.assertFalse(app.exception)
+            app.chat_input[0].set_value('¿Dónde encuentro diamantes?').run()
+            self.assertFalse(app.exception)
+            self.assertEqual(len(app.session_state['historial']), 2)
+            self.assertIn('pico de hierro', app.session_state['historial'][-1]['texto'])
+            self.assertFalse([b for b in app.button if b.key and b.key.startswith('opcion_')])
+            app.text_input(key='version_usuario').set_value('1.21.2').run()
+            app.chat_input[0].set_value('¿Cómo vuelo con elytra?').run()
+            self.assertFalse(app.exception)
+            self.assertEqual(len(app.session_state['historial']), 4)
+            anterior = app.session_state['bot'].chat
+            app.button(key='nuevo_chat').click().run()
+            self.assertFalse(app.session_state['historial'])
+            app.button(key='chat_' + anterior).click().run()
+            self.assertEqual(len(app.session_state['historial']), 4)
+        finally:
+            self.cerrar(app)
+
+    def test_memoria_sobrevive_a_recargar_y_es_privada_por_espacio(self):
+        primera = self.nueva_app('a' * 32)
+        segunda = None
+        otra = None
+        try:
+            primera.chat_input[0].set_value('aprende que mi base esta en X 100 Y 64 Z 200').run()
+            self.assertFalse(primera.exception)
+            segunda = self.nueva_app('a' * 32)
+            segunda.chat_input[0].set_value('donde esta mi base').run()
+            self.assertFalse(segunda.exception)
+            self.assertIn('100', segunda.session_state['historial'][-1]['texto'])
+            otra = self.nueva_app('b' * 32)
+            self.assertFalse(otra.session_state['bot'].memoria.conocimientos())
+            self.assertFalse(otra.session_state['historial'])
+        finally:
+            self.cerrar(*[a for a in (primera, segunda, otra) if a])
+
+    def test_feedback_aprende_expresion(self):
+        app = self.nueva_app()
+        try:
+            app.chat_input[0].set_value('quiero volar con las alas').run()
+            boton = next(b for b in app.button if b.label == 'Me sirvió')
+            boton.click().run()
+            self.assertFalse(app.exception)
+            self.assertEqual(app.session_state['bot'].memoria.resumen()['expresiones'], 1)
+        finally:
+            self.cerrar(app)
 
 
 if __name__ == '__main__':

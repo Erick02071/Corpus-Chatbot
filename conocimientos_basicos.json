@@ -1,0 +1,105 @@
+[
+  {
+    "id": "base-diamantes",
+    "intencion": "buscar_diamantes",
+    "consulta": "¿Dónde encuentro diamantes y con qué pico los extraigo?",
+    "claves": "diamantes minar encontrar capa altura herramienta pico",
+    "respuesta": "Busca diamantes en zonas profundas y lleva un pico de hierro o superior adecuado. La generación introducida en Java 1.18 los sitúa por debajo de Y=16 y aumenta hacia las capas inferiores. Lleva antorchas, comida y una ruta de salida; evita excavar directamente bajo tus pies.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/caves---cliffs--part-ii-out-today-java",
+      "https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe"
+    ],
+    "version": "Generación de Java 1.18; comprobar cambios de otras versiones"
+  },
+  {
+    "id": "base-portal",
+    "intencion": "hacer_portal_nether",
+    "consulta": "¿Cómo hago un portal al Nether?",
+    "claves": "construir hacer fabricar portal obsidiana mechero nether",
+    "respuesta": "Haz un marco vertical de obsidiana con un hueco interior de 2 bloques de ancho y 3 de alto. Necesitas 10 bloques si omites las esquinas, o 14 para el marco completo. Usa un mechero en el interior para activarlo y atraviesa la zona morada.",
+    "fuentes": [
+      "https://www.minecraft.net/fi-fi/article/visit-nether-"
+    ],
+    "version": "Mecánica básica de portal; fuente oficial histórica"
+  },
+  {
+    "id": "base-aldeanos",
+    "intencion": "gestionar_granjas",
+    "consulta": "¿Cómo reproduzco aldeanos y qué comida necesitan?",
+    "claves": "aldeanos reproducir criar bebes comida camas pan zanahorias patatas",
+    "respuesta": "Reúne dos aldeanos adultos, dales comida y prepara camas válidas con espacio libre encima, incluida una cama disponible para el bebé. Tres panes por aldeano permiten que estén dispuestos a reproducirse. Si salen corazones y luego enfado, revisa primero las camas y su acceso.",
+    "fuentes": [
+      "https://gaming.stackexchange.com/a/394921",
+      "https://www.minecraft.net/nb-no/article/taking-inventory--bread"
+    ],
+    "version": "Sistema de aldeas con camas, Java desde 1.14; revisar versiones antiguas"
+  },
+  {
+    "id": "base-lapislazuli",
+    "intencion": "minar_recursos",
+    "consulta": "¿Dónde consigo lapislázuli?",
+    "claves": "lapislazuli lapis lazuli buscar encontrar minar capa altura",
+    "respuesta": "Extrae menas de lapislázuli con una herramienta adecuada. En la distribución introducida en Java 1.18 se genera por debajo de Y=64 y se concentra alrededor de Y=0. Algunas menas quedan enterradas, de modo que explorar solo paredes expuestas puede dejar muchas sin encontrar.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/caves---cliffs--part-ii-out-today-java"
+    ],
+    "version": "Distribución documentada para Java 1.18"
+  },
+  {
+    "id": "base-hierro",
+    "intencion": "minar_recursos",
+    "consulta": "¿Dónde encuentro hierro?",
+    "claves": "hierro mena mineral minar altura capa encontrar",
+    "respuesta": "Lleva al menos un pico de piedra adecuado para extraer hierro. En la distribución de Java 1.18 hay una concentración subterránea alrededor de Y=16 y también aparece en montañas altas. La mejor ruta depende de la versión y del terreno de tu mundo.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/caves---cliffs--part-ii-out-today-java",
+      "https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe"
+    ],
+    "version": "Distribución documentada para Java 1.18"
+  },
+  {
+    "id": "base-pan",
+    "intencion": "conseguir_comida",
+    "consulta": "¿Cómo consigo comida o fabrico pan?",
+    "claves": "comida hambre pan trigo fabricar alimento comer",
+    "respuesta": "Para conseguir pan, cultiva trigo y combina tres unidades en la mesa de fabricación. Si empiezas desde cero, prepara tierra de cultivo cerca del agua, planta semillas y espera a que el trigo madure antes de cosecharlo.",
+    "fuentes": [
+      "https://www.minecraft.net/nb-no/article/taking-inventory--bread"
+    ],
+    "version": "Receta básica documentada en la fuente oficial"
+  },
+  {
+    "id": "base-mesa",
+    "intencion": "fabricar_construir",
+    "consulta": "¿Cómo fabrico una mesa de encantamientos?",
+    "claves": "fabricar hacer mesa encantamientos receta libro diamantes obsidiana",
+    "respuesta": "Necesitas 1 libro, 2 diamantes y 4 bloques de obsidiana. En la mesa de fabricación coloca el libro arriba en el centro; debajo, diamante, obsidiana y diamante; y en la última fila, tres bloques de obsidiana. Para encantar después necesitarás niveles de experiencia y lapislázuli.",
+    "fuentes": [
+      "https://help.minecraft.net/hc/pt-br/articles/360058732972-Getting-Started-with-Enchantments-in-Minecraft"
+    ],
+    "version": "Receta de supervivencia documentada por Minecraft Help"
+  },
+  {
+    "id": "base-coordenadas",
+    "intencion": "explorar_mundo",
+    "consulta": "¿Cómo veo mis coordenadas?",
+    "claves": "coordenadas ubicacion posicion f3 xyz ver mostrar",
+    "respuesta": "En Minecraft Java abre la pantalla de depuración con F3 y busca las coordenadas XYZ. En algunos teclados necesitas Fn+F3. Si no aparecen, dime qué ves en esa pantalla y qué versión usas para revisar el caso.",
+    "fuentes": [
+      "https://gaming.stackexchange.com/questions/387312",
+      "https://gaming.stackexchange.com/questions/371962"
+    ],
+    "version": "Java; puede depender del teclado y la configuración"
+  },
+  {
+    "id": "base-introduccion",
+    "intencion": "informacion_general",
+    "consulta": "¿Qué es Minecraft?",
+    "claves": "minecraft juego bloques construccion supervivencia creativo explorar",
+    "respuesta": "Minecraft es un juego de exploración y construcción en mundos formados por bloques. En Supervivencia reúnes recursos y afrontas peligros; en Creativo puedes centrarte en construir. Yo te ayudo sobre todo con la supervivencia en Java Edition.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/about-minecraft"
+    ],
+    "version": "Descripción general oficial"
+  }
+]

@@ -1,44 +1,12 @@
-# Corpus para un chatbot de Minecraft
+# Compañero Minecraft
 
-El tema es **supervivencia en Minecraft Java Edition**. El corpus se recolecta de
-[Arqade](https://gaming.stackexchange.com/questions/tagged/minecraft-java-edition)
-mediante la [API pública de Stack Exchange](https://api.stackexchange.com/docs/questions).
+Chat de supervivencia de Minecraft Java Edition con interfaz en Streamlit,
+respuestas directas y memoria local. Se ejecuta sin conexión después de instalar
+sus dependencias. Las fuentes externas y los enlaces de búsqueda requieren internet.
 
-## Prototipo en terminal
+## Ejecutar
 
-Desde la carpeta ChatbotMinecraft:
-
-```powershell
-python -m pip install -r requirements.txt
-python chatbot.py
-```
-
-Escribe una consulta en español, por ejemplo `¿Cómo consigo lapislázuli?`.
-Si el bot muestra consultas relacionadas, elige su número. Puedes indicar la
-versión en tu pregunta. Los comandos son `ayuda`, `reiniciar` y `salir`.
-El programa termina también con Ctrl+C o fin de entrada.
-
-Para una consulta única:
-
-```powershell
-python chatbot.py --pregunta "¿Cómo vuelo con elytra?" --detalle
-```
-
-El motor compara palabras y fragmentos de caracteres mediante TF-IDF, normaliza
-algunos sinónimos y restringe las coincidencias por objetos o criaturas mencionados.
-La similitud sirve para recuperar consultas; no es una probabilidad de que la
-respuesta sea verdadera. Los umbrales son iniciales y necesitan evaluación con
-preguntas nuevas. La intención se obtiene de la consulta recuperada.
-
-Las coincidencias ambiguas muestran opciones. Las respuestas mantienen su enlace
-de origen y señalan la verificación de versión pendiente. El texto marcado como
-borrador se excluye, por lo que se cargan 343 respuestas. La memoria conserva la
-versión y una consulta pendiente durante la sesión. Si una aclaración no permite
-encontrar una solución nueva, lo indica y permite consultar la fuente.
-
-## Interfaz en Streamlit
-
-Desde la carpeta del proyecto:
+Abre una terminal en la carpeta del repositorio:
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -46,88 +14,139 @@ python -m streamlit run app.py
 ```
 
 Abre la dirección local que muestra Streamlit, normalmente http://localhost:8501.
-Puedes escribir una pregunta, usar un ejemplo inicial o pulsar una consulta
-relacionada. La barra lateral permite indicar la versión y comenzar una conversación
-nueva. Cada sesión del navegador conserva su propio historial y su propio bot.
-El historial se conserva durante la sesión y puede perderse al recargar o cerrar
-la conexión. La aplicación no necesita claves de API para responder.
 
-La interfaz utiliza fondo claro, tonos verdes discretos y tipografía DM Sans cuando
-está disponible, con una fuente local de respaldo. Los mensajes se muestran sin
-avatares ni stickers. El texto se escapa antes de incluirlo en HTML.
-
-## Publicar desde GitHub
-
-El repositorio de destino es https://github.com/Erick02071/Corpus-Chatbot.
-Si la aplicación está en la raíz del repositorio, selecciona `app.py` como archivo
-principal al crear la aplicación en Streamlit Community Cloud. Selecciona también
-la rama donde se subieron los archivos. La nube instalará requirements.txt.
-
-Para ejecutar la interfaz se necesitan app.py, chatbot.py, requirements.txt,
-corpus_espanol_preparado.csv y respuestas.csv. El repositorio incluye también
-el corpus de origen, documentación, recolectores y decisiones para explicar el
-proceso académico. El tema visual se configura en .streamlit/config.toml.
-
-Guía oficial de despliegue:
-https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy
-
-Para comprobar los casos de regresión:
+Para usarlo en terminal:
 
 ```powershell
-python -m unittest discover -s . -p test_chatbot.py
+python chatbot.py
+python chatbot.py --pregunta "¿Cómo hago un portal al Nether?" --detalle
 ```
 
-Para repetir las 30 consultas de desarrollo y guardar sus resultados:
+En terminal puedes escribir ayuda, reiniciar o salir. Ctrl+C también termina el
+programa. Reiniciar crea otra conversación y conserva los datos aprendidos.
+
+## Conversación y memoria
+
+Escribe tus preguntas libremente. El asistente responde en el chat y puede pedir
+un dato concreto cuando le falte contexto. Las respuestas llevan referencias
+consultables en el panel Fuentes y contexto.
+
+Ejemplos para probar:
+
+- ¿Dónde encuentro diamantes?
+- ¿Cómo hago un portal al Nether?
+- ¿Cómo reproduzco aldeanos?
+- ¿Y qué comida necesitan?
+- Aprende que mi base está en X=100, Y=64, Z=200.
+- ¿Dónde está mi base?
+- ¿Cómo hago una pizza?
+
+La última consulta se reconoce como ajena al tema, recibe una respuesta con humor
+y un enlace de búsqueda. El bot identifica las peticiones sobre ediciones o
+modificaciones que quedan fuera de la base actual.
+
+La memoria distingue tres funciones:
+
+1. Guarda conversaciones y su contexto para reabrirlas desde la barra lateral.
+2. Registra datos que enseñas mediante «aprende que…» o «recuerda que…». Los
+   muestra identificados como Aprendido de ti.
+3. Aprende asociaciones entre una forma de preguntar y una respuesta cuando
+   marcas Me sirvió o confirmas que te ayudó. Una corrección negativa retira esa
+   asociación. La respuesta debe ser informativa y pertenecer a la base disponible.
+
+Las consultas por sí solas aumentan el historial. Los conocimientos personales
+crecen cuando aportas un dato, y las asociaciones crecen cuando confirmas utilidad.
+El árbol de decisión se ajusta al corpus al iniciar; las nuevas memorias se
+consultan aparte y no se presentan como una actualización automática de ese árbol.
+
+### Dónde se guarda
+
+La base SQLite está en data/memoria.sqlite3, dentro del proyecto. Conserva la carpeta
+data al mover o respaldar el proyecto para mantener la memoria local.
+La base de memoria queda excluida de Git.
+
+La interfaz crea un espacio de memoria mediante el parámetro espacio de la URL.
+Conserva la dirección completa para recuperar ese espacio después de recargar o
+reiniciar el servidor. El enlace completo permite acceder al mismo espacio;
+compártelo solo cuando quieras compartir esa memoria. Otros espacios usan
+conversaciones y datos separados.
+
+La terminal utiliza el espacio local por defecto. Puedes usar el mismo espacio
+del navegador con la opción --espacio seguida de su identificador.
+
+En Streamlit Community Cloud, el almacenamiento local puede perderse al recrear
+o reiniciar la instancia. Para garantizar persistencia en un despliegue remoto
+haría falta una base de datos externa. En tu computadora la memoria permanece en
+el archivo SQLite mientras conserves ese archivo.
+
+## Base documental y fuentes
+
+La extracción inicial obtuvo 5,000 títulos únicos de preguntas de
+[Arqade](https://gaming.stackexchange.com/questions/tagged/minecraft-java-edition)
+mediante la [API de Stack Exchange](https://api.stackexchange.com/docs/questions).
+Las etapas de filtrado, revisión y traducción dejaron 344 registros preparados,
+de los cuales el motor excluye un borrador y utiliza 343.
+
+conocimientos_basicos.json añade nueve síntesis documentadas para consultas
+básicas. Su procedencia se identifica como ampliacion_documentada. Las preguntas
+del foro conservan su origen corpus_arqade, sus enlaces y las licencias disponibles
+en los archivos de fuentes.
+
+Algunas publicaciones describen versiones antiguas. Las notas de versión se
+conservan en Fuentes y contexto. Ante incompatibilidades o falta de respaldo, el
+asistente pide contexto o reconoce la limitación. Su cobertura depende del corpus.
+
+## Temas de la materia
+
+La aplicación concreta de funciones, programación funcional, lambdas, recursión,
+reglas lógicas, intenciones, árboles de decisión, procesamiento de texto y memoria
+se explica en [temas_aplicados.md](temas_aplicados.md).
+
+Para inspeccionar el árbol aprendido:
 
 ```powershell
+python explicar_modelo.py
+```
+
+## Comprobar el proyecto
+
+```powershell
+python -m unittest discover -s . -p "test_*.py"
 python evaluar_chatbot.py
 ```
 
-El informe se guarda en `evaluacion_desarrollo.json`. Estas consultas fueron
-redactadas por el asistente y usadas durante el ajuste, por lo que sus resultados
-no equivalen a exactitud sobre preguntas independientes de usuarios. Una consulta
-de recuperación cumple si obtiene una respuesta prevista o incluye una candidata
-pertinente entre las opciones. Esta comprobación tampoco valida las mecánicas ni
-la vigencia de las fuentes.
+Las pruebas cubren respuestas sin menús, cambios de tema, memoria al reabrir,
+aislamiento entre espacios, aprendizaje de expresiones y la interfaz web.
+La evaluación de desarrollo usa consultas redactadas por el asistente y empleadas
+para ajustar el motor. Sus resultados no equivalen a exactitud sobre usuarios
+independientes ni verifican todas las mecánicas de Minecraft.
 
-El motor también reconoce algunas expresiones cotidianas y errores frecuentes,
-como `alas`, `elitras`, `lapis lazuli` y `enchant`. Las consultas que mencionan
-explícitamente Bedrock, peticiones de instalar mods, un portal al cielo o joyería
-se separan del ámbito de supervivencia vanilla en Java. Esta detección cubre casos
-concretos y todavía puede fallar con otras formulaciones.
+## Estructura principal
 
-Desde esta carpeta, ejecuta el recolector con Python. Usa solo la biblioteca estándar.
+| Archivo | Función |
+|---|---|
+| app.py | Interfaz, historial y acceso al espacio de memoria |
+| chatbot.py | Normalización, reglas, recuperación y respuesta directa |
+| reglas_chat.py | Predicados de conversación, alcance y personalidad |
+| memoria.py | Persistencia SQLite por espacio |
+| conocimientos_basicos.json | Ampliación documentada de consultas básicas |
+| corpus_espanol_preparado.csv | Consultas revisadas y sus identificadores |
+| respuestas.csv | Respuestas y fuentes del corpus |
+| explicar_modelo.py | Inspección del árbol de intenciones |
+| temas_aplicados.md | Correspondencia entre temas y código |
 
-```powershell
-python recolectar.py --objetivo 5000
-```
+Los recolectores, datos originales y decisiones de revisión se conservan para
+explicar el proceso académico. Los documentos arquitectura_corpus.md,
+revision_corpus.md, preparacion_espanol.md y preparacion_respuestas.md describen
+esas etapas.
 
-Cada fila contiene el título original en inglés (`utterance`), el tópico, la
-intención, las palabras clave, el idioma, el identificador y el enlace de la
-pregunta, además del autor y la licencia que informa la API. Los títulos provienen
-de sus autores en Arqade. Consulta la
-[licencia de las contribuciones](https://gaming.stackexchange.com/help/licensing)
-y conserva la atribución si compartes el CSV.
+## GitHub y despliegue
 
-El programa elimina títulos duplicados y los guarda en `preguntas_arqade.csv`.
-En `corpus_anotado.csv` guarda el subconjunto que coincide con las reglas de
-supervivencia. Las reglas excluyen señales de mods, servidores, errores técnicos
-y comandos. Las etiquetas son automáticas y pueden necesitar correcciones.
-El CSV conserva el inglés original para que una traducción futura pueda guardarse
-en una columna independiente.
+Repositorio: https://github.com/Erick02071/Corpus-Chatbot
+Rama del proyecto: codex/minecraft-chatbot
 
-La personalidad propuesta para el chatbot es la de un compañero que explica en
-español, da pasos cortos y pregunta la versión del juego cuando corresponda.
+En Streamlit Community Cloud selecciona ese repositorio, la rama y app.py como
+archivo principal. Las dependencias se instalan desde requirements.txt.
+La configuración visual está en .streamlit/config.toml.
 
-## Archivos de trabajo posteriores
-
-La arquitectura está en `arquitectura_corpus.md`. La revisión y traducción se
-documentan en `revision_corpus.md` y `preparacion_espanol.md`.
-
-La revisión de contexto en español conserva 344 consultas en
-`corpus_espanol_preparado.csv`. Nueve registros adicionales se excluyeron al
-consultar sus cuerpos. `respuestas.csv` tiene una fila por consulta y 344 textos
-redactados: 225 respuestas informativas y 119 aclaraciones. Los estados distinguen
-síntesis respaldadas por fuentes, respuestas de versiones históricas y un borrador.
-La vigencia se debe contrastar para la versión de Minecraft que vaya a atender el bot.
-El detalle está en `preparacion_respuestas.md`.
+[Guía oficial de despliegue](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)

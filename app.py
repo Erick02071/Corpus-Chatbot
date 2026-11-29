@@ -1,130 +1,164 @@
-"""Interfaz de conversación de Minecraft Java Edition con Streamlit."""
+"""Chat de Minecraft con historial y memoria local persistente."""
+import hashlib
 import html
 import re
+from uuid import uuid4
 
 import streamlit as st
 
 from chatbot import Chatbot
-
+from reglas_chat import es_version
 
 ESTILO = """
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
-:root { color-scheme: light; }
-.stApp { background: #f5f6f3; }
-html, body, [class*="css"], .stApp, button, input, textarea {
-    font-family: 'DM Sans', sans-serif;
-}
-.block-container { max-width: 920px; padding-top: 3rem; padding-bottom: 3rem; }
-[data-testid="stSidebar"] { background: #e9ede7; border-right: 1px solid #d5ddd3; }
-h1 { font-weight: 600 !important; letter-spacing: -.045em; font-size: 2.5rem !important; }
-h2, h3 { letter-spacing: -.025em; }
-.intro { color: #526155; font-size: 1.02rem; line-height: 1.6; margin-bottom: 2rem; }
-.turn { margin: 1rem 0 .35rem; padding: 1.15rem 1.35rem; border-radius: 12px;
-    border: 1px solid #dce2d8; color: #25382c; background: #fff; }
-.turn.user { background: #e8eee6; margin-left: 2.5rem; border-color: #dce4d8; }
-.turn .author { font-size: .73rem; font-weight: 700; color: #526655;
-    text-transform: uppercase; letter-spacing: .09em; margin-bottom: .55rem; }
-.turn .body { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.65; font-size: .98rem; }
-[data-testid="stChatInput"] { border-color: #abbca8; border-radius: 12px; }
-.stButton > button { border-radius: 8px; }
+.stApp { background: #ffffff; color: #242424; }
+.stApp, button, input, textarea { font-family: 'Segoe UI', Arial, sans-serif; }
+.block-container { max-width: 820px; padding-top: 2rem; padding-bottom: 3rem; }
+[data-testid="stSidebar"] { background: #f7f7f8; border-right: 1px solid #ececec; }
+h1 { font-size: 2rem !important; font-weight: 600 !important; letter-spacing: -.04em; }
+h2, h3 { font-weight: 600 !important; }
+.turn { margin: 1.2rem 0; color: #242424; }
+.turn.user { background: #f1f1f1; padding: .85rem 1.15rem; border-radius: 18px;
+    width: fit-content; max-width: 82%; margin-inline-start: auto; }
+.turn.assistant { padding: .5rem 0 1rem; }
+.turn .author { font-size: .78rem; font-weight: 600; color: #737373; margin-bottom: .45rem; }
+.turn .body { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.75; font-size: 1rem; }
+.welcome { padding: 12vh 0 2rem; text-align: center; }
+.welcome p { color: #737373; font-size: 1.05rem; }
+[data-testid="stChatInput"] { border-radius: 22px; border-color: #dfdfdf; background: #f6f6f6; }
+.stButton > button { border-radius: 10px; text-align: left; }
 @media (max-width: 600px) {
-    .block-container { padding-top: 1.5rem; }
-    h1 { font-size: 2rem !important; }
-    .turn.user { margin-left: .5rem; }
-    .turn { padding: 1rem; }
+    .block-container { padding-top: 1rem; }
+    .turn.user { max-width: 94%; }
+    .welcome { padding-top: 5vh; }
 }
 </style>
 """
 
 
+def cargar_historial():
+    historial = []
+    for turno in st.session_state.bot.memoria.turnos(st.session_state.bot.chat):
+        historial.append({'rol': 'user', 'texto': turno['pregunta']})
+        historial.append({'rol': 'assistant', **turno['resultado']})
+    st.session_state.historial = historial
+    st.session_state.version_usuario = st.session_state.bot.version
+
+
 def iniciar_sesion():
     if 'bot' not in st.session_state:
-        st.session_state.bot = Chatbot()
-        st.session_state.historial = []
-        st.session_state.version_usuario = ''
+        espacio = st.query_params.get('espacio', '')
+        if not re.fullmatch(r'[a-f0-9]{32}', espacio):
+            espacio = uuid4().hex
+            st.query_params['espacio'] = espacio
+        usuario = hashlib.sha256(espacio.encode()).hexdigest()
+        st.session_state.bot = Chatbot(usuario=usuario)
+        chats = [c for c in st.session_state.bot.memoria.chats() if c['titulo'] != 'Nueva conversación']
+        if chats:
+            st.session_state.bot.abrir_chat(chats[0]['id'])
+        cargar_historial()
 
 
 def reiniciar():
     st.session_state.bot.reiniciar()
-    st.session_state.historial = []
-    st.session_state.version_usuario = ''
+    cargar_historial()
 
 
-def enviar(texto, etiqueta=None):
-    resultado = st.session_state.bot.responder(texto)
-    st.session_state.historial.append({'rol': 'user', 'texto': etiqueta or texto})
-    st.session_state.historial.append({'rol': 'assistant', 'texto': resultado.texto,
-                                     'fuente': resultado.fuente, 'opciones': resultado.opciones})
-    st.session_state.version_usuario = st.session_state.bot.version
-
-
-def cambiar_version():
-    texto = st.session_state.version_usuario.strip()
-    if not texto or re.fullmatch(r'(?:1\.\d+(?:\.\d+)?|\d{2}w\d{2}[a-z])', texto.lower()):
-        st.session_state.bot.version = texto.lower()
+def abrir_chat(identificador):
+    st.session_state.bot.abrir_chat(identificador)
+    cargar_historial()
 
 
 def enviar_entrada():
     texto = st.session_state.entrada_chat
     if texto and texto.strip():
-        enviar(texto)
+        st.session_state.bot.responder(texto)
+        cargar_historial()
+
+
+def cambiar_version():
+    version = st.session_state.version_usuario.strip()
+    if not version or es_version(version):
+        st.session_state.bot.version = version.lower()
+
+
+def marcar_util():
+    if st.session_state.bot.marcar_util():
+        st.session_state.ultima_util = len(st.session_state.historial)
 
 
 def main():
-    st.set_page_config(page_title='Guía de Minecraft Java', layout='centered')
+    st.set_page_config(page_title='Compañero Minecraft', layout='centered')
     st.markdown(ESTILO, unsafe_allow_html=True)
     try:
         iniciar_sesion()
     except (OSError, ValueError) as error:
-        st.error(f'No se pudo cargar el asistente. {error}')
+        st.error(f'No se pudo abrir el chat. {error}')
         st.stop()
 
+    bot = st.session_state.bot
     with st.sidebar:
-        st.subheader('Minecraft Java')
-        st.caption('Supervivencia para principiantes')
-        st.button('Nueva conversación', on_click=reiniciar, use_container_width=True)
+        st.subheader('Compañero Minecraft')
+        st.button('Nueva conversación', key='nuevo_chat', on_click=reiniciar, use_container_width=True)
+        st.caption('Conversaciones')
+        for chat in bot.memoria.chats():
+            if chat['titulo'] != 'Nueva conversación':
+                st.button(chat['titulo'], key='chat_' + chat['id'], on_click=abrir_chat,
+                          args=(chat['id'],), use_container_width=True)
         st.divider()
-        st.text_input('Tu versión de Minecraft', key='version_usuario',
-                      placeholder='Por ejemplo, 1.21.2', on_change=cambiar_version,
-                      help='Es opcional. Ayuda a distinguir instrucciones de versiones diferentes.')
+        st.text_input('Versión de Minecraft Java', key='version_usuario',
+                      placeholder='Opcional, por ejemplo 1.21.2', on_change=cambiar_version)
         version = st.session_state.version_usuario.strip()
-        if version and not re.fullmatch(r'(?:1\.\d+(?:\.\d+)?|\d{2}w\d{2}[a-z])', version.lower()):
-            st.warning('Escribe una versión como 1.21.2 o una snapshot como 24w06a.')
-        with st.expander('Sobre el asistente'):
-            st.write('Responde a partir de consultas de Arqade sobre Minecraft Java sin modificaciones. '
-                     'Puede pedirte detalles o mostrar preguntas relacionadas para precisar tu duda.')
-            st.write('Algunas fuentes corresponden a versiones antiguas. La respuesta indica cuando '
-                     'su compatibilidad todavía necesita comprobarse.')
-
-    st.title('Tu guía de supervivencia')
-    st.markdown('<p class="intro">Pregunta sobre recursos, aldeanos, equipo o exploración en Minecraft Java.</p>',
-                unsafe_allow_html=True)
+        if version and not es_version(version):
+            st.caption('Usa un formato como 1.21.2 o 24w06a.')
+        with st.expander('Memoria de este espacio'):
+            resumen = bot.memoria.resumen()
+            st.write(f"Datos que me enseñaste: {resumen['datos']}")
+            st.write(f"Formas de preguntar aprendidas: {resumen['expresiones']}")
+            st.caption('Puedes escribir «aprende que mi base está en X=100, Y=64, Z=200». '
+                       'Conserva esta dirección para volver a tu espacio de memoria.')
+        with st.expander('Acerca del chat'):
+            st.write('Ayuda de supervivencia en Minecraft Java basada en preguntas de Arqade '
+                     'y una ampliación básica documentada. Las respuestas incluyen sus fuentes.')
+            st.caption('Los datos que enseñas se identifican como tuyos. Una consulta que no esté '
+                       'cubierta puede necesitar más contexto o una fuente nueva.')
 
     if not st.session_state.historial:
-        st.write('¿Por dónde quieres empezar?')
-        ejemplos = ['¿Cómo vuelo con las élitros?', '¿Cómo consigo lapislázuli?',
-                    '¿Por qué mis aldeanos no se reproducen?']
-        for indice, ejemplo in enumerate(ejemplos):
-            st.button(ejemplo, key=f'ejemplo_{indice}', on_click=enviar, args=(ejemplo,),
-                      use_container_width=True)
+        st.markdown('<div class="welcome"><h1>¿Qué construimos hoy?</h1>'
+                    '<p>Tu compañero para explorar y sobrevivir en Minecraft.</p></div>', unsafe_allow_html=True)
+    else:
+        st.caption('Minecraft Java · Conversación')
 
     for indice, mensaje in enumerate(st.session_state.historial):
         usuario = mensaje['rol'] == 'user'
-        autor = 'Tú' if usuario else 'Asistente'
+        autor = 'Tú' if usuario else 'Compañero Minecraft'
+        texto = mensaje.get('texto', '')
         clase = 'user' if usuario else 'assistant'
-        # El texto del usuario y el corpus se escapan antes de introducirlos en HTML.
         st.markdown(f'<div class="turn {clase}"><div class="author">{autor}</div>'
-                    f'<div class="body">{html.escape(mensaje["texto"])}</div></div>', unsafe_allow_html=True)
-        if mensaje.get('fuente'):
-            st.link_button('Consultar fuente', mensaje['fuente'])
-        if indice == len(st.session_state.historial) - 1:
-            for numero, opcion in enumerate(mensaje.get('opciones', ()), 1):
-                st.button(opcion, key=f'opcion_{indice}_{numero}', on_click=enviar,
-                          args=(str(numero), opcion), use_container_width=True)
+                    f'<div class="body">{html.escape(texto)}</div></div>', unsafe_allow_html=True)
+        if usuario:
+            continue
+        if mensaje.get('origen') == 'enseñado_por_usuario':
+            st.caption('Aprendido de ti')
+        if mensaje.get('enlace_recomendado'):
+            st.link_button('Buscar sobre este tema', mensaje['enlace_recomendado'])
+        fuentes = list(dict.fromkeys([mensaje.get('fuente', ''), *mensaje.get('fuentes', [])]))
+        fuentes = [f for f in fuentes if f]
+        if fuentes or mensaje.get('nota'):
+            with st.expander('Fuentes y contexto', expanded=False):
+                for numero, fuente in enumerate(fuentes, 1):
+                    st.link_button('Consultar fuente' if len(fuentes) == 1 else f'Consultar fuente {numero}', fuente)
+                if mensaje.get('nota'):
+                    st.caption(mensaje['nota'])
+        if indice == len(st.session_state.historial) - 1 and mensaje.get('id_respuesta') in bot.indices:
+            fila = bot.filas[bot.indices[mensaje['id_respuesta']]]
+            if fila['tipo_respuesta'] == 'informativa':
+                if st.session_state.get('ultima_util') == len(st.session_state.historial):
+                    st.caption('Gracias. Recordaré esta forma de preguntar.')
+                else:
+                    st.button('Me sirvió', key=f'util_{bot.chat}_{indice}', on_click=marcar_util)
 
-    st.chat_input('Escribe tu pregunta sobre Minecraft Java', max_chars=1200,
-                  key='entrada_chat', on_submit=enviar_entrada)
+    st.chat_input('Pregunta sobre Minecraft...', key='entrada_chat', on_submit=enviar_entrada, max_chars=2000)
 
 
 if __name__ == '__main__':

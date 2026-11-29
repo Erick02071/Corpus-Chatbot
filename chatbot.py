@@ -2,14 +2,21 @@
 import argparse
 import csv
 import difflib
+import hashlib
+import json
 import re
 import sys
 import unicodedata
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass, fields
 from pathlib import Path
+from urllib.parse import urlencode
 
 import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.tree import DecisionTreeClassifier
+
+from memoria import Memoria
+from reglas_chat import es_afirmacion_util, es_seguimiento, es_version, extraer_ensenanza, regla_ajena, respuesta_ajena, separar_preguntas, texto_simple
 
 BASE = Path(__file__).resolve().parent
 SINONIMOS = {
@@ -20,6 +27,7 @@ SINONIMOS = {
     r'\binfinito\b': 'infinidad',
     r'\b(?:quitar|quito|quitarle|eliminar|eliminarle)\b': 'quitar',
     r'\b(?:asusta|asustan|miedo|temen)\b': 'miedo',
+    r'\b(?:entrar|entren|entran|entrando)\b': 'entrar',
     r'\b(?:bebes|crias)\b': 'reproduccion',
     r'\b(?:reproduccion|reproducir)\b': 'reproducir',
     r'\bvillagers?\b': 'aldeano', r'\baldeanos\b': 'aldeano',
@@ -35,7 +43,7 @@ SINONIMOS = {
     r'\bendermen\b': 'enderman', r'\bgolems\b': 'golem',
 }
 VACIAS = set('a al algo algun alguna aunque con como cual cuando de del donde el ella en es esta este estos hay la las lo los me mi mis o para por porque puedo que se si sobre su sus te tengo tiene un una unos usar yo hacer hago consigo conseguir busco forma formas minecraft java edition quiero necesito encuentro encontrar'.split())
-ENTIDADES = set('aldeano diamante lapislazuli esmeralda hierro oro cuero pez tortuga enderman creeper zombi bruja evocador saqueador ghast blaze piglin strider shulker arana lobo caballo oveja pollo gato trigo patata zanahoria cactus cacao semilla roble saco portal nether elitros mapa coordenada armadura escudo espada pico libro encantamiento infinidad flecha tolva vagoneta horno observador piston redstone andamio champinon cristal dragon golem cama nieve hielo agua lava comida hambre'.split())
+ENTIDADES = set('aldeano diamante lapislazuli esmeralda hierro oro cuero pez tortuga enderman creeper zombi bruja evocador saqueador ghast blaze piglin strider shulker arana lobo caballo oveja pollo gato trigo patata zanahoria cactus cacao semilla roble saco portal nether elitros mapa coordenada armadura escudo espada pico libro encantamiento infinidad flecha tolva vagoneta horno observador piston redstone andamio champinon cristal dragon golem base castillo casa cama nieve hielo agua lava comida hambre'.split())
 
 
 def normalizar(texto):
@@ -69,166 +77,279 @@ class Resultado:
     estado: str = ''
     opciones: tuple = ()
     id_respuesta: str = ''
+    origen: str = ''
+    nota: str = ''
+    fuentes: tuple = ()
+    tema_predicho: str = ''
+    enlace_recomendado: str = ''
 
 
 class Chatbot:
-    def __init__(self, carpeta=BASE):
-        carpeta = Path(carpeta)
-        with (carpeta / 'corpus_espanol_preparado.csv').open(encoding='utf-8-sig', newline='') as archivo:
+    def __init__(self, carpeta=BASE, usuario='local', ruta_memoria=None):
+        self.carpeta = Path(carpeta)
+        with (self.carpeta / 'corpus_espanol_preparado.csv').open(encoding='utf-8-sig', newline='') as archivo:
             corpus = {r['id_respuesta']: r for r in csv.DictReader(archivo)}
-        with (carpeta / 'respuestas.csv').open(encoding='utf-8-sig', newline='') as archivo:
-            respuestas = list(csv.DictReader(archivo))
+        with (self.carpeta / 'respuestas.csv').open(encoding='utf-8-sig', newline='') as archivo:
+            filas = list(csv.DictReader(archivo))
+        utilizables = filter(lambda f: bool(f['respuesta_es'].strip()) and f['estado_revision'] != 'borrador_con_fuente', filas)
         self.filas = []
-        documentos = []
-        self.consultas_exactas = {}
-        for fila in respuestas:
-            if fila['estado_revision'] == 'borrador_con_fuente' or not fila['respuesta_es'].strip():
-                continue
-            origen = corpus.get(fila['id_respuesta'])
-            if origen is None:
+        for fila in utilizables:
+            if fila['id_respuesta'] not in corpus:
                 raise ValueError('Hay una respuesta sin consulta de origen.')
-            self.filas.append(fila)
-            self.consultas_exactas.setdefault(normalizar(fila['consulta_cubierta']), len(self.filas) - 1)
-            documentos.append(normalizar(fila['consulta_cubierta'] + ' ' + origen['palabras_clave_es']))
-        if not documentos:
-            raise ValueError('El corpus no tiene respuestas disponibles.')
-        # Las palabras reconocen el tema; los caracteres toleran pequeños errores al escribir.
+            self.filas.append({**fila, 'claves': corpus[fila['id_respuesta']]['palabras_clave_es'],
+                               'origen': 'corpus_arqade'})
+        self.basicos = json.loads((self.carpeta / 'conocimientos_basicos.json').read_text(encoding='utf-8'))
+        for dato in self.basicos:
+            self.filas.append({
+                'id_respuesta': dato['id'], 'id_pregunta': dato['id'],
+                'consulta_cubierta': dato['consulta'], 'claves': dato['claves'],
+                'respuesta_es': dato['respuesta'], 'intencion': dato['intencion'],
+                'tipo_respuesta': 'informativa', 'version_minecraft': dato['version'],
+                'estado_revision': 'sintesis_basica_documentada', 'origen': 'ampliacion_documentada',
+                'fuente_oficial_adicional': dato['fuentes'][0], 'fuentes': dato['fuentes'],
+                'url_pregunta': dato['fuentes'][0], 'url_respuesta_fuente': '',
+            })
+        self.indices = {f['id_respuesta']: i for i, f in enumerate(self.filas)}
+        documentos = list(map(lambda f: normalizar(f['consulta_cubierta'] + ' ' + f['claves']), self.filas))
+        self.consultas_exactas = {normalizar(f['consulta_cubierta']): i for i, f in enumerate(self.filas)}
         self.palabras = TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True)
         self.caracteres = TfidfVectorizer(analyzer='char_wb', ngram_range=(3, 5), sublinear_tf=True)
         self.matriz_palabras = self.palabras.fit_transform(documentos)
         self.matriz_caracteres = self.caracteres.fit_transform(documentos)
         self.entidades_documentos = [set(d.split()) & ENTIDADES for d in documentos]
-        self.acciones_documentos = [set(d.split()) & {'quitar', 'reproducir'} for d in documentos]
+        self.acciones_documentos = [set(d.split()) & {'quitar', 'reproducir', 'entrar'} for d in documentos]
+        # El árbol propone el tópico; las reglas y la similitud eligen la respuesta concreta.
+        self.arbol = DecisionTreeClassifier(max_depth=12, min_samples_leaf=2, random_state=42)
+        self.arbol.fit(self.matriz_palabras, [f['intencion'] for f in self.filas])
+        self.memoria = Memoria(usuario, ruta_memoria)
         self.version = ''
         self.pregunta_pendiente = ''
+        self.ultima_pregunta = ''
+        self.ultimo_resultado = None
         self.ultima_respuesta = ''
         self.opciones = ()
+        self.chat = self.memoria.crear_chat()
 
     def reiniciar(self):
         self.version = ''
         self.pregunta_pendiente = ''
+        self.ultima_pregunta = ''
+        self.ultimo_resultado = None
         self.ultima_respuesta = ''
         self.opciones = ()
+        self.chat = self.memoria.crear_chat()
 
-    def _entregar(self, indice, puntuacion, consulta):
+    def abrir_chat(self, identificador):
+        if identificador not in {c['id'] for c in self.memoria.chats()}:
+            raise ValueError('Conversación no disponible en este espacio.')
+        self.chat = identificador
+        turnos = self.memoria.turnos(identificador)
+        self.ultima_pregunta = turnos[-1]['resultado'].get('consulta_contexto', turnos[-1]['pregunta']) if turnos else ''
+        self.ultimo_resultado = None
+        self.pregunta_pendiente = ''
+        self.ultima_respuesta = ''
+        self.version = turnos[-1]['resultado'].get('version_usuario', '') if turnos else ''
+        if turnos:
+            ultimo = turnos[-1]['resultado']
+            self.ultimo_resultado = Resultado(**{f.name: ultimo[f.name] for f in fields(Resultado) if f.name in ultimo})
+            self.ultima_respuesta = ultimo.get('id_respuesta', '')
+            if ultimo.get('estado') not in {'fuera_de_tema', 'saludo', 'enseñanza'}:
+                self.pregunta_pendiente = self.ultima_pregunta
+
+    def marcar_util(self, util=True):
+        if self.ultimo_resultado and self.ultimo_resultado.id_respuesta in self.indices:
+            fila = self.filas[self.indices[self.ultimo_resultado.id_respuesta]]
+            if util and fila['tipo_respuesta'] == 'informativa':
+                self.memoria.reforzar(normalizar(self.ultima_pregunta), fila['id_respuesta'])
+                return True
+        return False
+
+    def _entregar(self, indice, puntuacion, consulta, tema=''):
         fila = self.filas[indice]
-        self.opciones = ()
-        self.pregunta_pendiente = consulta if fila['tipo_respuesta'] == 'aclaracion' else ''
         self.ultima_respuesta = fila['id_respuesta']
         texto = fila['respuesta_es']
+        nota = ''
+        version_fuente = fila['version_minecraft']
         if fila['tipo_respuesta'] == 'informativa':
-            version_fuente = fila['version_minecraft']
             versiones = re.findall(r'\b1\.\d+(?:\.\d+)?\b', version_fuente)
-            if self.version and versiones and self.version not in versiones:
-                self.pregunta_pendiente = ''
-                texto = (f'La fuente de esta consulta indica {version_fuente} y has indicado Java {self.version}. '
-                         'El corpus todavía no verifica esa respuesta para tu versión. Consulta la fuente antes de aplicar sus instrucciones.')
-                return Resultado(texto, fila['intencion'], float(puntuacion), fila['url_pregunta'],
-                                 'version_sin_verificar', id_respuesta=fila['id_respuesta'])
-            if version_fuente:
-                texto += f'\nVersión indicada en la fuente: {version_fuente}.'
-            if fila['verificacion_vigencia'] == 'pendiente_para_version_objetivo':
-                texto += '\nLa compatibilidad de esta respuesta con tu versión aún requiere comprobación.'
+            if fila['origen'] == 'corpus_arqade' and self.version and versiones and self.version not in versiones:
+                return Resultado(
+                    f'La publicación describe Java {versiones[0]}, pero tú usas {self.version}. '
+                    'No tengo comprobada esa solución para tu versión. ¿Puedes describir qué sucede en tu mundo?',
+                    fila['intencion'], float(puntuacion), fila['url_pregunta'],
+                    'version_sin_verificar', id_respuesta=fila['id_respuesta'],
+                    origen=fila['origen'], tema_predicho=tema)
+            nota = version_fuente or 'Fuente histórica; la versión concreta no se especifica.'
+        fuentes = tuple(fila.get('fuentes', ()))
         return Resultado(texto, fila['intencion'], float(puntuacion),
                          fila['fuente_oficial_adicional'] or fila['url_respuesta_fuente'] or fila['url_pregunta'],
-                         fila['estado_revision'], id_respuesta=fila['id_respuesta'])
+                         fila['estado_revision'], id_respuesta=fila['id_respuesta'],
+                         origen=fila['origen'], nota=nota, fuentes=fuentes, tema_predicho=tema)
+
+    def _basico_aplicable(self, limpio, original):
+        tokens = set(limpio.split())
+        reglas = (
+            (lambda: 'diamante' in tokens and not tokens & {'espada', 'fortuna', 'probabilidad', 'arcilla', 'grava', 'maxima', 'encantamiento', 'portal', 'libro'}, 'base-diamantes'),
+            (lambda: 'aldeano' in tokens and ('reproducir' in tokens or 'comida' in tokens), 'base-aldeanos'),
+            (lambda: 'portal' in tokens and 'end' not in tokens and bool(re.search(r'\b(?:hago|hacer|construir|construyo|fabricar|creo|crear|materiales)\b', original)), 'base-portal'),
+            (lambda: 'lapislazuli' in tokens and not tokens & {'cuanto', 'cantidad', 'fortuna', 'suelta', 'distribucion'}, 'base-lapislazuli'),
+            (lambda: 'hierro' in tokens and not tokens & {'golem', 'granja', 'armadura', 'espada', 'escudo', 'reputacion'}, 'base-hierro'),
+            (lambda: {'mesa', 'encantamiento'} <= tokens and bool(re.search(r'\b(?:fabricar|hacer|hago|craftear|consigo|conseguir|creo|crear)\b', original)) and not tokens & {'romper', 'recoger', 'pico', 'seda'}, 'base-mesa'),
+            (lambda: bool(tokens & {'pan', 'comida', 'hambre'}) and not tokens & {'aldeano', 'pez', 'tortuga', 'patata', 'zanahoria'}, 'base-pan'),
+            (lambda: 'coordenada' in tokens and not tokens & {'portal', 'semilla', 'mapa', 'cambio', 'cambiaron'}, 'base-coordenadas'),
+        )
+        identificador = next((id_dato for predicado, id_dato in reglas if predicado()), '')
+        if identificador == 'base-aldeanos' and self.version:
+            version = re.match(r'1\.(\d+)', self.version)
+            if version and int(version.group(1)) < 14:
+                return ''
+        return identificador
+
+    def _dato_personal(self, limpio):
+        tokens = set(limpio.split()) - {'llama', 'llamo', 'esta', 'estoy', 'tiene', 'tienen', 'nombre', 'recuerda'}
+        candidatos = []
+        for dato in self.memoria.conocimientos():
+            palabras = set(dato['palabras'].split())
+            coincidencias = tokens & palabras
+            if coincidencias and (len(coincidencias) >= 2 or tokens <= palabras):
+                candidatos.append((len(coincidencias) / max(len(tokens), 1), dato))
+        if candidatos:
+            puntuacion, dato = max(candidatos, key=lambda c: c[0])
+            if puntuacion >= 0.5:
+                return Resultado('Recuerdo este dato que me enseñaste:\n\n' + dato['texto'],
+                                 similitud=puntuacion, estado='memoria_personal',
+                                 id_respuesta=f'memoria-{dato["id"]}', origen='enseñado_por_usuario',
+                                 nota='Dato enseñado por ti. No está verificado por las fuentes del corpus.')
+        return None
 
     def responder(self, mensaje):
-        mensaje = mensaje.strip()
+        self._consulta_actual = mensaje.strip()
+        resultado = self._responder(mensaje.strip())
+        guardado = asdict(resultado)
+        guardado['version_usuario'] = self.version
+        guardado['consulta_contexto'] = self._consulta_actual
+        self.memoria.guardar_turno(self.chat, mensaje, guardado)
+        if resultado.estado not in {'saludo', 'feedback', 'enseñanza', 'version_anotada'}:
+            self.ultima_pregunta = self._consulta_actual
+            self.ultimo_resultado = resultado
+            if resultado.estado != 'fuera_de_tema':
+                self.pregunta_pendiente = self._consulta_actual
+        return resultado
+
+    def _responder(self, mensaje):
         if not mensaje:
-            return Resultado('Escribe una pregunta sobre supervivencia en Minecraft Java.')
-        if mensaje.isdigit() and self.opciones:
-            seleccion = int(mensaje) - 1
-            if 0 <= seleccion < len(self.opciones):
-                indice, puntuacion = self.opciones[seleccion]
-                return self._entregar(indice, puntuacion, self.filas[indice]['consulta_cubierta'])
-            return Resultado(f'Elige un número entre 1 y {len(self.opciones)}.')
-        if normalizar(mensaje) in ('hola', 'buenas', 'buenos dias', 'buenas tardes'):
-            return Resultado('Hola. Puedo ayudarte con dudas de supervivencia en Minecraft Java. ¿Qué quieres saber?')
-        texto_plano = unicodedata.normalize('NFKD', mensaje.casefold())
-        texto_plano = ''.join(c for c in texto_plano if not unicodedata.combining(c))
-        if (re.search(r'\b(?:bedrock|anillo|joyeria)\b', texto_plano)
-                or re.search(r'\b(?:quiero|necesito|instalar|descargar)\s+(?:un\s+)?mods?\b', texto_plano)
-                or re.search(r'\bportal\b.*\bcielo\b', texto_plano)):
+            return Resultado('¿Qué quieres saber sobre Minecraft?', estado='aclaracion')
+        partes = separar_preguntas(mensaje)
+        if len(partes) > 1 and not extraer_ensenanza(mensaje):
             self.pregunta_pendiente = ''
-            self.opciones = ()
-            return Resultado('El corpus cubre supervivencia en Minecraft Java sin modificaciones. Puedo ayudarte con una consulta de ese ámbito.', estado='fuera_de_alcance')
-        version = re.search(r'\b(?:1\.\d+(?:\.\d+)?|\d{2}w\d{2}[a-z])\b', mensaje.lower())
+            # Cada llamada recursiva recibe una sola pregunta y alcanza el caso base.
+            resultados = list(map(self._responder, partes))
+            fuentes = tuple(dict.fromkeys(f for r in resultados for f in (r.fuente, *r.fuentes) if f))
+            return Resultado('\n\n'.join(r.texto for r in resultados), estado='respuesta_compuesta',
+                             fuentes=fuentes, origen='composicion_de_respuestas_documentadas')
+        simple = texto_simple(mensaje).strip(' .!¡¿?')
+        if simple in {'hola', 'buenas', 'buenos dias', 'buenas tardes'}:
+            return Resultado('Hola. Soy tu compañero de Minecraft. ¿Qué estás intentando hacer en tu mundo?', estado='saludo')
+        if simple in {'adios', 'hasta luego', 'nos vemos', 'salir'}:
+            return Resultado('Hasta luego. Que los creepers respeten tu próxima construcción.', estado='saludo')
+        if simple in {'que puedes hacer', 'quien eres', 'como funcionas', 'ayuda'}:
+            return Resultado('Te ayudo con dudas de supervivencia en Minecraft Java, recuerdo el contexto y los datos que me enseñas. '
+                             'Puedes preguntarme por recursos, aldeanos, portales, equipo o exploración.', estado='saludo')
+        if simple in {'que es minecraft', 'de que trata minecraft', 'explicame minecraft'}:
+            return self._entregar(self.indices['base-introduccion'], 1.0, mensaje)
+        if simple in {'no me sirvio', 'eso esta mal', 'no es correcto'}:
+            self.memoria.retirar_expresion(normalizar(self.ultima_pregunta))
+            self.ultimo_resultado = None
+            return Resultado('Gracias por avisarme. Dejaré de usar esa asociación aprendida. '
+                             '¿Qué parte no coincide con lo que ocurre en tu mundo?', estado='feedback')
+        if es_afirmacion_util(mensaje):
+            aprendio = self.marcar_util()
+            return Resultado('¡Qué bien que te sirvió! Recordaré esa forma de preguntar.' if aprendio else
+                             'De nada. Cuando quieras, seguimos explorando Minecraft.', estado='feedback')
+        categoria = regla_ajena(mensaje)
+        if categoria:
+            self.pregunta_pendiente = ''
+            texto, enlace = respuesta_ajena(mensaje, categoria)
+            return Resultado(texto, estado='fuera_de_tema', enlace_recomendado=enlace)
+        enseñanza = extraer_ensenanza(mensaje)
+        if enseñanza:
+            palabras = normalizar(enseñanza)
+            if not set(palabras.split()) & ENTIDADES:
+                return Resultado('Puedo recordar datos de tu partida o de Minecraft. Incluye a qué objeto, criatura o lugar se refiere el dato.', estado='enseñanza')
+            self.memoria.aprender(enseñanza, palabras)
+            return Resultado('Lo recordaré como un dato que me enseñaste sobre Minecraft. Podré usarlo en próximas conversaciones de este espacio.',
+                             estado='enseñanza', origen='enseñado_por_usuario')
+        version = re.search(r'\b(?:1\.\d+(?:\.\d+)?|\d{2}w\d{2}[a-z])\b', simple)
         if version:
             self.version = version.group()
         consulta = mensaje
-        es_detalle = bool(re.match(r'^(?:tengo|son|hay|le |les |en |uso|java|normal|dificil)', mensaje.casefold()))
-        seguimiento = bool(self.pregunta_pendiente and (
-            (version and len(normalizar(mensaje).split()) <= 4)
-            or (es_detalle and len(normalizar(mensaje).split()) <= 6)
-        ))
-        if seguimiento:
-            consulta = self.pregunta_pendiente + ' ' + mensaje
-        elif version and not re.sub(r'\b(?:java|version|minecraft)\b', '', mensaje[:version.start()].casefold()).strip():
-            if not mensaje[version.end():].strip():
-                return Resultado(f'Versión anotada: Java {self.version}. ¿Qué quieres consultar?')
-        if not seguimiento:
-            self.pregunta_pendiente = ''
+        solo_version = es_version(mensaje) or bool(re.fullmatch(r'(?:java|version|uso java|estoy en)\s+(?:1\.\d+(?:\.\d+)?|\d{2}w\d{2}[a-z])', simple))
+        if self.pregunta_pendiente and (solo_version or es_seguimiento(mensaje)):
+            if solo_version:
+                consulta = self.pregunta_pendiente
+            else:
+                consulta = self.pregunta_pendiente + ' ' + mensaje
+        elif solo_version:
+            return Resultado(f'Perfecto, tendré en cuenta Java {self.version}. ¿Qué quieres saber?', estado='version_anotada')
+        self._consulta_actual = consulta
         limpio = normalizar(consulta)
-        if not limpio:
-            return Resultado('Añade el objeto o la criatura y explica qué intentas hacer.')
-        if ('mesa' in limpio and 'encantamiento' in limpio
-                and re.search(r'\b(?:consigo|conseguir|fabricar|craftear|hacer)\b', texto_plano)
-                and not re.search(r'\b(?:romper|pico|minar|seda|recoger)\b', limpio)):
-            self.opciones = ()
-            return Resultado('¿Quieres fabricar una mesa de encantamientos o recoger una que ya está colocada? El corpus tiene una respuesta sobre recogerla con un pico.', estado='aclaracion_accion')
-        if 'portal' in limpio and re.search(r'\b(?:equivocado|incorrecto|otro lugar)\b', texto_plano):
+        if 'portal' in limpio and re.search(r'\b(?:equivocado|incorrecto|otro lugar)\b', texto_simple(consulta)):
             limpio += ' enlace destino'
-        if limpio in self.consultas_exactas and not self.pregunta_pendiente:
+        if not limpio:
+            return Resultado('Cuéntame qué objeto o criatura te está dando problemas.', estado='aclaracion')
+        personal = self._dato_personal(limpio)
+        if personal:
+            return personal
+        aprendido = self.memoria.expresion(limpio)
+        if aprendido in self.indices:
+            return self._entregar(self.indices[aprendido], 1.0, consulta)
+        basico = self._basico_aplicable(limpio, texto_simple(consulta))
+        if basico:
+            return self._entregar(self.indices[basico], 1.0, consulta)
+        if limpio in self.consultas_exactas:
             return self._entregar(self.consultas_exactas[limpio], 1.0, consulta)
         entidades = set(limpio.split()) & ENTIDADES
-        tiene_accion = re.search(r'\b(?:como|cómo|donde|dónde|consigo|conseguir|encuentro|encontrar|buscar|obtengo|obtener)\b', mensaje.casefold())
-        if len(limpio.split()) == 1 and entidades and not tiene_accion:
-            self.opciones = ()
+        if not entidades:
+            if re.search(r'\bminecraft\b', simple):
+                return Resultado('Todavía no tengo suficiente información sobre ese aspecto de Minecraft. ¿Puedes precisar qué necesitas?',
+                                 estado='sin_conocimiento', enlace_recomendado='https://minecraft.wiki/?' + urlencode({'search': mensaje}))
+            texto, enlace = respuesta_ajena(mensaje)
             self.pregunta_pendiente = ''
-            return Resultado('¿Qué quieres saber sobre ese tema? Describe una acción o un problema concreto para buscar una respuesta pertinente.')
+            return Resultado(texto, estado='fuera_de_tema', enlace_recomendado=enlace)
+        if len(limpio.split()) == 1:
+            return Resultado('¿Qué quieres hacer con ese objeto o criatura? Cuéntame tu duda y te respondo aquí mismo.', estado='aclaracion')
         vp = self.palabras.transform([limpio])
         vc = self.caracteres.transform([limpio])
         puntuaciones = (0.8 * (self.matriz_palabras @ vp.T).toarray().ravel()
                         + 0.2 * (self.matriz_caracteres @ vc.T).toarray().ravel())
-        acciones = set(limpio.split()) & {'quitar', 'reproducir'}
+        acciones = set(limpio.split()) & {'quitar', 'reproducir', 'entrar'}
         if acciones:
             compatibles = np.array([acciones <= a for a in self.acciones_documentos])
             if compatibles.any():
                 puntuaciones *= compatibles
-        if entidades:
-            cobertura = np.array([len(entidades & e) / len(entidades) for e in self.entidades_documentos])
-            mejor_cobertura = max(cobertura[puntuaciones > 0], default=0)
-            if len(entidades) > 1 and mejor_cobertura <= 0.5 and not acciones:
-                puntuaciones[:] = 0
-            if mejor_cobertura:
-                cobertura = (cobertura == mejor_cobertura).astype(float)
-            puntuaciones *= cobertura
-        else:
+        cobertura = np.array([len(entidades & e) / len(entidades) for e in self.entidades_documentos])
+        mejor_cobertura = max(cobertura[puntuaciones > 0], default=0)
+        if len(entidades) > 1 and mejor_cobertura <= 0.5 and not acciones:
             puntuaciones[:] = 0
-        orden = np.argsort(-puntuaciones)
-        mejor = int(orden[0])
+        if mejor_cobertura:
+            puntuaciones *= (cobertura == mejor_cobertura)
+        # Predicción aprendida usada solo para desempatar candidatos ya relacionados.
+        tema = str(self.arbol.predict(vp)[0])
+        puntuaciones += np.array([0.015 if f['intencion'] == tema and p > 0 else 0
+                                 for f, p in zip(self.filas, puntuaciones)])
+        mejor = int(np.argmax(puntuaciones))
         puntos = float(puntuaciones[mejor])
-        if puntos < 0.22:
-            self.pregunta_pendiente = ''
-            self.opciones = ()
-            return Resultado('No encuentro una consulta suficientemente parecida. Puedo tratar minería, aldeanos, comida, exploración, equipo, combate y Nether. Describe qué quieres hacer y con qué objeto o criatura.')
+        if puntos < 0.24:
+            return Resultado('Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?',
+                             estado='sin_conocimiento', enlace_recomendado='https://minecraft.wiki/?' + urlencode({'search': mensaje}),
+                             tema_predicho=tema)
         fila = self.filas[mejor]
-        if self.pregunta_pendiente and fila['id_respuesta'] == self.ultima_respuesta:
-            self.pregunta_pendiente = ''
-            detalle = f' para Java {self.version}' if self.version else ''
-            return Resultado(f'Gracias por el contexto. El corpus todavía no contiene una solución verificada{detalle} para esa situación. Puedes consultar la publicación de origen o formular otra duda.',
-                             fila['intencion'], puntos, fila['url_pregunta'], 'sin_solucion_de_seguimiento')
-        # Ante coincidencias cercanas se elige la consulta concreta, no solo su intención.
-        segundo = float(puntuaciones[orden[1]])
-        if puntos < 0.50 or (puntos - segundo < 0.055 and puntos < 0.85):
-            self.opciones = tuple((int(i), float(puntuaciones[i])) for i in orden[:3] if puntuaciones[i] >= 0.18)
-            self.pregunta_pendiente = ''
-            opciones = tuple(self.filas[i]['consulta_cubierta'] for i, _ in self.opciones)
-            return Resultado('Encontré estas consultas relacionadas. Elige el número que mejor describa tu duda o reformúlala.',
-                             similitud=puntos, opciones=opciones)
-        return self._entregar(mejor, puntos, consulta)
-
+        if fila['tipo_respuesta'] == 'aclaracion' and self.ultimo_resultado and fila['id_respuesta'] == self.ultimo_resultado.id_respuesta:
+            return Resultado('Con los datos que me diste aún no puedo confirmar una solución. '
+                             'Conservo el contexto, pero necesitaría ampliar o comprobar esa información antes de responder con seguridad.',
+                             fila['intencion'], puntos, fila['url_pregunta'], 'sin_conocimiento',
+                             tema_predicho=tema)
+        return self._entregar(mejor, puntos, consulta, tema)
 
 def main():
     if hasattr(sys.stdout, 'reconfigure'):
@@ -237,9 +358,13 @@ def main():
     parser.add_argument('--pregunta', help='Consulta única, sin iniciar conversación interactiva.')
     parser.add_argument('--version', default='', help='Versión de Minecraft del usuario.')
     parser.add_argument('--detalle', action='store_true', help='Muestra intención y similitud de recuperación.')
+    parser.add_argument('--espacio', help='Identificador de memoria de la dirección del navegador.')
     args = parser.parse_args()
     try:
-        bot = Chatbot()
+        if args.espacio and not re.fullmatch(r'[a-f0-9]{32}', args.espacio):
+            parser.error('El identificador de espacio debe tener 32 caracteres hexadecimales.')
+        usuario = hashlib.sha256(args.espacio.encode()).hexdigest() if args.espacio else 'local'
+        bot = Chatbot(usuario=usuario)
     except (OSError, ValueError) as error:
         parser.exit(1, f'No se pudo cargar el corpus: {error}\n')
     bot.version = args.version
@@ -260,12 +385,14 @@ def main():
             bot.reiniciar()
             print('Conversación reiniciada.')
         elif comando == 'ayuda':
-            print('Pregunta, por ejemplo: ¿Cómo consigo lapislázuli? Puedes incluir tu versión. Si aparecen opciones, escribe su número.')
+            print('Pregunta, por ejemplo: ¿Cómo consigo lapislázuli? Puedes incluir tu versión o enseñarme algo escribiendo: aprende que mi base está en X=100, Y=64, Z=200.')
         else:
             resultado = bot.responder(mensaje)
             print('\nBot: ' + resultado.texto)
-            for numero, opcion in enumerate(resultado.opciones, 1):
-                print(f'{numero}. {opcion}')
+            if resultado.nota:
+                print('Contexto: ' + resultado.nota)
+            if resultado.enlace_recomendado:
+                print('Puedes buscar aquí: ' + resultado.enlace_recomendado)
             if resultado.fuente:
                 print('Fuente: ' + resultado.fuente)
             if args.detalle and resultado.intencion:
