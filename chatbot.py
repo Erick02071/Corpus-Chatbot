@@ -16,6 +16,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.tree import DecisionTreeClassifier
 
 from memoria import Memoria
+from mapas import enlace_chunkbase
 from reglas_chat import es_afirmacion_util, es_seguimiento, es_version, extraer_ensenanza, regla_ajena, respuesta_ajena, separar_preguntas, texto_simple
 
 BASE = Path(__file__).resolve().parent
@@ -245,6 +246,14 @@ class Chatbot:
         return resultado
 
     def _responder(self, mensaje):
+        mapa = enlace_chunkbase(mensaje)
+        if mapa:
+            return Resultado(
+                f"Este enlace abre Seed Map con la semilla {mapa['semilla']}. "
+                'Revisa la edición, la versión con la que se generó la zona y la dimensión en Chunkbase. '
+                'Allí puedes buscar biomas y estructuras. Yo no he calculado ni comprobado sus coordenadas.',
+                estado='referencia_mapa', fuente='https://www.chunkbase.com/apps/seed-map',
+                enlace_recomendado=mapa['enlace'])
         if not mensaje:
             return Resultado('¿Qué quieres saber sobre Minecraft?', estado='aclaracion')
         partes = separar_preguntas(mensaje)

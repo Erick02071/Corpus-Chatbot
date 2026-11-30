@@ -162,6 +162,22 @@ desde `conocimientos_complementarios.json`, con atribución a los autores origin
 El chatbot dispone de 358 respuestas utilizables: 343 del corpus previo, 10 básicas
 y 5 complementarias. Para renovar la muestra: `python ampliar_fuentes.py`.
 
+## Enlaces de Chunkbase
+
+Puedes pegar un enlace HTTPS de Seed Map con semilla numérica en el chat. El bot
+lo reconoce y ofrece «Abrir mapa en Chunkbase», conservando sus parámetros.
+La semilla queda en el historial privado de ese espacio, no en el código del
+proyecto. El mapa externo requiere internet.
+
+Esta función no descarga el mapa ni calcula posiciones de estructuras. Chunkbase
+es una herramienta interactiva, no un foro ni un corpus de coordenadas estáticas.
+Sus términos restringen copiar, redistribuir y reproducir el servicio, por lo que
+se incorpora como referencia externa, sin recolectar masivamente sus datos.
+Comprueba en el sitio la edición, la versión de generación y la dimensión.
+
+- [Seed Map y su documentación](https://www.chunkbase.com/apps/seed-map)
+- [Condiciones del sitio](https://www.chunkbase.com/terms-of-use)
+
 ## GitHub y despliegue
 
 Repositorio: https://github.com/Erick02071/Corpus-Chatbot

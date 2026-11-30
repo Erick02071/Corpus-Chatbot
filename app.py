@@ -187,7 +187,8 @@ def main():
         if mensaje.get('origen') == 'enseñado_por_usuario':
             st.caption('Aprendido de ti')
         if mensaje.get('enlace_recomendado'):
-            st.link_button('Buscar sobre este tema', mensaje['enlace_recomendado'])
+            etiqueta = 'Abrir mapa en Chunkbase' if mensaje.get('estado') == 'referencia_mapa' else 'Buscar sobre este tema'
+            st.link_button(etiqueta, mensaje['enlace_recomendado'])
         fuentes = list(dict.fromkeys([mensaje.get('fuente', ''), *mensaje.get('fuentes', [])]))
         fuentes = [f for f in fuentes if f]
         if fuentes or mensaje.get('nota'):
