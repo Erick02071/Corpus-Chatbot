@@ -28,6 +28,22 @@ class PruebasChatbot(unittest.TestCase):
                 self.assertFalse(respuesta.opciones)
                 self.assertTrue(respuesta.fuente)
 
+    def test_invocacion_wither(self):
+        for pregunta in ('como invocar al wither', '¿Cómo hago aparecer al Wither?', '¿Qué necesito para invocar al Wither?'):
+            with self.subTest(pregunta=pregunta):
+                self.bot.reiniciar()
+                respuesta = self.bot.responder(pregunta)
+                self.assertEqual(respuesta.id_respuesta, 'base-wither')
+                self.assertIn('4 bloques', respuesta.texto)
+                self.assertIn('3 calaveras', respuesta.texto)
+                self.assertIn('formando una T', respuesta.texto)
+                self.assertTrue(respuesta.fuentes)
+
+    def test_esqueletos_wither_no_son_invocacion_del_jefe(self):
+        respuesta = self.bot.responder('¿Dónde aparecen los esqueletos del Wither?')
+        self.assertNotEqual(respuesta.estado, 'fuera_de_tema')
+        self.assertNotEqual(respuesta.id_respuesta, 'base-wither')
+
     def test_peces_no_devuelve_aldeanos(self):
         respuesta = self.bot.responder('¿Cómo reproduzco peces?')
         self.assertIn('peces', respuesta.texto.lower())

@@ -101,5 +101,17 @@
       "https://www.minecraft.net/en-us/about-minecraft"
     ],
     "version": "Descripción general oficial"
+  },
+  {
+    "id": "base-wither",
+    "intencion": "sobrevivir_combates",
+    "consulta": "¿Cómo invocar al Wither?",
+    "claves": "wither invocar invocacion invoco invoca crear hacer aparecer jefe arena almas calaveras",
+    "respuesta": "Para invocar al Wither necesitas 4 bloques de arena de almas y 3 calaveras de esqueleto del Wither. Coloca la arena de almas formando una T: tres bloques en una fila y uno debajo del bloque central. Encima de cada uno de los tres bloques superiores coloca una calavera. La estructura se construye directamente en el mundo, no en una mesa de trabajo. Hazlo lejos de tu base: el Wither destruye bloques cercanos.",
+    "fuentes": [
+      "https://www.minecraft.net/nb-no/article/meet-wither",
+      "https://www.minecraft.net/zh-hant/article/taking-inventory--nether-star"
+    ],
+    "version": "Minecraft Java; invocación con arena de almas"
   }
 ]

@@ -87,7 +87,7 @@ mediante la [API de Stack Exchange](https://api.stackexchange.com/docs/questions
 Las etapas de filtrado, revisión y traducción dejaron 344 registros preparados,
 de los cuales el motor excluye un borrador y utiliza 343.
 
-conocimientos_basicos.json añade nueve síntesis documentadas para consultas
+conocimientos_basicos.json añade diez síntesis documentadas para consultas
 básicas. Su procedencia se identifica como ampliacion_documentada. Las preguntas
 del foro conservan su origen corpus_arqade, sus enlaces y las licencias disponibles
 en los archivos de fuentes.

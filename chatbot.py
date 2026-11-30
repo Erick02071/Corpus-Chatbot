@@ -43,7 +43,7 @@ SINONIMOS = {
     r'\bendermen\b': 'enderman', r'\bgolems\b': 'golem',
 }
 VACIAS = set('a al algo algun alguna aunque con como cual cuando de del donde el ella en es esta este estos hay la las lo los me mi mis o para por porque puedo que se si sobre su sus te tengo tiene un una unos usar yo hacer hago consigo conseguir busco forma formas minecraft java edition quiero necesito encuentro encontrar'.split())
-ENTIDADES = set('aldeano diamante lapislazuli esmeralda hierro oro cuero pez tortuga enderman creeper zombi bruja evocador saqueador ghast blaze piglin strider shulker arana lobo caballo oveja pollo gato trigo patata zanahoria cactus cacao semilla roble saco portal nether elitros mapa coordenada armadura escudo espada pico libro encantamiento infinidad flecha tolva vagoneta horno observador piston redstone andamio champinon cristal dragon golem base castillo casa cama nieve hielo agua lava comida hambre'.split())
+ENTIDADES = set('wither esqueleto aldeano diamante lapislazuli esmeralda hierro oro cuero pez tortuga enderman creeper zombi bruja evocador saqueador ghast blaze piglin strider shulker arana lobo caballo oveja pollo gato trigo patata zanahoria cactus cacao semilla roble saco portal nether elitros mapa coordenada armadura escudo espada pico libro encantamiento infinidad flecha tolva vagoneta horno observador piston redstone andamio champinon cristal dragon golem base castillo casa cama nieve hielo agua lava comida hambre'.split())
 
 
 def normalizar(texto):
@@ -189,6 +189,7 @@ class Chatbot:
     def _basico_aplicable(self, limpio, original):
         tokens = set(limpio.split())
         reglas = (
+            (lambda: 'wither' in tokens and not tokens & {'esqueleto', 'storm'} and bool(re.search(r'\b(?:invocar|invoco|invoca|invocarlo|invocacion|summon|crear|creo|hacer|hago|aparecer)\b', original)), 'base-wither'),
             (lambda: 'diamante' in tokens and not tokens & {'espada', 'fortuna', 'probabilidad', 'arcilla', 'grava', 'maxima', 'encantamiento', 'portal', 'libro'}, 'base-diamantes'),
             (lambda: 'aldeano' in tokens and ('reproducir' in tokens or 'comida' in tokens), 'base-aldeanos'),
             (lambda: 'portal' in tokens and 'end' not in tokens and bool(re.search(r'\b(?:hago|hacer|construir|construyo|fabricar|creo|crear|materiales)\b', original)), 'base-portal'),
