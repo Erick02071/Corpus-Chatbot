@@ -12,7 +12,8 @@ from reglas_chat import es_version
 ESTILO = """
 <style>
 :root { --forest: #305d39; --ink: #24362a; --muted: #657366; --line: #dce4d7; }
-.stApp { background: #e5f2dc; color: var(--ink); }
+.stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"], [data-testid="stHeader"] { background-color: #c8e6b5 !important; }
+.stApp { color: var(--ink); }
 .stApp, button, input, textarea { font-family: 'Segoe UI', Arial, sans-serif; }
 .block-container { max-width: 860px; padding-top: 2.3rem; padding-bottom: 3rem; }
 [data-testid="stSidebar"] { background: #eef2e8; border-right: 1px solid var(--line); }
@@ -49,7 +50,7 @@ h2, h3 { font-weight: 600 !important; }
 .turn.assistant { padding: .5rem 0 1rem 1rem; border-left: 3px solid #9bb77a; }
 .turn .author { font-size: .74rem; font-weight: 600; color: #57724a; margin-bottom: .45rem; }
 .turn .body { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.8; font-size: 1rem; }
-[data-testid="stBottom"] > div { background: #e5f2dc; }
+[data-testid="stBottom"] > div { background: #c8e6b5; }
 [data-testid="stChatInput"] { border-radius: 10px; border: 1px solid #b9c9ac; background: #ffffff; box-shadow: 0 4px 18px #34482a08; }
 [data-testid="stChatInput"]:focus-within { border-color: #557c3e; }
 .stButton > button, .stLinkButton a { border-radius: 5px; text-align: left; }
