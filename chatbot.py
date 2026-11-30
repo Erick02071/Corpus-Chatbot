@@ -17,7 +17,7 @@ from sklearn.tree import DecisionTreeClassifier
 
 from memoria import Memoria
 from mapas import enlace_chunkbase
-from reglas_chat import es_afirmacion_util, es_seguimiento, es_version, extraer_ensenanza, regla_ajena, respuesta_ajena, separar_preguntas, texto_simple
+from reglas_chat import PATRON_VERSION, es_afirmacion_util, es_seguimiento, es_version, extraer_ensenanza, regla_ajena, respuesta_ajena, separar_preguntas, texto_simple
 
 BASE = Path(__file__).resolve().parent
 SINONIMOS = {
@@ -44,7 +44,7 @@ SINONIMOS = {
     r'\bendermen\b': 'enderman', r'\bgolems\b': 'golem',
 }
 VACIAS = set('a al algo algun alguna aunque con como cual cuando de del donde el ella en es esta este estos hay la las lo los me mi mis o para por porque puedo que se si sobre su sus te tengo tiene un una unos usar yo hacer hago consigo conseguir busco forma formas minecraft java edition quiero necesito encuentro encontrar'.split())
-ENTIDADES = set('cueva obsidiana experiencia fortaleza muerte inventario wither esqueleto aldeano diamante lapislazuli esmeralda hierro oro cuero pez tortuga enderman creeper zombi bruja evocador saqueador ghast blaze piglin strider shulker arana lobo caballo oveja pollo gato trigo patata zanahoria cactus cacao semilla roble saco portal nether elitros mapa coordenada armadura escudo espada pico libro encantamiento infinidad flecha tolva vagoneta horno observador piston redstone andamio champinon cristal dragon golem base castillo casa cama nieve hielo agua lava comida hambre'.split())
+ENTIDADES = set('bug fallo atajo truco teclado inventario chunk duplicacion cueva obsidiana experiencia fortaleza muerte inventario wither esqueleto aldeano diamante lapislazuli esmeralda hierro oro cuero pez tortuga enderman creeper zombi bruja evocador saqueador ghast blaze piglin strider shulker arana lobo caballo oveja pollo gato trigo patata zanahoria cactus cacao semilla roble saco portal nether elitros mapa coordenada armadura escudo espada pico libro encantamiento infinidad flecha tolva vagoneta horno observador piston redstone andamio champinon cristal dragon golem base castillo casa cama nieve hielo agua lava comida hambre'.split())
 
 
 def normalizar(texto):
@@ -103,6 +103,9 @@ class Chatbot:
         complemento = self.carpeta / 'conocimientos_complementarios.json'
         if complemento.is_file():
             self.basicos += json.loads(complemento.read_text(encoding='utf-8'))
+        tecnico = self.carpeta / 'conocimientos_tecnicos.json'
+        self.tecnicos = json.loads(tecnico.read_text(encoding='utf-8')) if tecnico.is_file() else []
+        self.basicos += self.tecnicos
         for dato in self.basicos:
             self.filas.append({
                 'id_respuesta': dato['id'], 'id_pregunta': dato['id'],
@@ -270,7 +273,7 @@ class Chatbot:
         if simple in {'adios', 'hasta luego', 'nos vemos', 'salir'}:
             return Resultado('Hasta luego. Que los creepers respeten tu próxima construcción.', estado='saludo')
         if simple in {'que puedes hacer', 'quien eres', 'como funcionas', 'ayuda'}:
-            return Resultado('Te ayudo con dudas de supervivencia en Minecraft Java, recuerdo el contexto y los datos que me enseñas. '
+            return Resultado('Te ayudo con supervivencia, atajos, trucos y bugs documentados de Minecraft Java; recuerdo el contexto y los datos que me enseñas. '
                              'Puedes preguntarme por recursos, aldeanos, portales, equipo o exploración.', estado='saludo')
         if simple in {'que es minecraft', 'de que trata minecraft', 'explicame minecraft'}:
             return self._entregar(self.indices['base-introduccion'], 1.0, mensaje)
@@ -296,11 +299,11 @@ class Chatbot:
             self.memoria.aprender(enseñanza, palabras)
             return Resultado('Lo recordaré como un dato que me enseñaste sobre Minecraft. Podré usarlo en próximas conversaciones de este espacio.',
                              estado='enseñanza', origen='enseñado_por_usuario')
-        version = re.search(r'\b(?:1\.\d+(?:\.\d+)?|\d{2}w\d{2}[a-z])\b', simple)
+        version = re.search(r'\b' + PATRON_VERSION + r'\b', simple)
         if version:
             self.version = version.group()
         consulta = mensaje
-        solo_version = es_version(mensaje) or bool(re.fullmatch(r'(?:java|version|uso java|estoy en)\s+(?:1\.\d+(?:\.\d+)?|\d{2}w\d{2}[a-z])', simple))
+        solo_version = es_version(mensaje) or bool(re.fullmatch(r'(?:java|version|uso java|estoy en)\s+' + PATRON_VERSION, simple))
         if self.pregunta_pendiente and (solo_version or es_seguimiento(mensaje)):
             if solo_version:
                 consulta = self.pregunta_pendiente
@@ -314,6 +317,20 @@ class Chatbot:
             limpio += ' enlace destino'
         if not limpio:
             return Resultado('Cuéntame qué objeto o criatura te está dando problemas.', estado='aclaracion')
+        consulta_tecnica = texto_simple(consulta).strip(' ¿?¡!.')
+        for dato in self.tecnicos:
+            if any(re.search(patron, consulta_tecnica) for patron in dato.get('patrones', [])):
+                return self._entregar(self.indices[dato['id']], 1.0, consulta)
+        if re.search(r'\b(?:bugs?|fallos?|errores?|glitches?|crash\w*|crashe\w*|lag|duplicar|duplicacion|duplico|dupear)\b', texto_simple(consulta)):
+            if not self.version:
+                return Resultado('Puedo ayudarte con bugs y duplicación de Minecraft Java, pero necesito la versión exacta y qué ocurre. '
+                                 'Por ejemplo: «Java 26.3: los objetos aparecen desplazados». ¿Qué versión usas?',
+                                 intencion='diagnosticar_bugs', estado='aclaracion_version')
+            return Resultado(f'No tengo una solución comprobada para ese fallo en Java {self.version}. '
+                             'Describe los pasos para reproducirlo y el resultado que esperabas. '
+                             'No puedo confirmar un método de duplicación sin una fuente para esa versión.',
+                             intencion='diagnosticar_bugs', estado='bug_sin_verificar',
+                             enlace_recomendado='https://duckduckgo.com/?' + urlencode({'q': 'site:bugs.mojang.com Minecraft Java ' + self.version + ' ' + consulta}))
         personal = self._dato_personal(limpio)
         if personal:
             return personal

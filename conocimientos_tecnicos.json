@@ -1,0 +1,462 @@
+[
+  {
+    "id": "tecnico-mover-iguales",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo muevo todas las pilas del mismo objeto?",
+    "claves": "inventario pilas mismo objeto shift doble clic cofre",
+    "respuesta": "Toma una pila y haz Shift + doble clic sobre otra del tipo que quieres transferir. Se moverán las pilas de ese tipo que quepan en el otro inventario.",
+    "patrones": [
+      "shift.*(?:doble|double)",
+      "(?:mover|muevo|pasar|paso).*(?:mismo (?:tipo|objeto)|todas las pilas)"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://gaming.stackexchange.com/questions/413183/shift-click-hover-is-not-working-in-my-inventory",
+      "https://gaming.stackexchange.com/a/413185"
+    ],
+    "atribuciones": [
+      {
+        "autor": "ArrowNought",
+        "url_autor": "https://gaming.stackexchange.com/users/413665/arrownought",
+        "url": "https://gaming.stackexchange.com/a/413185",
+        "licencia": "CC BY-SA 4.0"
+      }
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-agrupar-pilas",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo junto pilas del mismo objeto?",
+    "claves": "agrupar juntar pilas stacks doble clic inventario",
+    "respuesta": "Un doble clic sobre un objeto reúne unidades del mismo tipo en el cursor hasta el límite de una pila. No mezcla tipos diferentes.",
+    "patrones": [
+      "(?:junt\\w*|agrup\\w*).*(?:pilas|stacks|objetos)",
+      "doble clic.*(?:juntar|agrupar)"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://gaming.stackexchange.com/questions/361062/did-minecraft-or-one-of-the-tweaks-mods-take-away-shift-click-to-move-inventory",
+      "https://gaming.stackexchange.com/a/361066"
+    ],
+    "atribuciones": [
+      {
+        "autor": "Fabian R&#246;ling",
+        "url_autor": "https://gaming.stackexchange.com/users/171580/fabian-r%c3%b6ling",
+        "url": "https://gaming.stackexchange.com/a/361066",
+        "licencia": "CC BY-SA 4.0"
+      }
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-ayuda",
+    "intencion": "atajos_controles",
+    "consulta": "¿Qué atajos de teclado hay en Minecraft?",
+    "claves": "atajos teclado teclas f3 ayuda controles",
+    "respuesta": "F3 + Q muestra la ayuda de depuración. También puedes usar F2 para capturas y F5 para cambiar la cámara. Dime qué acción quieres hacer para darte su atajo concreto.",
+    "patrones": [
+      "^(?:que |dame |cuales son los |quiero )?(?:atajos|atajos de teclado)(?: hay| hay en minecraft| de minecraft| en minecraft| de java)?[?.!]*$",
+      "\\bf3\\s*\\+?\\s*q\\b"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://help.minecraft.net/hc/es-mx/articles/360059148111-Hotkeys-in-Minecraft-Java-Edition"
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-hitboxes",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo veo las hitboxes?",
+    "claves": "hitbox hitboxes cajas impacto entidades f3 b",
+    "respuesta": "Con controles predeterminados, F3 + B alterna las cajas de impacto de las entidades.",
+    "patrones": [
+      "\\bhitbox(?:es)?\\b",
+      "cajas? de impacto",
+      "\\bf3\\s*\\+?\\s*b\\b"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://help.minecraft.net/hc/es-mx/articles/360059148111-Hotkeys-in-Minecraft-Java-Edition"
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-chunks",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo veo los bordes de los chunks?",
+    "claves": "chunk chunks bordes limites f3 g",
+    "respuesta": "F3 + G muestra u oculta los límites de chunks alrededor del jugador.",
+    "patrones": [
+      "(?:ver|veo|mostrar|bordes|limites).*\\bchunks?\\b",
+      "\\bchunks?\\b.*(?:bordes|limites)",
+      "\\bf3\\s*\\+?\\s*g\\b"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://help.minecraft.net/hc/es-mx/articles/360059148111-Hotkeys-in-Minecraft-Java-Edition"
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-durabilidad",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo veo la durabilidad exacta?",
+    "claves": "durabilidad herramienta herramientas descripcion detallada f3 h",
+    "respuesta": "F3 + H activa información avanzada de objetos, incluida la durabilidad cuando corresponde.",
+    "patrones": [
+      "durabilidad.*(?:exacta|numer|ver|veo)",
+      "(?:ver|veo|mostrar).*durabilidad",
+      "\\bf3\\s*\\+?\\s*h\\b"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://help.minecraft.net/hc/es-mx/articles/360059148111-Hotkeys-in-Minecraft-Java-Edition"
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-recargar-chunks",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo recargo los chunks?",
+    "claves": "recargar chunks invisible bloques f3 a",
+    "respuesta": "F3 + A recarga los chunks del cliente. Puede ayudar ante problemas de visualización; no repara archivos del mundo.",
+    "patrones": [
+      "(?:recarg\\w*).*\\bchunks?\\b",
+      "\\bf3\\s*\\+?\\s*a\\b",
+      "bloques? invisibles?"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://help.minecraft.net/hc/es-mx/articles/360059148111-Hotkeys-in-Minecraft-Java-Edition"
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-recargar-recursos",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo recargo las texturas?",
+    "claves": "texturas recursos sonidos recargar f3 t",
+    "respuesta": "F3 + T recarga los recursos del cliente, como texturas y sonidos.",
+    "patrones": [
+      "recarg\\w*.*(?:texturas|recursos|sonidos)",
+      "\\bf3\\s*\\+?\\s*t\\b"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://help.minecraft.net/hc/es-mx/articles/360059148111-Hotkeys-in-Minecraft-Java-Edition"
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-pausa",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo evito la pausa al cambiar de ventana?",
+    "claves": "pausa ventana segundo plano alt tab f3 p",
+    "respuesta": "F3 + P alterna la pausa automática al perder el foco de la ventana.",
+    "patrones": [
+      "pausa.*(?:ventana|segundo plano|alt tab)",
+      "\\bf3\\s*\\+?\\s*p\\b"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://help.minecraft.net/hc/es-mx/articles/360059148111-Hotkeys-in-Minecraft-Java-Edition"
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-debug-config",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo configuro la información de F3?",
+    "claves": "f3 depuracion configurar informacion opciones f6 coordenadas",
+    "respuesta": "Java 1.21.9 incorporó F3 + F6 para configurar la información de depuración, incluida su visibilidad. Si usas una versión anterior, ese menú puede no existir.",
+    "patrones": [
+      "(?:configur|personaliz)\\w*.*(?:f3|depuracion)",
+      "\\bf3\\s*\\+?\\s*f6\\b",
+      "(?:no (?:veo|aparecen)|faltan).*coordenadas"
+    ],
+    "version": "Menú incorporado en Java 1.21.9; verificar versiones anteriores.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-9"
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-captura",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo tomo una captura de pantalla?",
+    "claves": "captura pantalla screenshot foto f2",
+    "respuesta": "Pulsa F2 para guardar una captura dentro de Minecraft Java con las teclas predeterminadas.",
+    "patrones": [
+      "captura de pantalla",
+      "\\bscreenshots?\\b",
+      "\\bf2\\b"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://help.minecraft.net/hc/en-us/articles/40719065932557-Take-and-Manage-Screenshots-in-Minecraft-Java-Edition"
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-ocultar-interfaz",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo oculto la interfaz?",
+    "claves": "ocultar interfaz hud f1 pantalla limpia",
+    "respuesta": "F1 oculta o muestra la interfaz del juego. Es útil para tomar capturas sin la barra rápida.",
+    "patrones": [
+      "(?:ocult\\w*|quit\\w*).*(?:interfaz|hud|barra rapida)",
+      "\\bf1\\b"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://help.minecraft.net/hc/en-us/articles/40719065932557-Take-and-Manage-Screenshots-in-Minecraft-Java-Edition"
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-camara",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo cambio a tercera persona?",
+    "claves": "camara perspectiva tercera persona primera f5",
+    "respuesta": "Pulsa F5 para alternar la perspectiva de la cámara con los controles predeterminados.",
+    "patrones": [
+      "tercera persona",
+      "cambi\\w*.*(?:perspectiva|camara)",
+      "\\bf5\\b"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://help.minecraft.net/hc/en-us/articles/40719065932557-Take-and-Manage-Screenshots-in-Minecraft-Java-Edition"
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-carpeta-capturas",
+    "intencion": "atajos_controles",
+    "consulta": "¿Dónde se guardan las capturas en Windows?",
+    "claves": "capturas carpeta windows guardan fotos ubicacion",
+    "respuesta": "En Windows, las capturas de Minecraft Java suelen guardarse en %AppData%\\.minecraft\\screenshots. Una instalación con carpeta de juego personalizada puede guardarlas en otra ubicación.",
+    "patrones": [
+      "donde.*(?:guardan|estan).*capturas",
+      "carpeta.*capturas"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://help.minecraft.net/hc/en-us/articles/40719065932557-Take-and-Manage-Screenshots-in-Minecraft-Java-Edition"
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-mover-pila",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo paso objetos rápido a un cofre?",
+    "claves": "inventario mover rapido cofre transferir pila shift clic",
+    "respuesta": "En el inventario, Shift + clic transfiere una pila al otro inventario abierto, si hay espacio. Pasar el cursor por otras pilas sin hacer clic no las transfiere automáticamente.",
+    "patrones": [
+      "(?:pasar|paso|mover|muevo|transferir|meto|guardar).*rapido.*(?:cofre|inventario)",
+      "shift\\s*\\+?\\s*(?:clic|click)(?!.*doble)",
+      "atajos?.*(?:cofre|inventario)"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://gaming.stackexchange.com/questions/413183/shift-click-hover-is-not-working-in-my-inventory",
+      "https://gaming.stackexchange.com/a/413185"
+    ],
+    "atribuciones": [
+      {
+        "autor": "ArrowNought",
+        "url_autor": "https://gaming.stackexchange.com/users/413665/arrownought",
+        "url": "https://gaming.stackexchange.com/a/413185",
+        "licencia": "CC BY-SA 4.0"
+      }
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-barra-crafteo",
+    "intencion": "atajos_controles",
+    "consulta": "¿Cómo uso los números para mover objetos al craftear?",
+    "claves": "numeros 1 9 barra rapida crafteo inventario ranura",
+    "respuesta": "Con el cursor sobre una ranura de la cuadrícula de fabricación, pulsa el número de la posición de tu barra rápida para trasladar o intercambiar su objeto.",
+    "patrones": [
+      "(?:numeros|teclas numericas|barra rapida).*(?:crafte|fabric|ranura)",
+      "crafte\\w*.*(?:numeros|barra rapida)"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://gaming.stackexchange.com/questions/128500/is-there-a-shortcut-to-move-items-between-your-inventory-and-the-crafting-table",
+      "https://gaming.stackexchange.com/a/128573"
+    ],
+    "atribuciones": [
+      {
+        "autor": "SingleNegationElimination",
+        "url_autor": "https://gaming.stackexchange.com/users/2798/singlenegationelimination",
+        "url": "https://gaming.stackexchange.com/a/128573",
+        "licencia": "CC BY-SA 3.0"
+      }
+    ],
+    "categoria": "atajo"
+  },
+  {
+    "id": "tecnico-clonar-creativo",
+    "intencion": "trucos_mecanicas",
+    "consulta": "¿Cómo copio objetos en modo creativo?",
+    "claves": "copiar clonar duplicar creativo cohetes rueda raton",
+    "respuesta": "En modo Creativo, coloca el cursor sobre un objeto del inventario y pulsa la rueda del ratón con la asignación predeterminada de «Seleccionar bloque» para obtener una pila. Es una función de Creativo; no es un método de duplicación en Supervivencia.",
+    "patrones": [
+      "(?:copi\\w*|clon\\w*|duplic\\w*).*creativo",
+      "creativo.*(?:copi\\w*|clon\\w*|duplic\\w*)",
+      "duplic\\w*.*cohetes"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://gaming.stackexchange.com/questions/110398/how-can-i-duplicate-my-firework-rockets-in-minecraft",
+      "https://gaming.stackexchange.com/a/110415"
+    ],
+    "atribuciones": [
+      {
+        "autor": "Alvin Wong",
+        "url_autor": "https://gaming.stackexchange.com/users/38938/alvin-wong",
+        "url": "https://gaming.stackexchange.com/a/110415",
+        "licencia": "CC BY-SA 3.0"
+      }
+    ],
+    "categoria": "truco"
+  },
+  {
+    "id": "tecnico-trucos",
+    "intencion": "trucos_mecanicas",
+    "consulta": "¿Qué trucos útiles me recomiendas?",
+    "claves": "trucos consejos utiles mecanicas rapidez inventario crafteo",
+    "respuesta": "Puedes ahorrar tiempo con Shift + clic para transferir pilas, las teclas numéricas para mover objetos al fabricar y F3 + Q para consultar la ayuda de depuración. Si buscas un truco de construcción, combate o un bug concreto, dime cuál.",
+    "patrones": [
+      "^(?:dame |quiero |recomiendame |que )?(?:algunos )?(?:trucos|consejos)(?: utiles| generales| de minecraft| para minecraft| utiles de minecraft)?(?: me recomiendas)?[?.!]*$"
+    ],
+    "version": "Java; teclas predeterminadas. Pueden cambiar con la configuración y la versión.",
+    "fuentes": [
+      "https://gaming.stackexchange.com/questions/128500/is-there-a-shortcut-to-move-items-between-your-inventory-and-the-crafting-table",
+      "https://gaming.stackexchange.com/a/128573"
+    ],
+    "atribuciones": [
+      {
+        "autor": "SingleNegationElimination",
+        "url_autor": "https://gaming.stackexchange.com/users/2798/singlenegationelimination",
+        "url": "https://gaming.stackexchange.com/a/128573",
+        "licencia": "CC BY-SA 3.0"
+      }
+    ],
+    "categoria": "truco"
+  },
+  {
+    "id": "bug-mc-4",
+    "intencion": "diagnosticar_bugs",
+    "consulta": "¿Qué es el bug MC-4?",
+    "claves": "objetos items desplazados ubicacion visual bug",
+    "respuesta": "MC-4 describía objetos soltados que se mostraban en una posición equivocada. Mojang lo incluyó entre los bugs corregidos en Java 26.3.",
+    "patrones": [
+      "\\bmc[- ]?4\\b",
+      "(?:objetos|items).*(?:desplazados|posicion equivocada)"
+    ],
+    "version": "Registro histórico: corrección documentada en Java 26.3. No certifica el estado de otras versiones.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3"
+    ],
+    "categoria": "bug_documentado",
+    "estado_bug": "corregido",
+    "version_corregido": "26.3"
+  },
+  {
+    "id": "bug-mc-58061",
+    "intencion": "diagnosticar_bugs",
+    "consulta": "¿Qué pasó con los endermen y los carteles?",
+    "claves": "enderman carteles teletransportar bug",
+    "respuesta": "MC-58061 trataba de endermen que podían teletransportarse sobre carteles. Figura como corregido en las notas de Java 26.3.",
+    "patrones": [
+      "\\bmc[- ]?58061\\b",
+      "enderm\\w*.*carteles"
+    ],
+    "version": "Registro histórico: corrección documentada en Java 26.3. No certifica el estado de otras versiones.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3"
+    ],
+    "categoria": "bug_documentado",
+    "estado_bug": "corregido",
+    "version_corregido": "26.3"
+  },
+  {
+    "id": "bug-mc-59810",
+    "intencion": "diagnosticar_bugs",
+    "consulta": "¿Por qué no puedo romper bloques al correr en Mac?",
+    "claves": "mac macos correr romper bloques sprint bug",
+    "respuesta": "MC-59810 impedía romper bloques mientras se esprintaba en macOS. Las notas oficiales lo incluyen como corregido en Java 26.3.",
+    "patrones": [
+      "\\bmc[- ]?59810\\b",
+      "(?:mac|macos).*(?:romper|picar).*correr",
+      "(?:romper|picar).*bloques.*(?:correr|esprintar).*(?:mac|macos)"
+    ],
+    "version": "Registro histórico: corrección documentada en Java 26.3. No certifica el estado de otras versiones.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3"
+    ],
+    "categoria": "bug_documentado",
+    "estado_bug": "corregido",
+    "version_corregido": "26.3"
+  },
+  {
+    "id": "bug-mc-149058",
+    "intencion": "diagnosticar_bugs",
+    "consulta": "¿Qué es el fallo de las teclas numéricas en el yunque?",
+    "claves": "yunque teclas numeros nombre bug",
+    "respuesta": "MC-149058 añadía al nombre del objeto el carácter de una tecla usada para moverlo en la interfaz del yunque. Se documentó su corrección en Java 26.3.",
+    "patrones": [
+      "\\bmc[- ]?149058\\b",
+      "yunque.*(?:teclas|numeros|caracter)",
+      "(?:teclas|numeros).*yunque"
+    ],
+    "version": "Registro histórico: corrección documentada en Java 26.3. No certifica el estado de otras versiones.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3"
+    ],
+    "categoria": "bug_documentado",
+    "estado_bug": "corregido",
+    "version_corregido": "26.3"
+  },
+  {
+    "id": "bug-mc-44654",
+    "intencion": "diagnosticar_bugs",
+    "consulta": "¿Qué es el bug MC-44654 de teletransporte?",
+    "claves": "entidades teletransporte posicion cliente bug",
+    "respuesta": "MC-44654 afectaba a la actualización de posiciones de algunas entidades en el cliente tras un teletransporte. Las notas de Java 26.3 lo marcan como corregido.",
+    "patrones": [
+      "\\bmc[- ]?44654\\b"
+    ],
+    "version": "Registro histórico: corrección documentada en Java 26.3. No certifica el estado de otras versiones.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3"
+    ],
+    "categoria": "bug_documentado",
+    "estado_bug": "corregido",
+    "version_corregido": "26.3"
+  },
+  {
+    "id": "bug-mc-46421",
+    "intencion": "diagnosticar_bugs",
+    "consulta": "¿Qué pasó con los portales en espectador?",
+    "claves": "portales espectador spectator bug",
+    "respuesta": "MC-46421 impedía usar ciertos portales y gateways en modo Espectador. Aparece entre las correcciones de Java 26.3.",
+    "patrones": [
+      "\\bmc[- ]?46421\\b",
+      "portales?.*(?:espectador|spectator)",
+      "(?:espectador|spectator).*portales?"
+    ],
+    "version": "Registro histórico: corrección documentada en Java 26.3. No certifica el estado de otras versiones.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3"
+    ],
+    "categoria": "bug_documentado",
+    "estado_bug": "corregido",
+    "version_corregido": "26.3"
+  }
+]

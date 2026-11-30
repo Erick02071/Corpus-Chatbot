@@ -1,6 +1,7 @@
 # Compañero Minecraft
 
-Chat de supervivencia de Minecraft Java Edition con interfaz en Streamlit,
+Chat de Minecraft Java Edition con supervivencia, atajos, trucos y bugs documentados.
+Interfaz en Streamlit,
 respuestas directas y memoria local. Se ejecuta sin conexión después de instalar
 sus dependencias. Las fuentes externas y los enlaces de búsqueda requieren internet.
 
@@ -159,8 +160,27 @@ conservadas para revisión en `fuentes_complementarias/arqade_aceptadas.json`.
 No se cuentan como 255 respuestas nuevas activadas ni como preguntas necesariamente
 distintas del corpus previo. Cinco síntesis revisadas en español se incorporan
 desde `conocimientos_complementarios.json`, con atribución a los autores originales.
-El chatbot dispone de 358 respuestas utilizables: 343 del corpus previo, 10 básicas
-y 5 complementarias. Para renovar la muestra: `python ampliar_fuentes.py`.
+El chatbot dispone de 382 respuestas utilizables: 343 del corpus previo, 10 básicas,
+5 complementarias y 24 técnicas revisadas. Para renovar la muestra: `python ampliar_fuentes.py`.
+
+## Bugs, trucos y atajos
+
+La recopilación temática de Arqade añade 415 preguntas con respuestas completas
+para revisión. No son 415 conocimientos activados ni necesariamente nuevos frente
+a otras muestras. Para repetirla: `python ampliar_fuentes.py --temas`.
+
+`conocimientos_tecnicos.json` activa 24 síntesis revisadas: atajos de depuración,
+capturas, organización del inventario, trucos y seis bugs con corrección oficial
+documentada en Java 26.3. Se conservan las fuentes y atribuciones por respuesta.
+Los bugs se presentan como registros históricos, sin afirmar que sigan activos.
+Los casos no comprobados piden versión y descripción; la clonación de Creativo
+no se presenta como un método de duplicación en Supervivencia.
+
+Ejemplos: «¿Cómo veo las hitboxes?», «¿Cómo paso objetos rápido a un cofre?»,
+«¿Qué es MC-4?» o «¿Cómo duplicar diamantes con un bug?».
+El último ejemplo pedirá información para verificar el caso.
+Se aceptan versiones como 1.21.2, 26.3 y 24w06a. No se garantiza cobertura total.
+El proceso y sus límites están en `fuentes_complementarias/bugs_trucos_atajos.md`.
 
 ## Enlaces de Chunkbase
 

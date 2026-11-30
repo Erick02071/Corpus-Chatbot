@@ -138,10 +138,10 @@ def main():
                           args=(chat['id'],), use_container_width=True)
         st.divider()
         st.text_input('Versión de Minecraft Java', key='version_usuario',
-                      placeholder='Opcional, por ejemplo 1.21.2', on_change=cambiar_version)
+                      placeholder='Opcional: 1.21.2 o 26.3', on_change=cambiar_version)
         version = st.session_state.version_usuario.strip()
         if version and not es_version(version):
-            st.caption('Usa un formato como 1.21.2 o 24w06a.')
+            st.caption('Usa un formato como 1.21.2, 26.3 o 24w06a.')
         with st.expander('Memoria de este espacio'):
             resumen = bot.memoria.resumen()
             st.write(f"Datos que me enseñaste: {resumen['datos']}")
@@ -149,8 +149,8 @@ def main():
             st.caption('Puedes escribir «aprende que mi base está en X=100, Y=64, Z=200». '
                        'Conserva esta dirección para volver a tu espacio de memoria.')
         with st.expander('Acerca del chat'):
-            st.write('Ayuda de supervivencia en Minecraft Java basada en preguntas de Arqade '
-                     'y una ampliación básica documentada. Las respuestas incluyen sus fuentes.')
+            st.write('Ayuda de Minecraft Java: supervivencia, atajos, trucos y bugs documentados. Basada en Arqade '
+                     'y documentación oficial. Las respuestas incluyen sus fuentes.')
             st.caption('Los datos que enseñas se identifican como tuyos. Una consulta que no esté '
                        'cubierta puede necesitar más contexto o una fuente nueva.')
 

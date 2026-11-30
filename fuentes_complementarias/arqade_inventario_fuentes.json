@@ -1,0 +1,98 @@
+{
+  "preguntas": [
+    {
+      "tags": [
+        "minecraft-java-edition"
+      ],
+      "owner": {
+        "account_id": 18794607,
+        "reputation": 21,
+        "user_id": 417482,
+        "user_type": "registered",
+        "profile_image": "https://lh3.googleusercontent.com/-ZjJr_89CES0/AAAAAAAAAAI/AAAAAAAAAAA/AMZuuck_L9Prkc4nH2lVM_fxNBMxgk4vlA/s256-rj/photo.jpg",
+        "display_name": "Tyoumage Razgul",
+        "link": "https://gaming.stackexchange.com/users/417482/tyoumage-razgul"
+      },
+      "is_answered": true,
+      "view_count": 704,
+      "answer_count": 1,
+      "score": 2,
+      "last_activity_date": 1755789276,
+      "creation_date": 1755782820,
+      "question_id": 413183,
+      "content_license": "CC BY-SA 4.0",
+      "link": "https://gaming.stackexchange.com/questions/413183/shift-click-hover-is-not-working-in-my-inventory",
+      "title": "Shift click hover is not working in my inventory",
+      "body": "<p>I have recently started replaying minecraft, and I found myself with an inventory issue. When I try to shift + click then hover over my various items to transfer them all into a chest, it only transfers the one stack and then doesn't transfer anything else.</p>\n<p>I am not trying to do the &quot;double click&quot; shift trick, I am trying to quickly transfer all of my various stacks from one inventory to another, with no success. I can shift click one stack, but even when holding the shift key and trying to move others I need to click each stack individually, which is a nightmare when coming back from a mining expedition with numerous different types of items.</p>\n<p>I have already checked if touchscreen mode is on, and it is in fact off.</p>\n<p>Is there a way to fix this issue?</p>\n"
+    },
+    {
+      "tags": [
+        "minecraft-java-edition",
+        "minecraft-forge"
+      ],
+      "owner": {
+        "account_id": 46836,
+        "reputation": 306,
+        "user_id": 12219,
+        "user_type": "registered",
+        "profile_image": "https://i.sstatic.net/R86Qc.png?s=256",
+        "display_name": "Hakanai",
+        "link": "https://gaming.stackexchange.com/users/12219/hakanai"
+      },
+      "is_answered": true,
+      "view_count": 1905,
+      "answer_count": 1,
+      "score": 0,
+      "last_activity_date": 1575632519,
+      "creation_date": 1575622929,
+      "last_edit_date": 1575632519,
+      "question_id": 361062,
+      "content_license": "CC BY-SA 4.0",
+      "link": "https://gaming.stackexchange.com/questions/361062/did-minecraft-or-one-of-the-tweaks-mods-take-away-shift-click-to-move-inventory",
+      "title": "Did Minecraft or one of the tweaks mods take away shift-click to move inventory items in bulk?",
+      "body": "<p>In 1.7 modded Minecraft I could have sworn it used to be that:</p>\n\n<ul>\n<li>Left click an item stack to pick it up</li>\n<li>Hold sneak/shift</li>\n<li>Left click in another inventory, e.g. a chest</li>\n</ul>\n\n<p>This action used to move all of that item into the destination inventory.</p>\n\n<p>Now I'm on 1.12, and it isn't happening.</p>\n\n<p>I have no idea whether it was a Minecraft vanilla thing, or whether it was Inventory Tweaks or Mouse Tweaks doing it, but I still have both of those on 1.12 and it isn't doing it anymore. :/</p>\n\n<p>Does anyone know what used to do it?</p>\n"
+    }
+  ],
+  "respuestas": [
+    {
+      "owner": {
+        "account_id": 41459982,
+        "reputation": 274,
+        "user_id": 413665,
+        "user_type": "registered",
+        "profile_image": "https://www.gravatar.com/avatar/1f6a746f6eb3b59761e1a2ed15fb851a?s=256&d=identicon&r=PG&f=y&so-version=2",
+        "display_name": "ArrowNought",
+        "link": "https://gaming.stackexchange.com/users/413665/arrownought"
+      },
+      "is_accepted": false,
+      "score": 2,
+      "last_activity_date": 1755789276,
+      "last_edit_date": 1755789276,
+      "creation_date": 1755788124,
+      "answer_id": 413185,
+      "question_id": 413183,
+      "content_license": "CC BY-SA 4.0",
+      "body": "<p>Are the stacks you are trying to transfer of the same type? If so, pick up a stack of that item, then <code>Shift + Double Click</code> on another stack.</p>\n<p>If the stacks are of different types, then AFAIK what you are experiencing is intended behavior, as there is no &quot;Deposit All&quot; feature.</p>\n"
+    },
+    {
+      "owner": {
+        "account_id": 7651254,
+        "reputation": 21059,
+        "user_id": 171580,
+        "user_type": "registered",
+        "accept_rate": 100,
+        "profile_image": "https://lh6.googleusercontent.com/-T-EXzvSgk-8/AAAAAAAAAAI/AAAAAAAAr_w/5koOvCnBNMg/s256-rj/photo.jpg",
+        "display_name": "Fabian R&#246;ling",
+        "link": "https://gaming.stackexchange.com/users/171580/fabian-r%c3%b6ling"
+      },
+      "is_accepted": false,
+      "score": 1,
+      "last_activity_date": 1575627315,
+      "creation_date": 1575627315,
+      "answer_id": 361066,
+      "question_id": 361062,
+      "content_license": "CC BY-SA 4.0",
+      "body": "<p>You're probably confusing two different Vanilla mechanics:</p>\n\n<ul>\n<li>If you double-click on an item, you collect up to 64 items of that type on your cursor, even if they were in different stacks.</li>\n<li>If you click one item and then shift-double-click on another, as many items from that other type move into the other inventory as possible. You do not click on an empty space in the other inventory</li>\n</ul>\n\n<p>Of course it's still possible that some mod added a redundant way to do the second thing, but I doubt it, because that would have been redundant (just like that statement).</p>\n"
+    }
+  ]
+}

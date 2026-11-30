@@ -3,6 +3,8 @@ import re
 import unicodedata
 from urllib.parse import urlencode
 
+PATRON_VERSION = r'(?:1\.\d+(?:\.\d+)?|(?:2[6-9]|[3-9]\d)\.\d+(?:\.\d+)?|\d{2}w\d{2}[a-z])'
+
 
 def texto_simple(texto):
     texto = unicodedata.normalize('NFKD', texto.casefold())
@@ -52,7 +54,7 @@ def respuesta_ajena(texto, categoria='general'):
 
 
 def es_version(texto):
-    return bool(re.fullmatch(r'(?:1\.\d+(?:\.\d+)?|\d{2}w\d{2}[a-z])', texto.strip().lower()))
+    return bool(re.fullmatch(PATRON_VERSION, texto.strip().lower()))
 
 
 def separar_preguntas(texto):
