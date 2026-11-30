@@ -11,26 +11,53 @@ from reglas_chat import es_version
 
 ESTILO = """
 <style>
-.stApp { background: #ffffff; color: #242424; }
+:root { --forest: #305d39; --ink: #24362a; --muted: #657366; --line: #dce4d7; }
+.stApp { background: #fafbf6; color: var(--ink); }
 .stApp, button, input, textarea { font-family: 'Segoe UI', Arial, sans-serif; }
-.block-container { max-width: 820px; padding-top: 2rem; padding-bottom: 3rem; }
-[data-testid="stSidebar"] { background: #f7f7f8; border-right: 1px solid #ececec; }
-h1 { font-size: 2rem !important; font-weight: 600 !important; letter-spacing: -.04em; }
+.block-container { max-width: 860px; padding-top: 2.3rem; padding-bottom: 3rem; }
+[data-testid="stSidebar"] { background: #eef2e8; border-right: 1px solid var(--line); }
+[data-testid="stSidebar"] .stButton > button { background: transparent; border-color: #d1dccb; }
+[data-testid="stSidebar"] .stButton > button:hover { background: #e1ead9; border-color: #79956d; }
+[data-testid="stSidebar"] .stButton > button[kind="primary"] { background: var(--forest); color: white; border-color: var(--forest); }
+h1 { color: var(--ink); font-size: clamp(2rem, 5vw, 3rem) !important; font-weight: 700 !important; letter-spacing: -.045em; }
 h2, h3 { font-weight: 600 !important; }
-.turn { margin: 1.2rem 0; color: #242424; }
-.turn.user { background: #f1f1f1; padding: .85rem 1.15rem; border-radius: 18px;
-    width: fit-content; max-width: 82%; margin-inline-start: auto; }
-.turn.assistant { padding: .5rem 0 1rem; }
-.turn .author { font-size: .78rem; font-weight: 600; color: #737373; margin-bottom: .45rem; }
-.turn .body { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.75; font-size: 1rem; }
-.welcome { padding: 12vh 0 2rem; text-align: center; }
-.welcome p { color: #737373; font-size: 1.05rem; }
-[data-testid="stChatInput"] { border-radius: 22px; border-color: #dfdfdf; background: #f6f6f6; }
-.stButton > button { border-radius: 10px; text-align: left; }
+.brand { display: flex; align-items: center; gap: .8rem; padding-bottom: 1.4rem; }
+.brand strong { display: block; font-size: 1.05rem; letter-spacing: -.02em; }
+.brand small { color: var(--muted); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
+/* Un bloque de césped dibujado con CSS; funciona también sin internet. */
+.grass-block { display: block; flex: 0 0 auto; width: 38px; height: 38px; border: 2px solid #38542d;
+    background: linear-gradient(90deg, transparent 50%, #ffffff12 50%) 0 0 / 12px 100%,
+    linear-gradient(#80a94c 0 22%, #547d35 22% 39%, #8b6648 39% 70%, #70513c 70%);
+    box-shadow: 3px 3px 0 #c8d3bd; image-rendering: pixelated; }
+.world-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding: .75rem 0; border-bottom: 1px solid var(--line); font-size: .72rem;
+    letter-spacing: .13em; text-transform: uppercase; color: var(--muted); }
+.world-label { display: flex; align-items: center; gap: .55rem; }
+.world-label::before { content: ''; width: 8px; height: 8px; background: #6a933e; }
+.welcome { padding: 9vh 0 2.8rem; text-align: center; }
+.welcome .grass-block { width: 62px; height: 62px; margin: 0 auto 1.8rem; box-shadow: 6px 6px 0 #e0e7d8; }
+.welcome .eyebrow { color: #55733e; font-size: .72rem; font-weight: 600; letter-spacing: .19em; text-transform: uppercase; }
+.welcome h1 { margin-top: .5rem; padding-bottom: .7rem; }
+.welcome p { color: var(--muted); font-size: 1.02rem; line-height: 1.8; max-width: 480px; margin: 0 auto; }
+.topic-tags { display: flex; justify-content: center; flex-wrap: wrap; gap: .55rem; margin-top: 1.7rem; }
+.topic-tags span { font-size: .75rem; padding: .4rem .75rem; color: #53634c; border: 1px solid var(--line); border-radius: 4px; background: #f1f5eb; }
+.terrain { height: 7px; max-width: 150px; margin: 2.7rem auto 0;
+    background: repeating-linear-gradient(90deg, #72904e 0 15px, #a8bc88 15px 30px, #d5dfc4 30px 45px); }
+.turn { margin: 1.3rem 0; color: var(--ink); }
+.turn.user { background: #eaf0e2; padding: .85rem 1.15rem; border: 1px solid #dbe5d0;
+    border-radius: 12px 12px 3px 12px; width: fit-content; max-width: 82%; margin-inline-start: auto; }
+.turn.assistant { padding: .5rem 0 1rem 1rem; border-left: 3px solid #9bb77a; }
+.turn .author { font-size: .74rem; font-weight: 600; color: #57724a; margin-bottom: .45rem; }
+.turn .body { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.8; font-size: 1rem; }
+[data-testid="stBottom"] > div { background: #fafbf6; }
+[data-testid="stChatInput"] { border-radius: 10px; border: 1px solid #b9c9ac; background: #ffffff; box-shadow: 0 4px 18px #34482a08; }
+[data-testid="stChatInput"]:focus-within { border-color: #557c3e; }
+.stButton > button, .stLinkButton a { border-radius: 5px; text-align: left; }
 @media (max-width: 600px) {
     .block-container { padding-top: 1rem; }
     .turn.user { max-width: 94%; }
-    .welcome { padding-top: 5vh; }
+    .welcome { padding-top: 4vh; }
+    .world-bar { font-size: .62rem; letter-spacing: .08em; }
 }
 </style>
 """
@@ -98,8 +125,9 @@ def main():
 
     bot = st.session_state.bot
     with st.sidebar:
-        st.subheader('Compañero Minecraft')
-        st.button('Nueva conversación', key='nuevo_chat', on_click=reiniciar, use_container_width=True)
+        st.markdown('<div class="brand"><span class="grass-block" aria-hidden="true"></span>'
+                    '<div><strong>Compañero Minecraft</strong><small>Tu guía de supervivencia</small></div></div>', unsafe_allow_html=True)
+        st.button('Nueva conversación', key='nuevo_chat', on_click=reiniciar, use_container_width=True, type='primary')
         st.caption('Conversaciones')
         for chat in bot.memoria.chats():
             if chat['titulo'] != 'Nueva conversación':
@@ -123,11 +151,17 @@ def main():
             st.caption('Los datos que enseñas se identifican como tuyos. Una consulta que no esté '
                        'cubierta puede necesitar más contexto o una fuente nueva.')
 
+    st.markdown('<div class="world-bar"><span class="world-label">Minecraft Java</span>'
+                '<span>Explora · Construye · Sobrevive</span></div>', unsafe_allow_html=True)
     if not st.session_state.historial:
-        st.markdown('<div class="welcome"><h1>¿Qué construimos hoy?</h1>'
-                    '<p>Tu compañero para explorar y sobrevivir en Minecraft.</p></div>', unsafe_allow_html=True)
-    else:
-        st.caption('Minecraft Java · Conversación')
+        st.markdown('<div class="welcome"><span class="grass-block" aria-hidden="true"></span>'
+                    '<div class="eyebrow">Cada aventura empieza con un bloque</div>'
+                    '<h1>¿Qué construimos hoy?</h1>'
+                    '<p>De tu primer refugio a tu próxima aventura en el Nether. '
+                    'Pregunta y exploremos Minecraft juntos.</p>'
+                    '<div class="topic-tags"><span>Supervivencia</span><span>Construcción</span>'
+                    '<span>Exploración</span></div><div class="terrain" aria-hidden="true"></div></div>',
+                    unsafe_allow_html=True)
 
     for indice, mensaje in enumerate(st.session_state.historial):
         usuario = mensaje['rol'] == 'user'
