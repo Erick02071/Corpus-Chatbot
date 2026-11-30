@@ -1,0 +1,4898 @@
+[
+  {
+    "id": "air",
+    "nombre": "Air",
+    "grupo": "items",
+    "archivo": "items-0-0.png",
+    "sha256": "f462cd3326a15626ab50ebe0f4f9a920dcca6914da8f61c051950ef3057f6d73",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stone",
+    "nombre": "Stone",
+    "grupo": "items",
+    "archivo": "items-1-0.png",
+    "sha256": "bccc40438fd848370a140e018bb29c9754ff8b1c87af73117af0a6f2c559dd2e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "grass",
+    "nombre": "Grass",
+    "grupo": "items",
+    "archivo": "items-2-0.png",
+    "sha256": "bba3e5906435a5a5b550baec97d1d8245b94c9587fc1aa780d4f0ccc24c1bc8a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dirt",
+    "nombre": "Dirt",
+    "grupo": "items",
+    "archivo": "items-3-0.png",
+    "sha256": "793323b552147696689a23d0a1d7a94178769c64410fde5a4f92b8386a4fe0e3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cobblestone",
+    "nombre": "Cobblestone",
+    "grupo": "items",
+    "archivo": "items-4-0.png",
+    "sha256": "1957b184a367d2a6a762170f34de23ffa6764d790213a095f88f2389661ce3b3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "planks",
+    "nombre": "Oak Wood Plank",
+    "grupo": "items",
+    "archivo": "items-5-0.png",
+    "sha256": "e3be5c92c83caa41ce9bb84ee253f16c6abc8904237028a30282f142a26510c8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "sapling",
+    "nombre": "Oak Sapling",
+    "grupo": "items",
+    "archivo": "items-6-0.png",
+    "sha256": "565c3ed808c6df6bf230bee2b01b7deee9e8d587bbadc89454ea6095d9d301aa",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "bedrock",
+    "nombre": "Bedrock",
+    "grupo": "items",
+    "archivo": "items-7-0.png",
+    "sha256": "54f52fa79be1d6336852a5610783a43fbb0bd5acc79b4a0a4206c476c8ea939b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "flowing_water",
+    "nombre": "Flowing Water",
+    "grupo": "items",
+    "archivo": "items-8-0.png",
+    "sha256": "89779395fb325cd11986608177d6053e921d3fbd1b68ac1cd6749ca8e5826a98",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "water",
+    "nombre": "Still Water",
+    "grupo": "items",
+    "archivo": "items-9-0.png",
+    "sha256": "89779395fb325cd11986608177d6053e921d3fbd1b68ac1cd6749ca8e5826a98",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "flowing_lava",
+    "nombre": "Flowing Lava",
+    "grupo": "items",
+    "archivo": "items-10-0.png",
+    "sha256": "4724f365b225a890e4a3d420b0c0f15c4e20f300b9608068d88a9e39322c1178",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lava",
+    "nombre": "Still Lava",
+    "grupo": "items",
+    "archivo": "items-11-0.png",
+    "sha256": "4724f365b225a890e4a3d420b0c0f15c4e20f300b9608068d88a9e39322c1178",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "sand",
+    "nombre": "Sand",
+    "grupo": "items",
+    "archivo": "items-12-0.png",
+    "sha256": "d9fda610dfdc174972d5defcb60bcc631456afe814d61143615b3d9db3a840e9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "gravel",
+    "nombre": "Gravel",
+    "grupo": "items",
+    "archivo": "items-13-0.png",
+    "sha256": "48f91148aeed2b6c8092c367e46a6180f450fbd663c3b37028740b90419f1028",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "gold_ore",
+    "nombre": "Gold Ore",
+    "grupo": "items",
+    "archivo": "items-14-0.png",
+    "sha256": "9fd4db9af453c27907ab7c543d6cb58a5018edd51347df1eaf5fe9b8e480252e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_ore",
+    "nombre": "Iron Ore",
+    "grupo": "items",
+    "archivo": "items-15-0.png",
+    "sha256": "e8a36367ca4851949e66ba0b0346d2c8e12b11daeebd95b3b2e6222ad31fff02",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "coal_ore",
+    "nombre": "Coal Ore",
+    "grupo": "items",
+    "archivo": "items-16-0.png",
+    "sha256": "3c6ad8b791c8b3cb396a474ae2b9cb6002d3402a8ae32c3c12bcc03f9ad4a97e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "log",
+    "nombre": "Oak Wood",
+    "grupo": "items",
+    "archivo": "items-17-0.png",
+    "sha256": "de9f69fb0b76406c03c49e95f9ffe9022e0938de3d8e21ccf8dfdce73fbc8831",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "leaves",
+    "nombre": "Oak Leaves",
+    "grupo": "items",
+    "archivo": "items-18-0.png",
+    "sha256": "73732d8387eedb976bae587befb05923204858059b1a754bd2fa51b9055cb818",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "sponge",
+    "nombre": "Sponge",
+    "grupo": "items",
+    "archivo": "items-19-0.png",
+    "sha256": "cb8925fea331ebd86889dce0cfdf819dbaba4850049e25ae9b5d6b1d4c3e8b63",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "glass",
+    "nombre": "Glass",
+    "grupo": "items",
+    "archivo": "items-20-0.png",
+    "sha256": "bd02e98391dc3ad17a92c50d1e903a699f66a80804cebd382cb1685bdc78e123",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lapis_ore",
+    "nombre": "Lapis Lazuli Ore",
+    "grupo": "items",
+    "archivo": "items-21-0.png",
+    "sha256": "75b66aa0cc82e25dcd19d778f94c37d88b38f428b6b5c3f3ae95870326dd13c3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lapis_block",
+    "nombre": "Lapis Lazuli Block",
+    "grupo": "items",
+    "archivo": "items-22-0.png",
+    "sha256": "3d9d3029dfbd52a9665b85f1852b86789a04af9e999f64a11c5a79a726b3f2f3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dispenser",
+    "nombre": "Dispenser",
+    "grupo": "items",
+    "archivo": "items-23-0.png",
+    "sha256": "61b62bbd834cad3e37bac747339a7cac0947544c387295b6ecf3c9a61d89afa3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "sandstone",
+    "nombre": "Sandstone",
+    "grupo": "items",
+    "archivo": "items-24-0.png",
+    "sha256": "264c90042d71ab202f88d86eed43e23a55b968c4cc7dfa695ab8e38149c96d33",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "noteblock",
+    "nombre": "Note Block",
+    "grupo": "items",
+    "archivo": "items-25-0.png",
+    "sha256": "71b8fd65ad4472a9f51fdfe9f0cd5adabcf0ff8e92e0766ec54a5cf296a6b3d6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "bed",
+    "nombre": "Bed",
+    "grupo": "items",
+    "archivo": "items-26-0.png",
+    "sha256": "f167591ad5c17dbc5f957a115d3ae48cb67eebb5f64b0139a4581bafcff8fe47",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_rail",
+    "nombre": "Powered Rail",
+    "grupo": "items",
+    "archivo": "items-27-0.png",
+    "sha256": "759ca16422ab03e218b16a7237716ce6ea0365f389695523c7d6b8aea003c155",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "detector_rail",
+    "nombre": "Detector Rail",
+    "grupo": "items",
+    "archivo": "items-28-0.png",
+    "sha256": "1855eb80fcda387375c7dbdbfa15d92c192f81bf37b99e82ab1125139d10c41b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "sticky_piston",
+    "nombre": "Sticky Piston",
+    "grupo": "items",
+    "archivo": "items-29-0.png",
+    "sha256": "f87e45bf883259419c54da0fe676ba4998e9984063862068c904b6d6cec8477b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "web",
+    "nombre": "Cobweb",
+    "grupo": "items",
+    "archivo": "items-30-0.png",
+    "sha256": "e703d27c055b1d9a572b3cf0dfd4ac283e3417966b7f1f40ea29be7a8a59c3e9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "tallgrass",
+    "nombre": "Dead Shrub",
+    "grupo": "items",
+    "archivo": "items-31-0.png",
+    "sha256": "21ada02c19b3f7ad5506a2157752ca29081cf19f3d2a91b9be99883f7ecc6742",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "deadbush",
+    "nombre": "Dead Bush",
+    "grupo": "items",
+    "archivo": "items-32-0.png",
+    "sha256": "21ada02c19b3f7ad5506a2157752ca29081cf19f3d2a91b9be99883f7ecc6742",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "piston",
+    "nombre": "Piston",
+    "grupo": "items",
+    "archivo": "items-33-0.png",
+    "sha256": "fbb84abed809befa9dafc79e4bd1f98e5d9ba0c69be5b036ec81f121fe38dfa3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "piston_head",
+    "nombre": "Piston Head",
+    "grupo": "items",
+    "archivo": "items-34-0.png",
+    "sha256": "b0ef42ff74091394bc977d72ff3101cbb1d79a29db97e7d55b87715913b10be6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wool",
+    "nombre": "White Wool",
+    "grupo": "items",
+    "archivo": "items-35-0.png",
+    "sha256": "4d8daadcda6bb2fddafac0a7cca144e70e4bbb0888f1ef4044195f418e8a1ddf",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "yellow_flower",
+    "nombre": "Dandelion",
+    "grupo": "items",
+    "archivo": "items-37-0.png",
+    "sha256": "df11597d65419c7f6164a3c0ebbe82fdb6c9e200b8f140b87931b5851eb42718",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "red_flower",
+    "nombre": "Poppy",
+    "grupo": "items",
+    "archivo": "items-38-0.png",
+    "sha256": "f96e1f2ce0c29c8fe323100243636bb645966165ecbc20522496ed212a360b49",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "brown_mushroom",
+    "nombre": "Brown Mushroom",
+    "grupo": "items",
+    "archivo": "items-39-0.png",
+    "sha256": "df164a6fab5e75019d1dc602b5025d9122cbc03c897064cc3458a8a96fbae2a9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "red_mushroom",
+    "nombre": "Red Mushroom",
+    "grupo": "items",
+    "archivo": "items-40-0.png",
+    "sha256": "8671dcc712ccb9b0a9472d385aa10ab370d0a632011bfb24f45010bcc883d8af",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "gold_block",
+    "nombre": "Gold Block",
+    "grupo": "items",
+    "archivo": "items-41-0.png",
+    "sha256": "eb77e4e5ee46d9c51411b039e194923ed809f5cd375a9408194aeac900c9d6b9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_block",
+    "nombre": "Iron Block",
+    "grupo": "items",
+    "archivo": "items-42-0.png",
+    "sha256": "cc56eb5e3c27d351803d9582afece02cbaf8a14170460d8b3bf21fa910a17fa2",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "double_stone_slab",
+    "nombre": "Double Stone Slab",
+    "grupo": "items",
+    "archivo": "items-43-0.png",
+    "sha256": "f9fdeb2096c3ec5a827433e246c58518f46888e8b9cc184f32df7c156fbd87ef",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stone_slab",
+    "nombre": "Stone Slab",
+    "grupo": "items",
+    "archivo": "items-44-0.png",
+    "sha256": "9db0a90b29df0689769816b48f0deedec67513ac74b4d7027f9486d4947ffcb6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "brick_block",
+    "nombre": "Bricks",
+    "grupo": "items",
+    "archivo": "items-45-0.png",
+    "sha256": "ba457a7593a4ae06e278657bf8bfe9cc06d92aebbbe0c6e8b15ba3d7d7a3e331",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "tnt",
+    "nombre": "TNT",
+    "grupo": "items",
+    "archivo": "items-46-0.png",
+    "sha256": "6074419a7adb66528c3d39e31ee0c70021a9fa5fe458872049d565223d1326ae",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "bookshelf",
+    "nombre": "Bookshelf",
+    "grupo": "items",
+    "archivo": "items-47-0.png",
+    "sha256": "098e5d0951ad8dea75941ec0d5bc9f2fa806b53aaa584bf424d5a8a73b2a517d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "mossy_cobblestone",
+    "nombre": "Moss Stone",
+    "grupo": "items",
+    "archivo": "items-48-0.png",
+    "sha256": "05c5bb629568a9b558100ee60a3c5d98565e39c238f827a650c94e9a703949ab",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "obsidian",
+    "nombre": "Obsidian",
+    "grupo": "items",
+    "archivo": "items-49-0.png",
+    "sha256": "c64f5892a7a78fe2638a541498eaf8bf7bf0e9ba87521284e18a337e7b368b81",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "torch",
+    "nombre": "Torch",
+    "grupo": "items",
+    "archivo": "items-50-0.png",
+    "sha256": "b74dbc9fb3d9f4233fb469dbc9d67c7014d76c0622f1c4c2e286cad5df2fae14",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "fire",
+    "nombre": "Fire",
+    "grupo": "items",
+    "archivo": "items-51-0.png",
+    "sha256": "c0a0b961943c5a2a9fda8620a5b61fa54dc69315c2459d853bd5e97947c6a500",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "mob_spawner",
+    "nombre": "Monster Spawner",
+    "grupo": "items",
+    "archivo": "items-52-0.png",
+    "sha256": "02d30dfbbd39fa2454b7c934440250a4e4738fdb8f605a1e192d3e84b2c1df30",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "oak_stairs",
+    "nombre": "Oak Wood Stairs",
+    "grupo": "items",
+    "archivo": "items-53-0.png",
+    "sha256": "8e86e6c9b9cfda15ed54f70b41ced4ebf05e4a6d2582441688efbee01071eb0a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chest",
+    "nombre": "Chest",
+    "grupo": "items",
+    "archivo": "items-54-0.png",
+    "sha256": "b1621757deb16e89dc8d2d97fbd91a58fe396304325c59c25f308478d9b92b91",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "redstone_wire",
+    "nombre": "Redstone Wire",
+    "grupo": "items",
+    "archivo": "items-55-0.png",
+    "sha256": "4d9a481b017fc06a4062c9914f8340b872e75b2ee6671f8049162eeebeea3dc2",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond_ore",
+    "nombre": "Diamond Ore",
+    "grupo": "items",
+    "archivo": "items-56-0.png",
+    "sha256": "d627c133ae4765744a6fa9b03646751a1fad0401bbd3f82d28d8094d8225c227",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond_block",
+    "nombre": "Diamond Block",
+    "grupo": "items",
+    "archivo": "items-57-0.png",
+    "sha256": "c96dd2b7104fbd762e13c2183d2febc4c7b8e21feb53eb6eafaf8b0c5862c662",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "crafting_table",
+    "nombre": "Crafting Table",
+    "grupo": "items",
+    "archivo": "items-58-0.png",
+    "sha256": "dd377a3b3fad0b164c11a3261c5c2bcbbb0ef08cdc4bb30f9da7c03530e5bb8a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wheat",
+    "nombre": "Wheat Crops",
+    "grupo": "items",
+    "archivo": "items-59-0.png",
+    "sha256": "5b846c882bc6ac05a701a74f69edc91f4fd98520cb115383ab1e6de65da42c2b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "farmland",
+    "nombre": "Farmland",
+    "grupo": "items",
+    "archivo": "items-60-0.png",
+    "sha256": "f916f3f0ffcbac70bea3030c5fa27f0d4224f96aa8c92821127b89f6a4f629b7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "furnace",
+    "nombre": "Furnace",
+    "grupo": "items",
+    "archivo": "items-61-0.png",
+    "sha256": "5a46c5b3be203b146133048ed1edb46d3e3c0e6d030b427a7095ef4d9b3e808b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lit_furnace",
+    "nombre": "Burning Furnace",
+    "grupo": "items",
+    "archivo": "items-62-0.png",
+    "sha256": "6d423c5e78638b38bed6d12395dbbf8f52340a8cf314b5d896e18dd50d8945b5",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "standing_sign",
+    "nombre": "Standing Sign Block",
+    "grupo": "items",
+    "archivo": "items-63-0.png",
+    "sha256": "9742169edb01d6e484053735d847936785346b2f0d31a9442f9708789851cda9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wooden_door",
+    "nombre": "Oak Door Block",
+    "grupo": "items",
+    "archivo": "items-64-0.png",
+    "sha256": "77097005f5905c3d11e4e67398aadc7c29a41ec9713df7fb72d4df83c2365911",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "ladder",
+    "nombre": "Ladder",
+    "grupo": "items",
+    "archivo": "items-65-0.png",
+    "sha256": "41972a73cbb5b2f481df3187cb33d4f62be0865a7020abbb21d2aa784f4ce949",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "rail",
+    "nombre": "Rail",
+    "grupo": "items",
+    "archivo": "items-66-0.png",
+    "sha256": "f76b8e6ebe53a3149067e159e5c9146d4c129e635eb2653e038776b8f0dbeae7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stone_stairs",
+    "nombre": "Cobblestone Stairs",
+    "grupo": "items",
+    "archivo": "items-67-0.png",
+    "sha256": "865ecf52270efa1b86e8d79b05afc717b354f7edea93cb81f99683fd69616355",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wall_sign",
+    "nombre": "Wall-mounted Sign Block",
+    "grupo": "items",
+    "archivo": "items-68-0.png",
+    "sha256": "9742169edb01d6e484053735d847936785346b2f0d31a9442f9708789851cda9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lever",
+    "nombre": "Lever",
+    "grupo": "items",
+    "archivo": "items-69-0.png",
+    "sha256": "cf3bf5cc1f4c1638e4e766fc96cafb243e482663894a37bcab9bd642436c8d8a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stone_pressure_plate",
+    "nombre": "Stone Pressure Plate",
+    "grupo": "items",
+    "archivo": "items-70-0.png",
+    "sha256": "03f85fa2e960f4227e0d1ad0f0532d89a16ef917bbbb13aac5d0310b5060e3a3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_door",
+    "nombre": "Iron Door Block",
+    "grupo": "items",
+    "archivo": "items-71-0.png",
+    "sha256": "a5c44d13ce2624a30dc1e7f5fa4c5dece16caf885be102f8cf9c95db5b0232cc",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wooden_pressure_plate",
+    "nombre": "Wooden Pressure Plate",
+    "grupo": "items",
+    "archivo": "items-72-0.png",
+    "sha256": "6504d2c66febdcdd239eb554beef45dbe31a125bb5c63fc76bdbdb683bc9f281",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "redstone_ore",
+    "nombre": "Redstone Ore",
+    "grupo": "items",
+    "archivo": "items-73-0.png",
+    "sha256": "908d000124cff8736a03b294334af537b143773640401ac2efea4e9186228ef8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lit_redstone_ore",
+    "nombre": "Glowing Redstone Ore",
+    "grupo": "items",
+    "archivo": "items-74-0.png",
+    "sha256": "908d000124cff8736a03b294334af537b143773640401ac2efea4e9186228ef8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "unlit_redstone_torch",
+    "nombre": "Redstone Torch (off)",
+    "grupo": "items",
+    "archivo": "items-75-0.png",
+    "sha256": "7138e00c8ba4c67cb6e18cf06c69c7cb062ca22bed2403273ddb4581e38f38d5",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "redstone_torch",
+    "nombre": "Redstone Torch (on)",
+    "grupo": "items",
+    "archivo": "items-76-0.png",
+    "sha256": "dd0310bb9c9e3fa2e6f251cfa04d711ea96257bf0add0ef481e80a744e185114",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stone_button",
+    "nombre": "Stone Button",
+    "grupo": "items",
+    "archivo": "items-77-0.png",
+    "sha256": "9f3590fed97f2a11635ba62a9bbf8b6e9d2e52a23e85890d60e7e7745709b0e5",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "snow_layer",
+    "nombre": "Snow",
+    "grupo": "items",
+    "archivo": "items-78-0.png",
+    "sha256": "80dc94fd9bc7fa50cecc5bc6d555aa980c7f339c55908070442e43a59834ce7f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "ice",
+    "nombre": "Ice",
+    "grupo": "items",
+    "archivo": "items-79-0.png",
+    "sha256": "695b426325a4e15aa30cc09d8a480f39a6b73b6b7823613e45668c1c4297a091",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "snow",
+    "nombre": "Snow Block",
+    "grupo": "items",
+    "archivo": "items-80-0.png",
+    "sha256": "80dc94fd9bc7fa50cecc5bc6d555aa980c7f339c55908070442e43a59834ce7f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cactus",
+    "nombre": "Cactus",
+    "grupo": "items",
+    "archivo": "items-81-0.png",
+    "sha256": "be89f8585074f14efbea039d334dd1e8c9632c511f796d1b2cfea94761342f94",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "clay",
+    "nombre": "Clay",
+    "grupo": "items",
+    "archivo": "items-82-0.png",
+    "sha256": "5b4232c5bcb5491d2d634d426e6aabe36b2beb8a4351e14bfae520c947a8961a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "reeds",
+    "nombre": "Sugar Canes",
+    "grupo": "items",
+    "archivo": "items-83-0.png",
+    "sha256": "3450e70e8f439c1f12c0a74ef78b4a4da583131001d6c102f50b72971340e44d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "jukebox",
+    "nombre": "Jukebox",
+    "grupo": "items",
+    "archivo": "items-84-0.png",
+    "sha256": "f03de9466757d6b0bb1f7a153709c4004fa45cb5fdc768d042a27e27224259e8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "fence",
+    "nombre": "Oak Fence",
+    "grupo": "items",
+    "archivo": "items-85-0.png",
+    "sha256": "acf46bd6efc4adc00c3786d2aa441e6353c0b879a5cb30b2858a8bd7150b2208",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "pumpkin",
+    "nombre": "Pumpkin",
+    "grupo": "items",
+    "archivo": "items-86-0.png",
+    "sha256": "feaabfceb8dd63f7a354ddd2b16742387dcf5ee16a161247f919d055142e25ee",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "netherrack",
+    "nombre": "Netherrack",
+    "grupo": "items",
+    "archivo": "items-87-0.png",
+    "sha256": "e12cbc7dbd3b253bee1c9412a9657553e9536b590475a07d7a47e27a522a929e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "soul_sand",
+    "nombre": "Soul Sand",
+    "grupo": "items",
+    "archivo": "items-88-0.png",
+    "sha256": "0598650f26a16c0d1b944ac61aee5aedeb599955c5e42a56fa64befe2e6cbb98",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "glowstone",
+    "nombre": "Glowstone",
+    "grupo": "items",
+    "archivo": "items-89-0.png",
+    "sha256": "7516d8defdc9b37444ae12f006dab9ae9b39f0f8d37c4f2a45d366b77e41fd09",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "portal",
+    "nombre": "Nether Portal",
+    "grupo": "items",
+    "archivo": "items-90-0.png",
+    "sha256": "e56d2eb8f41c5bea65310852d6631eeecc6b368d320548de04b591c9be6af2d3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lit_pumpkin",
+    "nombre": "Jack o'Lantern",
+    "grupo": "items",
+    "archivo": "items-91-0.png",
+    "sha256": "be927d825a3a4af3ed817c986a5f3805a59e6afbb8a62880e4d410244cbb2cfb",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cake",
+    "nombre": "Cake Block",
+    "grupo": "items",
+    "archivo": "items-92-0.png",
+    "sha256": "e97eee9c064d611dc723d6c55ab516a4e60c95c617a232947fb9ee5ffd566f7e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "unpowered_repeater",
+    "nombre": "Redstone Repeater Block (off)",
+    "grupo": "items",
+    "archivo": "items-93-0.png",
+    "sha256": "f50c5ca24517a1d9c1372a855c312399103727f268b384c655b774cb8cf76038",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "powered_repeater",
+    "nombre": "Redstone Repeater Block (on)",
+    "grupo": "items",
+    "archivo": "items-94-0.png",
+    "sha256": "f219e3339218ea497a8fedc7966cc4122d2d0a43b0374bdcd20813d9be224d31",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stained_glass",
+    "nombre": "White Stained Glass",
+    "grupo": "items",
+    "archivo": "items-95-0.png",
+    "sha256": "d4f3ddb8f5353eb65ade8e6446b54e5237432ebbe062c64f1a9e505bbe253d18",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "trapdoor",
+    "nombre": "Wooden Trapdoor",
+    "grupo": "items",
+    "archivo": "items-96-0.png",
+    "sha256": "ff3be4f5b210dfd2a3ad74d38fc4056e6b6ca8b8a1929d3bc37a8790bc5c389e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "monster_egg",
+    "nombre": "Stone Monster Egg",
+    "grupo": "items",
+    "archivo": "items-97-0.png",
+    "sha256": "84f2c7d8489f0f801a6db50619dbd203eb6533f1dd53bfea929630bacb496c22",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stonebrick",
+    "nombre": "Stone Bricks",
+    "grupo": "items",
+    "archivo": "items-98-0.png",
+    "sha256": "a393267ec4369df6d8eaefe40154da9f58b0741f4c96a0678a9505259582c06e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "brown_mushroom_block",
+    "nombre": "Brown Mushroom Block",
+    "grupo": "items",
+    "archivo": "items-99-0.png",
+    "sha256": "504f451db278b0f15c51d7e97440bc33e54d682f4cf246a4c585bcbfb791df0a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "red_mushroom_block",
+    "nombre": "Red Mushroom Block",
+    "grupo": "items",
+    "archivo": "items-100-0.png",
+    "sha256": "dd051c4a421a4ea32f3375f25eae456b49ddbe3b94ce6924aba49601c1c69d35",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_bars",
+    "nombre": "Iron Bars",
+    "grupo": "items",
+    "archivo": "items-101-0.png",
+    "sha256": "2e5ab223508f69aa217fd0330285dbc8ef135f4127027dbd31dc0026730384e4",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "glass_pane",
+    "nombre": "Glass Pane",
+    "grupo": "items",
+    "archivo": "items-102-0.png",
+    "sha256": "64b2442ad443bbecdf9d302bf4ffee9eba6140a41036d97c1269af17f814e8cf",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "melon_block",
+    "nombre": "Melon Block",
+    "grupo": "items",
+    "archivo": "items-103-0.png",
+    "sha256": "c1592f903d085b6f7dc84680244d11ae92bc3f4a223284d977643396cae586e4",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "pumpkin_stem",
+    "nombre": "Pumpkin Stem",
+    "grupo": "items",
+    "archivo": "items-104-0.png",
+    "sha256": "3c503d1b7d182b6abd27332a7eb70730543a267d03c44d9611ee01d983d39f5c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "melon_stem",
+    "nombre": "Melon Stem",
+    "grupo": "items",
+    "archivo": "items-105-0.png",
+    "sha256": "3c503d1b7d182b6abd27332a7eb70730543a267d03c44d9611ee01d983d39f5c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "vine",
+    "nombre": "Vines",
+    "grupo": "items",
+    "archivo": "items-106-0.png",
+    "sha256": "a83048adb67afa6974e5f0dc4fe0e96c3bb0b929f8ac6656501eaa6c4553b239",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "fence_gate",
+    "nombre": "Oak Fence Gate",
+    "grupo": "items",
+    "archivo": "items-107-0.png",
+    "sha256": "94cf47dd47ce0a5ce9e2efb640f1b2bab1b010f523ef57db3341a0fccf19c9aa",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "brick_stairs",
+    "nombre": "Brick Stairs",
+    "grupo": "items",
+    "archivo": "items-108-0.png",
+    "sha256": "31eb17770db140c95e3fc5ab072b6108717be465e4da785178c8f24e6c7c7460",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stone_brick_stairs",
+    "nombre": "Stone Brick Stairs",
+    "grupo": "items",
+    "archivo": "items-109-0.png",
+    "sha256": "cf5fad539505a3a9e0cb87caf96d4b5fd68f4781599692949508996c118cafd4",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "mycelium",
+    "nombre": "Mycelium",
+    "grupo": "items",
+    "archivo": "items-110-0.png",
+    "sha256": "a4bc6892229234d11e6d314a8c10f15767ffe1901bffcad16ebaf49a02f9033e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "waterlily",
+    "nombre": "Lily Pad",
+    "grupo": "items",
+    "archivo": "items-111-0.png",
+    "sha256": "f3a4fdd38f68b8a92637e9e36da35fa1e82dab328b680e422eb10e238364dc79",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "nether_brick",
+    "nombre": "Nether Brick",
+    "grupo": "items",
+    "archivo": "items-112-0.png",
+    "sha256": "f60e36e02e2a4225bb50eb7fe8c0f8836bfb0c4909c03aaac66fadce0d1f03ec",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "nether_brick_fence",
+    "nombre": "Nether Brick Fence",
+    "grupo": "items",
+    "archivo": "items-113-0.png",
+    "sha256": "020db6cad43c52db550e84115fa2ed2f55fa6e0f4ce7890b24414c41158f4b42",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "nether_brick_stairs",
+    "nombre": "Nether Brick Stairs",
+    "grupo": "items",
+    "archivo": "items-114-0.png",
+    "sha256": "1194162227b496fdfa40dea94d1afb1118eb3890698fd44c97e450a45ef2844c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "nether_wart",
+    "nombre": "Nether Wart",
+    "grupo": "items",
+    "archivo": "items-115-0.png",
+    "sha256": "37deb78a246f13a359067a3595499a2c19ca7c64b6f98f2fc3ead2786a047ac8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "enchanting_table",
+    "nombre": "Enchantment Table",
+    "grupo": "items",
+    "archivo": "items-116-0.png",
+    "sha256": "cf7490d15bdaf6300649fc69ff70d450871fcf43ce70dffe7eee1384f7dc92c9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "brewing_stand",
+    "nombre": "Brewing Stand",
+    "grupo": "items",
+    "archivo": "items-117-0.png",
+    "sha256": "76b1099f407ffd4dff0d1c908027ad809325c1bc726f3b0a818e02bae4f26876",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cauldron",
+    "nombre": "Cauldron",
+    "grupo": "items",
+    "archivo": "items-118-0.png",
+    "sha256": "223afa3216b508dd4911d01d6f8367f9ed68b59bf32526415c897510e2d4ab0b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "end_portal",
+    "nombre": "End Portal",
+    "grupo": "items",
+    "archivo": "items-119-0.png",
+    "sha256": "cb5189ed11d22fc77d0d485e5f8466759fa423665071747f924da0e0aa30d1ee",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "end_portal_frame",
+    "nombre": "End Portal Frame",
+    "grupo": "items",
+    "archivo": "items-120-0.png",
+    "sha256": "fd9bf00b81c89d792e459aed4b3e7e9298b25568d53552def9719e185fbd234e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "end_stone",
+    "nombre": "End Stone",
+    "grupo": "items",
+    "archivo": "items-121-0.png",
+    "sha256": "ec55003657c1438e5ee1cc5f44b75dac88dcc4c9467f2b876d40e7b2c73aa7b3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dragon_egg",
+    "nombre": "Dragon Egg",
+    "grupo": "items",
+    "archivo": "items-122-0.png",
+    "sha256": "a3caf0835eecb1c247be5218d87d4ed3b10e23ef5dfbe6f94f272e3053961b1c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "redstone_lamp",
+    "nombre": "Redstone Lamp (inactive)",
+    "grupo": "items",
+    "archivo": "items-123-0.png",
+    "sha256": "bac3f9234d61fc0e0b24cafb8381c1fb0356782b6616674e7403af6b481ae174",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lit_redstone_lamp",
+    "nombre": "Redstone Lamp (active)",
+    "grupo": "items",
+    "archivo": "items-124-0.png",
+    "sha256": "1cce1b601b2120b6bc0036d69819c990c0366d84691f3765347b17cd6cf0e0be",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "double_wooden_slab",
+    "nombre": "Double Oak Wood Slab",
+    "grupo": "items",
+    "archivo": "items-125-0.png",
+    "sha256": "e3be5c92c83caa41ce9bb84ee253f16c6abc8904237028a30282f142a26510c8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wooden_slab",
+    "nombre": "Oak Wood Slab",
+    "grupo": "items",
+    "archivo": "items-126-0.png",
+    "sha256": "974cff1f9ba3008c74b61af339f37830bbf1f887648b974c82230db987a38cb2",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cocoa",
+    "nombre": "Cocoa",
+    "grupo": "items",
+    "archivo": "items-127-0.png",
+    "sha256": "c0327bab50fe389381bfbb7bc19527a9f1bb134932963b814836c86f558d2a1e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "sandstone_stairs",
+    "nombre": "Sandstone Stairs",
+    "grupo": "items",
+    "archivo": "items-128-0.png",
+    "sha256": "d9e651f8bb85c703b66b5a2c7b081e4f76a55e179a0a7a369b27a7237b10ed6c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "emerald_ore",
+    "nombre": "Emerald Ore",
+    "grupo": "items",
+    "archivo": "items-129-0.png",
+    "sha256": "c49fbb4fb617c729ea329c804c45321f64443eb970e3649f4ed4a078dc1115d8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "ender_chest",
+    "nombre": "Ender Chest",
+    "grupo": "items",
+    "archivo": "items-130-0.png",
+    "sha256": "ec715e0ad7f8120c0c2005125dce714bcd78db0a550c2db61f29e07aa58bcf15",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "tripwire_hook",
+    "nombre": "Tripwire Hook",
+    "grupo": "items",
+    "archivo": "items-131-0.png",
+    "sha256": "7274007f49758877386ed8306a2e26c60cfe61ffe1aaeb298a545e51f250ccdc",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "tripwire_hook",
+    "nombre": "Tripwire",
+    "grupo": "items",
+    "archivo": "items-132-0.png",
+    "sha256": "15ae775b621cd90ccfb00de6684103b9a8fbdbb7fb5989daef044b0dbf29d3d6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "emerald_block",
+    "nombre": "Emerald Block",
+    "grupo": "items",
+    "archivo": "items-133-0.png",
+    "sha256": "ac1ce3acd477b15291283e4abecb83dfa56eb8a4023de70b271804bc2b5ae511",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "spruce_stairs",
+    "nombre": "Spruce Wood Stairs",
+    "grupo": "items",
+    "archivo": "items-134-0.png",
+    "sha256": "2eefa83af59fff9010a97bba5c7178b117c14cfb707955ad436db3eaad51558e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "birch_stairs",
+    "nombre": "Birch Wood Stairs",
+    "grupo": "items",
+    "archivo": "items-135-0.png",
+    "sha256": "539221d5f2a981636f653e0a18e372a62a86a738c3f6830dd75aaa73c7cc7b3a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "jungle_stairs",
+    "nombre": "Jungle Wood Stairs",
+    "grupo": "items",
+    "archivo": "items-136-0.png",
+    "sha256": "680fe1068133f88e23f3814a5bfcc7e67899e5c39395a02910e0ad97e90d2485",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "command_block",
+    "nombre": "Command Block",
+    "grupo": "items",
+    "archivo": "items-137-0.png",
+    "sha256": "1526ab866fbc9503d56477ae738d095159a037aef7c0025e9999b472668a3d0b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "beacon",
+    "nombre": "Beacon",
+    "grupo": "items",
+    "archivo": "items-138-0.png",
+    "sha256": "7c967c50c0d9e6e67f36f821353410cb61c057811434f7640469aad5f5013170",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cobblestone_wall",
+    "nombre": "Cobblestone Wall",
+    "grupo": "items",
+    "archivo": "items-139-0.png",
+    "sha256": "9f859b456a9a2f331b3085b03e6ccd651a2631ca9c8f05a6437e842eb4e8e32f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "flower_pot",
+    "nombre": "Flower Pot",
+    "grupo": "items",
+    "archivo": "items-140-0.png",
+    "sha256": "d9510ca19435a0bfa500261df190097bcc76a392abd5ede9188bfc04966164f7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "carrots",
+    "nombre": "Carrots",
+    "grupo": "items",
+    "archivo": "items-141-0.png",
+    "sha256": "e6c5150d22ee869a13b13d3be4a515f0d913c074e8b2636f97424d930f081765",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "potatoes",
+    "nombre": "Potatoes",
+    "grupo": "items",
+    "archivo": "items-142-0.png",
+    "sha256": "9f14105d7a1bc311b30470a6f260b6cb62bb39237684eae5a3cba453cae91731",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wooden_button",
+    "nombre": "Wooden Button",
+    "grupo": "items",
+    "archivo": "items-143-0.png",
+    "sha256": "d17cd00403e755f2b28c242561ed38144db2deb980e1b906bc809a957bb8f9f6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "skull",
+    "nombre": "Mob Head",
+    "grupo": "items",
+    "archivo": "items-144-0.png",
+    "sha256": "813e162b99d7b6cb5561754a26da91c742190b954b84c3667f5feb58dcf69847",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "anvil",
+    "nombre": "Anvil",
+    "grupo": "items",
+    "archivo": "items-145-0.png",
+    "sha256": "d9586f3d1f9a35b8a3ed37e74085c49e8c5c0724e726d3ba4891a4f8868642b0",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "trapped_chest",
+    "nombre": "Trapped Chest",
+    "grupo": "items",
+    "archivo": "items-146-0.png",
+    "sha256": "b1621757deb16e89dc8d2d97fbd91a58fe396304325c59c25f308478d9b92b91",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "light_weighted_pressure_plate",
+    "nombre": "Weighted Pressure Plate (light)",
+    "grupo": "items",
+    "archivo": "items-147-0.png",
+    "sha256": "b2799d053befdcfe70d9690feca3c96db05e88ffc96094daf05bfb1c2d924097",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "heavy_weighted_pressure_plate",
+    "nombre": "Weighted Pressure Plate (heavy)",
+    "grupo": "items",
+    "archivo": "items-148-0.png",
+    "sha256": "41ca1df3bded13a8ab7fb29478886ffd340dea23466d1fd0c158f9271d7202b3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "unpowered_comparator",
+    "nombre": "Redstone Comparator (inactive)",
+    "grupo": "items",
+    "archivo": "items-149-0.png",
+    "sha256": "2689e11a2729edd73fc3779a19d6473a12160c2ffadaf01db71e40e48a172b5f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "powered_comparator",
+    "nombre": "Redstone Comparator (active)",
+    "grupo": "items",
+    "archivo": "items-150-0.png",
+    "sha256": "7277bf38e5caf8c22b63704c4db4798ceb6a02bf4a9d1e9373d42f445e7661d2",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "daylight_detector",
+    "nombre": "Daylight Sensor",
+    "grupo": "items",
+    "archivo": "items-151-0.png",
+    "sha256": "49c0e120a5abdcf4c1829a1f16db68f291968d4c3c3ced049387ed51e9280136",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "redstone_block",
+    "nombre": "Redstone Block",
+    "grupo": "items",
+    "archivo": "items-152-0.png",
+    "sha256": "2cc9778c6c66f61b49999a0edeed4d7a7897d6e329a0a29127af33f8eb129ac2",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "quartz_ore",
+    "nombre": "Nether Quartz Ore",
+    "grupo": "items",
+    "archivo": "items-153-0.png",
+    "sha256": "9cc6329165770d3576613ed214662aed58d364113945c059cd85ab9fb2724a94",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "hopper",
+    "nombre": "Hopper",
+    "grupo": "items",
+    "archivo": "items-154-0.png",
+    "sha256": "5f7932ed70cf2b95cf087b3c6216bb3140479a3780a92279e04fb3e795e3a865",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "quartz_block",
+    "nombre": "Quartz Block",
+    "grupo": "items",
+    "archivo": "items-155-0.png",
+    "sha256": "c6769d7d4125b05a6d253013026ed86705dbf3236ac27c52cd8ea8a33fdaa487",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "quartz_stairs",
+    "nombre": "Quartz Stairs",
+    "grupo": "items",
+    "archivo": "items-156-0.png",
+    "sha256": "895f3912a846f061d9b74bbd7710225fe03c786cd450177e9a4e8a0412a97e14",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "activator_rail",
+    "nombre": "Activator Rail",
+    "grupo": "items",
+    "archivo": "items-157-0.png",
+    "sha256": "85516660895022a25d9e384313f8dd7c66f4fad253e65c6137ca7538cfbc3133",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dropper",
+    "nombre": "Dropper",
+    "grupo": "items",
+    "archivo": "items-158-0.png",
+    "sha256": "112f86aa29ae9897ff1f768df09171a4d1b54caa5fe98358ee79bc8af9b0f454",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stained_hardened_clay",
+    "nombre": "White Hardened Clay",
+    "grupo": "items",
+    "archivo": "items-159-0.png",
+    "sha256": "a13c4a6e977be975ffe7c72dde6c5e73a4b5df5736e51ce1077fe4ec93cd0859",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stained_glass_pane",
+    "nombre": "White Stained Glass Pane",
+    "grupo": "items",
+    "archivo": "items-160-0.png",
+    "sha256": "e2953429643871eeb954c505678c22e3b8d6cdbacd28d51724a447c3e41b1efd",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "leaves2",
+    "nombre": "Acacia Leaves",
+    "grupo": "items",
+    "archivo": "items-161-0.png",
+    "sha256": "35037b198377dec89c098beecd17be481f668dcaa1d9fc762ca390bb1dcfb39b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "log2",
+    "nombre": "Acacia Wood",
+    "grupo": "items",
+    "archivo": "items-162-0.png",
+    "sha256": "746ab05fcb792bbb4c7a09067c231cfc2144084b60427daf1a362a85f6a2a4cb",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "acacia_stairs",
+    "nombre": "Acacia Wood Stairs",
+    "grupo": "items",
+    "archivo": "items-163-0.png",
+    "sha256": "ed70b04286adfba67f31407c69b02c3a579f150acfd4428b234c5a8007a89a1a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dark_oak_stairs",
+    "nombre": "Dark Oak Wood Stairs",
+    "grupo": "items",
+    "archivo": "items-164-0.png",
+    "sha256": "c79a7f75cc2dc270c660d8ac56adf1a08f424df9323c99408b57f55db39666fc",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "slime",
+    "nombre": "Slime Block",
+    "grupo": "items",
+    "archivo": "items-165-0.png",
+    "sha256": "b1e196571c7ccef7f539c4bba751eced12f2575c9a388dd508be64d2c1744cbf",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "barrier",
+    "nombre": "Barrier",
+    "grupo": "items",
+    "archivo": "items-166-0.png",
+    "sha256": "cfd91719f0b0acc9fa3e526f79876dd8936e77bc6d0cec1d0d777d9b33345104",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_trapdoor",
+    "nombre": "Iron Trapdoor",
+    "grupo": "items",
+    "archivo": "items-167-0.png",
+    "sha256": "74ee658a4fc3af0b5547e3982f1fae3d75741ccf1ca58040182276f41fd4e479",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "prismarine",
+    "nombre": "Prismarine",
+    "grupo": "items",
+    "archivo": "items-168-0.png",
+    "sha256": "b976c0a643027ca3f77a0dd4a458059a1eef05d576664c99fe2870dbd35adcdd",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "sea_lantern",
+    "nombre": "Sea Lantern",
+    "grupo": "items",
+    "archivo": "items-169-0.png",
+    "sha256": "2e74e05b5e2f29a182b3eb4caed9a657e0eecf812f57abc671866ba4ea449837",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "hay_block",
+    "nombre": "Hay Bale",
+    "grupo": "items",
+    "archivo": "items-170-0.png",
+    "sha256": "29e5bcc4d3f552c6db7801e9ce670c9aa3205fa8c1ebdd32d18adf853292807f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "carpet",
+    "nombre": "White Carpet",
+    "grupo": "items",
+    "archivo": "items-171-0.png",
+    "sha256": "24aec3ef3e8a814503f93769c54307af0637ced78086ff9a4a98cb73830c21c3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "hardened_clay",
+    "nombre": "Hardened Clay",
+    "grupo": "items",
+    "archivo": "items-172-0.png",
+    "sha256": "f9a7f368edd97da084ac60c5195e025e2f392daa8ef0155b26830eee9311e499",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "coal_block",
+    "nombre": "Block of Coal",
+    "grupo": "items",
+    "archivo": "items-173-0.png",
+    "sha256": "25d2dfae5be27452053900c546d782dc8cfab60b28b6d3d883e571bce5d789f3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "packed_ice",
+    "nombre": "Packed Ice",
+    "grupo": "items",
+    "archivo": "items-174-0.png",
+    "sha256": "0c1b87cd4aaf1e75378635cb9c32c60ad887ecb17a2d57708ef8cc3474956feb",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "double_plant",
+    "nombre": "Sunflower",
+    "grupo": "items",
+    "archivo": "items-175-0.png",
+    "sha256": "131dde1e9cf666fb32dd743e1e9b34cf2392785ca77ec6f0895f9a5a179404c8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "standing_banner",
+    "nombre": "Free-standing Banner",
+    "grupo": "items",
+    "archivo": "items-176-0.png",
+    "sha256": "b7f35c75d532af686b1a44e740e5d741ca99a28efd9bf2c7ea7fdd3a13b26105",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wall_banner",
+    "nombre": "Wall-mounted Banner",
+    "grupo": "items",
+    "archivo": "items-177-0.png",
+    "sha256": "b7f35c75d532af686b1a44e740e5d741ca99a28efd9bf2c7ea7fdd3a13b26105",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "daylight_detector_inverted",
+    "nombre": "Inverted Daylight Sensor",
+    "grupo": "items",
+    "archivo": "items-178-0.png",
+    "sha256": "71393b097127a5f81fb41da9e0e1c61a9673c65ff1edfeab6ea746f7f53505b4",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "red_sandstone",
+    "nombre": "Red Sandstone",
+    "grupo": "items",
+    "archivo": "items-179-0.png",
+    "sha256": "12db37b01d34d4ee76e306d75dc35b1f5bcc2aca05a65457a8330a2607e10564",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "red_sandstone_stairs",
+    "nombre": "Red Sandstone Stairs",
+    "grupo": "items",
+    "archivo": "items-180-0.png",
+    "sha256": "0a4f0d639e3dfba9c3224e7c9cb348b646c7e38d4586462ef0478236f5465aa6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "double_stone_slab2",
+    "nombre": "Double Red Sandstone Slab",
+    "grupo": "items",
+    "archivo": "items-181-0.png",
+    "sha256": "12db37b01d34d4ee76e306d75dc35b1f5bcc2aca05a65457a8330a2607e10564",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stone_slab2",
+    "nombre": "Red Sandstone Slab",
+    "grupo": "items",
+    "archivo": "items-182-0.png",
+    "sha256": "33f542eac97d9c9176dcbb7ec86f40098a1cd92892e392cdb67d4287ef65f145",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "spruce_fence_gate",
+    "nombre": "Spruce Fence Gate",
+    "grupo": "items",
+    "archivo": "items-183-0.png",
+    "sha256": "af6846ec7a0991573fe68ecaa71731a55bc9108098abf29199aee877ed3e7456",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "birch_fence_gate",
+    "nombre": "Birch Fence Gate",
+    "grupo": "items",
+    "archivo": "items-184-0.png",
+    "sha256": "2ce78df6560cee290cedc9eeb6c04f5d186e2e80e3c09ea00cec1d2d0e331279",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "jungle_fence_gate",
+    "nombre": "Jungle Fence Gate",
+    "grupo": "items",
+    "archivo": "items-185-0.png",
+    "sha256": "2da3e32fb77d14d0684b594cb9edf7396c50e1cb217d9b0e560bf86df8bedffc",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dark_oak_fence_gate",
+    "nombre": "Dark Oak Fence Gate",
+    "grupo": "items",
+    "archivo": "items-186-0.png",
+    "sha256": "b225419fd5765c07e14a14133d2f0b9efe3ccd31964a7c8fe6d0e44d5b8f22b7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "acacia_fence_gate",
+    "nombre": "Acacia Fence Gate",
+    "grupo": "items",
+    "archivo": "items-187-0.png",
+    "sha256": "e95d456c0e98361b6e0b664417223c431d417cdf5ba5d704faf3b2e2a90b745e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "spruce_fence",
+    "nombre": "Spruce Fence",
+    "grupo": "items",
+    "archivo": "items-188-0.png",
+    "sha256": "0716c339e4ad8c6f445b2bd7a457c1a0d60e80bf7af9444da4be19c83502c6ac",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "birch_fence",
+    "nombre": "Birch Fence",
+    "grupo": "items",
+    "archivo": "items-189-0.png",
+    "sha256": "bd74614f1663d1439197ee3d62d6d4504e421192625f251c7cefc46c4a6e734d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "jungle_fence",
+    "nombre": "Jungle Fence",
+    "grupo": "items",
+    "archivo": "items-190-0.png",
+    "sha256": "137d142a763a109cae1780dd7ddf0354db49aae282a75419964b41c1bfb97eec",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dark_oak_fence",
+    "nombre": "Dark Oak Fence",
+    "grupo": "items",
+    "archivo": "items-191-0.png",
+    "sha256": "efbb7aba90076ddd7ec606822d88023871caa4e1e210819a306f4b92adc5bf06",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "acacia_fence",
+    "nombre": "Acacia Fence",
+    "grupo": "items",
+    "archivo": "items-192-0.png",
+    "sha256": "825ed00122b4c56a2d81ea0f479804fe4d38acb2d594d6db2e0e5c2dff983514",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "spruce_door",
+    "nombre": "Spruce Door Block",
+    "grupo": "items",
+    "archivo": "items-193-0.png",
+    "sha256": "fc356819f25d046c474e8b6a872fa2daad8dbac04d0e6e2f81be073c076fb52f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "birch_door",
+    "nombre": "Birch Door Block",
+    "grupo": "items",
+    "archivo": "items-194-0.png",
+    "sha256": "e03e9fcd35104aebbe5a22b2160fd7b69db60f3fd6cca5c21d945886b61c400a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "jungle_door",
+    "nombre": "Jungle Door Block",
+    "grupo": "items",
+    "archivo": "items-195-0.png",
+    "sha256": "26a9038b9ce9663f14a3eac2c8bebbab4df3c92965589c9031867ae82c8a2bb5",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "acacia_door",
+    "nombre": "Acacia Door Block",
+    "grupo": "items",
+    "archivo": "items-196-0.png",
+    "sha256": "55b278601df1f151fe71fc90fbc23eba5247da7aba86171a8f6519bd11a5f896",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dark_oak_door",
+    "nombre": "Dark Oak Door Block",
+    "grupo": "items",
+    "archivo": "items-197-0.png",
+    "sha256": "b3c17025809a4e738a969624f6d8221ca6a962726893d5feab0f123f810cc9c5",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "end_rod",
+    "nombre": "End Rod",
+    "grupo": "items",
+    "archivo": "items-198-0.png",
+    "sha256": "b8e69530146968f70252fe93bb72e098738061c067cf053e574e9dd35dffa7ff",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chorus_plant",
+    "nombre": "Chorus Plant",
+    "grupo": "items",
+    "archivo": "items-199-0.png",
+    "sha256": "2eb93c28216beac8edc76336911ff87f598b68f8279182386ccdb489daa67f8b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chorus_flower",
+    "nombre": "Chorus Flower",
+    "grupo": "items",
+    "archivo": "items-200-0.png",
+    "sha256": "59e4e9ce205c72423e2c7e5e6c672f7a5b6dc469191ceebc58c7e5fadfdfdb5c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "purpur_block",
+    "nombre": "Purpur Block",
+    "grupo": "items",
+    "archivo": "items-201-0.png",
+    "sha256": "8cbe7a3b3874d22273c9513f5dc6d658b23e5acf94e0fdb4ced63e87530f70f7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "purpur_pillar",
+    "nombre": "Purpur Pillar",
+    "grupo": "items",
+    "archivo": "items-202-0.png",
+    "sha256": "cd07808a3b3852a02e57a9d2d270be8bf56b1552afd356fa66496186a32665a1",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "purpur_stairs",
+    "nombre": "Purpur Stairs",
+    "grupo": "items",
+    "archivo": "items-203-0.png",
+    "sha256": "4ef1efb48487390945fba00530553002382c1cac48b4b777bfbb4760098c9461",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "purpur_double_slab",
+    "nombre": "Purpur Double Slab",
+    "grupo": "items",
+    "archivo": "items-204-0.png",
+    "sha256": "8cbe7a3b3874d22273c9513f5dc6d658b23e5acf94e0fdb4ced63e87530f70f7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "purpur_slab",
+    "nombre": "Purpur Slab",
+    "grupo": "items",
+    "archivo": "items-205-0.png",
+    "sha256": "f3c211fe1ab0475f96fcb1e62b352c026d1892827107de4e0a20616774bd8011",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "end_bricks",
+    "nombre": "End Stone Bricks",
+    "grupo": "items",
+    "archivo": "items-206-0.png",
+    "sha256": "1ddf4ac836c59a0bc65eba03b5ecc0935728c100aed4df8d211c177a213eb8b9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "beetroots",
+    "nombre": "Beetroot Block",
+    "grupo": "items",
+    "archivo": "items-207-0.png",
+    "sha256": "de633c87ee2e4c6d198d10baf2a26f8148a9a936f5912e1fa537593f0be08f76",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "grass_path",
+    "nombre": "Grass Path",
+    "grupo": "items",
+    "archivo": "items-208-0.png",
+    "sha256": "e073cc0344bffa972bee2068450d162cb7b2ab672bfb6f87854c05019f10b783",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "end_gateway",
+    "nombre": "End Gateway",
+    "grupo": "items",
+    "archivo": "items-209-0.png",
+    "sha256": "d8cb38c74b1e9e72334a5b5382dcabe541482365cb44c5b9d5b200a92f5812ff",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "repeating_command_block",
+    "nombre": "Repeating Command Block",
+    "grupo": "items",
+    "archivo": "items-210-0.png",
+    "sha256": "a2e89267a636b8d2dc0b769001fc574c8e8b398c01e2ca9b6ec6f25d9b3b7cf0",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chain_command_block",
+    "nombre": "Chain Command Block",
+    "grupo": "items",
+    "archivo": "items-211-0.png",
+    "sha256": "e0ea1cc646450cf9810fa294dfee2c3050b06fa40b8f2757cd1099748d4e85e7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "frosted_ice",
+    "nombre": "Frosted Ice",
+    "grupo": "items",
+    "archivo": "items-212-0.png",
+    "sha256": "ea5e9a23abc24710bbe080abc8108a875b9a33c8fa8cb8c9f86fa4546f02273d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "magma",
+    "nombre": "Magma Block",
+    "grupo": "items",
+    "archivo": "items-213-0.png",
+    "sha256": "296a7806b6c9f3976238866c7fa9d3b65a095f738f00656ee001b5705b18717d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "nether_wart_block",
+    "nombre": "Nether Wart Block",
+    "grupo": "items",
+    "archivo": "items-214-0.png",
+    "sha256": "0db8875781a134b7643a03bdfefaecdab7c53163456200cd66b194ac7be9b24f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "red_nether_brick",
+    "nombre": "Red Nether Brick",
+    "grupo": "items",
+    "archivo": "items-215-0.png",
+    "sha256": "3d72db725fdb056e6fdbae3bb9d70c132a8ebab0c6a68c647429053df87cce4d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "bone_block",
+    "nombre": "Bone Block",
+    "grupo": "items",
+    "archivo": "items-216-0.png",
+    "sha256": "e35700ae4f1f54f84dd5259e74795acef3e7b6e69702cb53bd271ff031ab799a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "structure_void",
+    "nombre": "Structure Void",
+    "grupo": "items",
+    "archivo": "items-217-0.png",
+    "sha256": "9f41da17f1b35ff457d1369ebaaa91fe4ac599a826d8df892ef489474bfa0389",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "observer",
+    "nombre": "Observer",
+    "grupo": "items",
+    "archivo": "items-218-0.png",
+    "sha256": "e4873e9e4231d75fed5701dad5c5c9fd972d26f5ec093b1e23c0903b6099ae97",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "white_shulker_box",
+    "nombre": "White Shulker Box",
+    "grupo": "items",
+    "archivo": "items-219-0.png",
+    "sha256": "53c7429e1df5313b2660bd308c05eaf3c3f8fbec82b1bd28709b4bb972cf2984",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "orange_shulker_box",
+    "nombre": "Orange Shulker Box",
+    "grupo": "items",
+    "archivo": "items-220-0.png",
+    "sha256": "a6b07f5831c71dc61433d2fb689ae2a58e590205ef65136b90b7225f890a20ac",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "magenta_shulker_box",
+    "nombre": "Magenta Shulker Box",
+    "grupo": "items",
+    "archivo": "items-221-0.png",
+    "sha256": "a672e185e465ea03ed1d2eab6af0b40f8115ccf3f5c90fe9a052b11f6508af1a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "light_blue_shulker_box",
+    "nombre": "Light Blue Shulker Box",
+    "grupo": "items",
+    "archivo": "items-222-0.png",
+    "sha256": "552d444163464bb31b56a14b074b6e76197cd7a6c85f9d4baf41eb1487a5495e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "yellow_shulker_box",
+    "nombre": "Yellow Shulker Box",
+    "grupo": "items",
+    "archivo": "items-223-0.png",
+    "sha256": "ee8e3a83e52dc16e300385d9c00164b5954eef3295740dbfe1a4413ad2562a2b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lime_shulker_box",
+    "nombre": "Lime Shulker Box",
+    "grupo": "items",
+    "archivo": "items-224-0.png",
+    "sha256": "36dceb8e8228ef4803bbdee66ee8fc0ba72267e5b6d24159c5ccc32e92893e20",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "pink_shulker_box",
+    "nombre": "Pink Shulker Box",
+    "grupo": "items",
+    "archivo": "items-225-0.png",
+    "sha256": "784fc3324a08b74e3f306ed62f32c8dbfa69ae7e945ee16ba0b57578a1c9036d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "gray_shulker_box",
+    "nombre": "Gray Shulker Box",
+    "grupo": "items",
+    "archivo": "items-226-0.png",
+    "sha256": "33055ab90e93624c6b4d38ccf348c9beae980c27f0a68d0184f6adf6fe751f04",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "silver_shulker_box",
+    "nombre": "Light Gray Shulker Box",
+    "grupo": "items",
+    "archivo": "items-227-0.png",
+    "sha256": "95b2d068105c928af6969bd6589fce161444b77e0663eeda7afa91693b1431cf",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cyan_shulker_box",
+    "nombre": "Cyan Shulker Box",
+    "grupo": "items",
+    "archivo": "items-228-0.png",
+    "sha256": "3df63a72e2617dfda2c564a959201ba893293e5b9f7fefa9817b0b3140fe7d70",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "purple_shulker_box",
+    "nombre": "Purple Shulker Box",
+    "grupo": "items",
+    "archivo": "items-229-0.png",
+    "sha256": "fbc2e51b8542c1934a59ceef510bcf3fe1b5168f901b35794a34722dcf8306cb",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "blue_shulker_box",
+    "nombre": "Blue Shulker Box",
+    "grupo": "items",
+    "archivo": "items-230-0.png",
+    "sha256": "d2e188b5707dced48114e4c8c30fc9c0c259876726a72db1b5cb1a91af6ee2d2",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "brown_shulker_box",
+    "nombre": "Brown Shulker Box",
+    "grupo": "items",
+    "archivo": "items-231-0.png",
+    "sha256": "aca3f90193f2f97a271dc310e99efa70b940287ecdadee98a8c1f393c64698c1",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "green_shulker_box",
+    "nombre": "Green Shulker Box",
+    "grupo": "items",
+    "archivo": "items-232-0.png",
+    "sha256": "34371b5d9881c8fe4833843c9d0d610bcf6ef17284b3d54a2f3e798c61341258",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "red_shulker_box",
+    "nombre": "Red Shulker Box",
+    "grupo": "items",
+    "archivo": "items-233-0.png",
+    "sha256": "966687b3d94e87ec398c87e2beeca9ac50d1f86cc46a620bf05e04416351ad6b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "black_shulker_box",
+    "nombre": "Black Shulker Box",
+    "grupo": "items",
+    "archivo": "items-234-0.png",
+    "sha256": "a28b0dcb9fa8f62100ec62e33c3b51b47ce81a3628030e0323b7662506748804",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "white_glazed_terracotta",
+    "nombre": "White Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-235-0.png",
+    "sha256": "16068d379e79f5111162d68dfc39303302c1a25282baa21b12ed9b1a2f044372",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "orange_glazed_terracotta",
+    "nombre": "Orange Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-236-0.png",
+    "sha256": "9c3fc76f36f4120c5c63008e97c57217fcb34855d0564755d79a158091981430",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "magenta_glazed_terracotta",
+    "nombre": "Magenta Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-237-0.png",
+    "sha256": "1e7630860188acac3269a8447d8152f7b7a8f143e65bd155c59a749e8392725a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "light_blue_glazed_terracotta",
+    "nombre": "Light Blue Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-238-0.png",
+    "sha256": "2a456bfc0607dfa2b0b9afcf406424fb98814fd52bd35b749f3117a11d4a355c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "yellow_glazed_terracotta",
+    "nombre": "Yellow Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-239-0.png",
+    "sha256": "abf25d798f6222bf15b3ddfb3bf286a93f8eeab8f1db76d93cb83e6126ce34f4",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lime_glazed_terracotta",
+    "nombre": "Lime Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-240-0.png",
+    "sha256": "e65180c05b4983de22ba9d3c69b6474e50b0a9c5de2c2aee6e625168dde8a67b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "pink_glazed_terracotta",
+    "nombre": "Pink Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-241-0.png",
+    "sha256": "832aca0a848aa007e494c49dcc96e4100acda1635afd996d3ab931ff6e1e4ae5",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "gray_glazed_terracotta",
+    "nombre": "Gray Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-242-0.png",
+    "sha256": "83fab35d153314753b262f1437acdd81dc813dedb07c82f8d74f2ae04eb47563",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "light_gray_glazed_terracotta",
+    "nombre": "Light Gray Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-243-0.png",
+    "sha256": "bfc40b32020af49a905e208b6cc289ef14e843f49f5dad4729bbe0013d430567",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cyan_glazed_terracotta",
+    "nombre": "Cyan Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-244-0.png",
+    "sha256": "562772720dd4e97157e34eb07c63e680a7dc281156425fffedc584397907dc8f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "purple_glazed_terracotta",
+    "nombre": "Purple Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-245-0.png",
+    "sha256": "254fe05c9588758d62332a10c07fb223ea827c89a7ee20f227900909d51ef508",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "blue_glazed_terracotta",
+    "nombre": "Blue Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-246-0.png",
+    "sha256": "3288a0886feba8192c5eebb00b00c2dae5418692da09800de4167f0f05d57f38",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "brown_glazed_terracotta",
+    "nombre": "Brown Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-247-0.png",
+    "sha256": "9c400df9856e98b6824a33ba52b0fc4b7f9bb9348de075d64d1eeb30087a9161",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "green_glazed_terracotta",
+    "nombre": "Green Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-248-0.png",
+    "sha256": "2bf48006da310a5f31211d5e1dbe1f41dba61b0923c956cecefc7e18f13f4183",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "red_glazed_terracotta",
+    "nombre": "Red Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-249-0.png",
+    "sha256": "681263e45e2fbdb36ac5b985582e768b8cb0c08b9984890794201ef41e266382",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "black_glazed_terracotta",
+    "nombre": "Black Glazed Terracotta",
+    "grupo": "items",
+    "archivo": "items-250-0.png",
+    "sha256": "de3744f382974916e1874836656f7a4aaf811c819019fa5572902be21952af11",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "concrete",
+    "nombre": "White Concrete",
+    "grupo": "items",
+    "archivo": "items-251-0.png",
+    "sha256": "e43f8bd54b7a89768c28a3706d04534cb01e0079184374b429cee6faa26537c0",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "concrete_powder",
+    "nombre": "White Concrete Powder",
+    "grupo": "items",
+    "archivo": "items-252-0.png",
+    "sha256": "85d4e90e899c8b6b87525c658250937281837a359a0125794141cd8446f44712",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "structure_block",
+    "nombre": "Structure Block",
+    "grupo": "items",
+    "archivo": "items-255-0.png",
+    "sha256": "3773a29afc04fe808d6d45125723de04830b050d43ffd06484bf47a030e57c18",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_shovel",
+    "nombre": "Iron Shovel",
+    "grupo": "items",
+    "archivo": "items-256-0.png",
+    "sha256": "af3ff9833ab4185ee4f8f537c208fbf4ef20fe64be746d1307580f04ca0aabda",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_pickaxe",
+    "nombre": "Iron Pickaxe",
+    "grupo": "items",
+    "archivo": "items-257-0.png",
+    "sha256": "1aa66ab5d53af0196553680fdf9f8bbbf12f1fd57ea7ecab6a552043e7281111",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_axe",
+    "nombre": "Iron Axe",
+    "grupo": "items",
+    "archivo": "items-258-0.png",
+    "sha256": "33945cadb6f873ad3f7405e476040d16e9fa1303323d43c2ef8eafb6c33e037d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "flint_and_steel",
+    "nombre": "Flint and Steel",
+    "grupo": "items",
+    "archivo": "items-259-0.png",
+    "sha256": "aee60ebd91133c0dc3d419a2748bed76d32f9877c12a293acc3668f4b0a89f30",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "apple",
+    "nombre": "Apple",
+    "grupo": "items",
+    "archivo": "items-260-0.png",
+    "sha256": "c02bcfdcd120a5a6c73b118ea64f996fa778a056adf23f184d0fa5d542fad827",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "bow",
+    "nombre": "Bow",
+    "grupo": "items",
+    "archivo": "items-261-0.png",
+    "sha256": "792caae9a37fd01ca024878cf9f7cc1abafed3f7f826aab0d383a4be1c048b5c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "arrow",
+    "nombre": "Arrow",
+    "grupo": "items",
+    "archivo": "items-262-0.png",
+    "sha256": "03cd53614464edb7f20a346f4a489a22ec1088b1abdaa7b229f881b4ea0fbe22",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "coal",
+    "nombre": "Coal",
+    "grupo": "items",
+    "archivo": "items-263-0.png",
+    "sha256": "2cd39ac9346f4040ed6a33a73d652a76930734fb876f99229c469fe6b4eac88f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond",
+    "nombre": "Diamond",
+    "grupo": "items",
+    "archivo": "items-264-0.png",
+    "sha256": "9d04ede29cc10cfcbe5428997b626d2f9182de9b71bf8636624fa09d6f44c0da",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_ingot",
+    "nombre": "Iron Ingot",
+    "grupo": "items",
+    "archivo": "items-265-0.png",
+    "sha256": "f743635201451ec8dc16d3830985fe4a3cc555a332c5d16c3b15a6182c1e6799",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "gold_ingot",
+    "nombre": "Gold Ingot",
+    "grupo": "items",
+    "archivo": "items-266-0.png",
+    "sha256": "bc7d063ff288ed7160dd0c265b8ce9f47228c575423bff6cec99b4964861a9b0",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_sword",
+    "nombre": "Iron Sword",
+    "grupo": "items",
+    "archivo": "items-267-0.png",
+    "sha256": "30ac502128581a306d9b6176ddbae136485cc799c19bca9210fb3e6223494a77",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wooden_sword",
+    "nombre": "Wooden Sword",
+    "grupo": "items",
+    "archivo": "items-268-0.png",
+    "sha256": "422c73e24855b40284c7b10ffd93b408062fd11b6620645cf29b43046bdd2929",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wooden_shovel",
+    "nombre": "Wooden Shovel",
+    "grupo": "items",
+    "archivo": "items-269-0.png",
+    "sha256": "74e007f427735692b2430696c5b7406248bdff7467e0c7f7d748644bc91e4831",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wooden_pickaxe",
+    "nombre": "Wooden Pickaxe",
+    "grupo": "items",
+    "archivo": "items-270-0.png",
+    "sha256": "e18e22b329189a15f7de52b0d96c47e2132b57d89e3745342c0c30176e946bf9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wooden_axe",
+    "nombre": "Wooden Axe",
+    "grupo": "items",
+    "archivo": "items-271-0.png",
+    "sha256": "b1b37de0c3dcd19171b919b59b9b52c48ab1029726c42d7c7000c4247fbe4ea4",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stone_sword",
+    "nombre": "Stone Sword",
+    "grupo": "items",
+    "archivo": "items-272-0.png",
+    "sha256": "ba379d21e5ae6b15276ae103d3221c70c53bb4412012dd677df34041774c6287",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stone_shovel",
+    "nombre": "Stone Shovel",
+    "grupo": "items",
+    "archivo": "items-273-0.png",
+    "sha256": "eaaf9f7b1ac7e10f1755d6d08a3f602e4bf8b137c795f7c7c6001ab91a1a8b8b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stone_pickaxe",
+    "nombre": "Stone Pickaxe",
+    "grupo": "items",
+    "archivo": "items-274-0.png",
+    "sha256": "91656165e9dbfd0e89ad20dfc95b3b863ee9d44d54b44b1a0a1b9434efe0ddb0",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stone_axe",
+    "nombre": "Stone Axe",
+    "grupo": "items",
+    "archivo": "items-275-0.png",
+    "sha256": "2211ba0bfa666063ff0cf9e2566f4db52ea4571f96780eaa1111c8c3f055d829",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond_sword",
+    "nombre": "Diamond Sword",
+    "grupo": "items",
+    "archivo": "items-276-0.png",
+    "sha256": "537bff19c6b8e8786014420e58a11efdfe398df8fc65276dd306aac70231bcf8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond_shovel",
+    "nombre": "Diamond Shovel",
+    "grupo": "items",
+    "archivo": "items-277-0.png",
+    "sha256": "7f211c26699ad78fee0bd0d2cefa79fbe42d75c1d3864b0cfca8b6a9eba418fc",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond_pickaxe",
+    "nombre": "Diamond Pickaxe",
+    "grupo": "items",
+    "archivo": "items-278-0.png",
+    "sha256": "d6844d2b7360f7aa29ec00dea151d9861c60860955d0731a3bafcfdc872e29ef",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond_axe",
+    "nombre": "Diamond Axe",
+    "grupo": "items",
+    "archivo": "items-279-0.png",
+    "sha256": "beacdba4be900cdefe0f6e72d1ba841b99d4818407e1d5ac8838828cd591ad43",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stick",
+    "nombre": "Stick",
+    "grupo": "items",
+    "archivo": "items-280-0.png",
+    "sha256": "6ce73cb8fb135ea0da61232a601cb294a776cd33a5768567796e58f19fdbaf9a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "bowl",
+    "nombre": "Bowl",
+    "grupo": "items",
+    "archivo": "items-281-0.png",
+    "sha256": "cb79df36c7365950b98c3c4ce0bcbb918016fdb74ea4c319ce12d5ccfd7b3065",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "mushroom_stew",
+    "nombre": "Mushroom Stew",
+    "grupo": "items",
+    "archivo": "items-282-0.png",
+    "sha256": "494a39e375297bfab60960471271dd23c823ea68221799123af0515f0e79060a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_sword",
+    "nombre": "Golden Sword",
+    "grupo": "items",
+    "archivo": "items-283-0.png",
+    "sha256": "3ba4db2eba114d972e0cac9a4bf25aeff913e5e5f5121d92ab4163f14ddc9d8a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_shovel",
+    "nombre": "Golden Shovel",
+    "grupo": "items",
+    "archivo": "items-284-0.png",
+    "sha256": "8d7a312a16ebeb4459fc2a67a8d045bb1cb919f9921cc1f866ee1f27504590e1",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_pickaxe",
+    "nombre": "Golden Pickaxe",
+    "grupo": "items",
+    "archivo": "items-285-0.png",
+    "sha256": "a4cdaf61631c44b3185a436b2cb95881a27b8da5a5d11da11262a4e52a7d076c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_axe",
+    "nombre": "Golden Axe",
+    "grupo": "items",
+    "archivo": "items-286-0.png",
+    "sha256": "c73de3116abb86bde3d78959ac6e9156cea50442e06edd502d8556af53a192f7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "string",
+    "nombre": "String",
+    "grupo": "items",
+    "archivo": "items-287-0.png",
+    "sha256": "02853e8638ebdf6468dbbed088f4d19cc1acf37d0a3f8c7b120012a7ef55aa8d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "feather",
+    "nombre": "Feather",
+    "grupo": "items",
+    "archivo": "items-288-0.png",
+    "sha256": "ae8e2b70db6c611125c1739a51e1af802e2912f69e758fe5e926c955229d247e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "gunpowder",
+    "nombre": "Gunpowder",
+    "grupo": "items",
+    "archivo": "items-289-0.png",
+    "sha256": "ce3a0a1ec06e0e1046e6b6ddc169c7e8b42c45425f8b9990caf05707be404e69",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wooden_hoe",
+    "nombre": "Wooden Hoe",
+    "grupo": "items",
+    "archivo": "items-290-0.png",
+    "sha256": "d08ab558887fc260aabeadbb17ed9056cfdd19e969ab6d596f8bce800da0e2ab",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stone_hoe",
+    "nombre": "Stone Hoe",
+    "grupo": "items",
+    "archivo": "items-291-0.png",
+    "sha256": "b672750586afe655bb09a8c9010a025bbafacccf0426a917e8a7665a463dae58",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_hoe",
+    "nombre": "Iron Hoe",
+    "grupo": "items",
+    "archivo": "items-292-0.png",
+    "sha256": "5abc16afb112a9361a2c594ca1ec5836cb96843030de2e3afc6d33e63331b065",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond_hoe",
+    "nombre": "Diamond Hoe",
+    "grupo": "items",
+    "archivo": "items-293-0.png",
+    "sha256": "2d5b52c5ac9a319a743eb5fd298dcf9c316bcfe1eaed607a573f2de533d304ab",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_hoe",
+    "nombre": "Golden Hoe",
+    "grupo": "items",
+    "archivo": "items-294-0.png",
+    "sha256": "91ec0dcfa10c3497501e1ff7797f3a098fbf3cdd72f73d2cc88dc3034ce8391e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wheat_seeds",
+    "nombre": "Wheat Seeds",
+    "grupo": "items",
+    "archivo": "items-295-0.png",
+    "sha256": "a634b76c7b974b429c81c67085cd9d986576056fa18b06618116a4eeeba525e1",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wheat",
+    "nombre": "Wheat",
+    "grupo": "items",
+    "archivo": "items-296-0.png",
+    "sha256": "a238beb5df09e2600d1bd5dc5920766cb21ed045439c098639b25ea9a2f82b56",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "bread",
+    "nombre": "Bread",
+    "grupo": "items",
+    "archivo": "items-297-0.png",
+    "sha256": "b2180f9428d78bc41394f498503251fc3d7b422c8fb57d00db7c1e53fc5f3717",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "leather_helmet",
+    "nombre": "Leather Helmet",
+    "grupo": "items",
+    "archivo": "items-298-0.png",
+    "sha256": "083a0e5f9a8c78bbe1c5d3f478c3162bd3b7b3225f2ac27d05bccc29de908ca7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "leather_chestplate",
+    "nombre": "Leather Tunic",
+    "grupo": "items",
+    "archivo": "items-299-0.png",
+    "sha256": "c28d2550aa755478e20358d10f0ad59f096a63ac211e161614e3ad3ccdd436ee",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "leather_leggings",
+    "nombre": "Leather Pants",
+    "grupo": "items",
+    "archivo": "items-300-0.png",
+    "sha256": "3fdb44cba1a53982a6b363fa6de21a0213ae17959f39e5372a609186faa65986",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "leather_boots",
+    "nombre": "Leather Boots",
+    "grupo": "items",
+    "archivo": "items-301-0.png",
+    "sha256": "59c7ae52c206137c8d1dacc837f9c0cc4569eb2f1e89929a5b1cefa830aaf4be",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chainmail_helmet",
+    "nombre": "Chainmail Helmet",
+    "grupo": "items",
+    "archivo": "items-302-0.png",
+    "sha256": "402a1bad1d521a69059e4a8cee1e051baf186f4096fcc81c2bd478ceaa0fbe17",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chainmail_chestplate",
+    "nombre": "Chainmail Chestplate",
+    "grupo": "items",
+    "archivo": "items-303-0.png",
+    "sha256": "782161fb0019511d64dd17ae72c9597f781d12c2ca23d85a845b40a82ff296cb",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chainmail_leggings",
+    "nombre": "Chainmail Leggings",
+    "grupo": "items",
+    "archivo": "items-304-0.png",
+    "sha256": "050120fcea422c9245ed5627f86206c844312ca3d3d2616b7e0d76493fd0ec4e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chainmail_boots",
+    "nombre": "Chainmail Boots",
+    "grupo": "items",
+    "archivo": "items-305-0.png",
+    "sha256": "b265f072b3d37e985a9681db7fe009604ecb23a02c6494498159bb3e926fa450",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_helmet",
+    "nombre": "Iron Helmet",
+    "grupo": "items",
+    "archivo": "items-306-0.png",
+    "sha256": "eb85eb1718bd2ef8f3060bd2159afd689bfeb5b9fc465d44800c362e34dfe94d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_chestplate",
+    "nombre": "Iron Chestplate",
+    "grupo": "items",
+    "archivo": "items-307-0.png",
+    "sha256": "00c02cf76fceb460d696ee2e7d85aba49982cab70940e9c6db4461899cc63b1c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_leggings",
+    "nombre": "Iron Leggings",
+    "grupo": "items",
+    "archivo": "items-308-0.png",
+    "sha256": "3b88f14fccd10fb6076f5c9f88ad203324f4d46eaed84164d1a9db3b7b57049a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_boots",
+    "nombre": "Iron Boots",
+    "grupo": "items",
+    "archivo": "items-309-0.png",
+    "sha256": "130a77f51a8096989fe381617dcf286feaa7ef1d359c4c61f1ff94cd474cd8f0",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond_helmet",
+    "nombre": "Diamond Helmet",
+    "grupo": "items",
+    "archivo": "items-310-0.png",
+    "sha256": "5e1b44e6cbc8c5383c0db157d9b9a0f77cc97e1e780b3dd19f7948e53f0d293d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond_chestplate",
+    "nombre": "Diamond Chestplate",
+    "grupo": "items",
+    "archivo": "items-311-0.png",
+    "sha256": "92f20fc9d34900aad6304c66d420b1846d42632c7180cebdb25f5d3de7bee079",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond_leggings",
+    "nombre": "Diamond Leggings",
+    "grupo": "items",
+    "archivo": "items-312-0.png",
+    "sha256": "9017ff067fe4e16c8575db856662eceb6415537e9ce362ac23d12b010a23985b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond_boots",
+    "nombre": "Diamond Boots",
+    "grupo": "items",
+    "archivo": "items-313-0.png",
+    "sha256": "9b044d14033b190843a019204f4876a146c3e45e23a7ce4be445762b20de0f26",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_helmet",
+    "nombre": "Golden Helmet",
+    "grupo": "items",
+    "archivo": "items-314-0.png",
+    "sha256": "8f2127f51561994643bc9e39d898b659683b73afb6b6d6a22ace48b63db7cc67",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_chestplate",
+    "nombre": "Golden Chestplate",
+    "grupo": "items",
+    "archivo": "items-315-0.png",
+    "sha256": "34ed94a23f7f7a9286ca7d287822c3b1e0923c2aa919a53eb2395afd0a6d8ddc",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_leggings",
+    "nombre": "Golden Leggings",
+    "grupo": "items",
+    "archivo": "items-316-0.png",
+    "sha256": "e010c09b315f76e1025a98d1c96c3e5433d6b51c2db82bfcf7a817f4c6baac0e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_boots",
+    "nombre": "Golden Boots",
+    "grupo": "items",
+    "archivo": "items-317-0.png",
+    "sha256": "30c3ef3eeb3613e9fb9fc321021ec13db43a8edeca001d01b41a8275411254a3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "flint",
+    "nombre": "Flint",
+    "grupo": "items",
+    "archivo": "items-318-0.png",
+    "sha256": "1d11f2f553bdda75c6e70113192986ae0895197640a0c5c303b5e9d01e6c4109",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "porkchop",
+    "nombre": "Raw Porkchop",
+    "grupo": "items",
+    "archivo": "items-319-0.png",
+    "sha256": "8e77e960184eac731efa1b9af27f9fe037f0ffe2ebc52dd104f7d664d13733ff",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cooked_porkchop",
+    "nombre": "Cooked Porkchop",
+    "grupo": "items",
+    "archivo": "items-320-0.png",
+    "sha256": "533d2e7cfb8756f5177c93b1494ba2bd2c6e668b2d4de8465dcfab5dcd308b71",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "painting",
+    "nombre": "Painting",
+    "grupo": "items",
+    "archivo": "items-321-0.png",
+    "sha256": "f6c10c7015192fffb88c6147e937aaf392b998436ca4d6b11d6a478bbbf9f3a3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_apple",
+    "nombre": "Golden Apple",
+    "grupo": "items",
+    "archivo": "items-322-0.png",
+    "sha256": "8a4dcd46fd4b5b27e7368a2c2fc3d0889cd5251b5a493fc6809a6917df09f604",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "sign",
+    "nombre": "Sign",
+    "grupo": "items",
+    "archivo": "items-323-0.png",
+    "sha256": "9742169edb01d6e484053735d847936785346b2f0d31a9442f9708789851cda9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wooden_door",
+    "nombre": "Oak Door",
+    "grupo": "items",
+    "archivo": "items-324-0.png",
+    "sha256": "77097005f5905c3d11e4e67398aadc7c29a41ec9713df7fb72d4df83c2365911",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "bucket",
+    "nombre": "Bucket",
+    "grupo": "items",
+    "archivo": "items-325-0.png",
+    "sha256": "b7828ebc6241eae4c1101f9938504b21e2063acf91e8a36a4cb72309e25b4f59",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "water_bucket",
+    "nombre": "Water Bucket",
+    "grupo": "items",
+    "archivo": "items-326-0.png",
+    "sha256": "ebc5e85d45f11660e639e40487591cc5002731fc72b45d6effe98f29fe924937",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lava_bucket",
+    "nombre": "Lava Bucket",
+    "grupo": "items",
+    "archivo": "items-327-0.png",
+    "sha256": "11bb195dbb5e2318a49c5d57088cfa13c0de85077a51fb1e19b7229d05e66987",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "minecart",
+    "nombre": "Minecart",
+    "grupo": "items",
+    "archivo": "items-328-0.png",
+    "sha256": "22f6ec0abe2a7bed015a59c3c03e4bdfe974b3a22fcec635c7bbe07dca283f9b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "saddle",
+    "nombre": "Saddle",
+    "grupo": "items",
+    "archivo": "items-329-0.png",
+    "sha256": "ea820ec360ff266e417a5bf888cfeb0900d0e1946367874595fd6908ed51a0a3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_door",
+    "nombre": "Iron Door",
+    "grupo": "items",
+    "archivo": "items-330-0.png",
+    "sha256": "a5c44d13ce2624a30dc1e7f5fa4c5dece16caf885be102f8cf9c95db5b0232cc",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "redstone",
+    "nombre": "Redstone",
+    "grupo": "items",
+    "archivo": "items-331-0.png",
+    "sha256": "d44ada3778236264a5f2632b60f4936a29e6ec1ab0f1b5698b1329584b85acd0",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "snowball",
+    "nombre": "Snowball",
+    "grupo": "items",
+    "archivo": "items-332-0.png",
+    "sha256": "91b6678494714dc650c5be5ddcd34e7d6789897e964c085298e39f3f9aa0fd30",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "boat",
+    "nombre": "Oak Boat",
+    "grupo": "items",
+    "archivo": "items-333-0.png",
+    "sha256": "1c61a871ce7ef4d432dd8199d62bb29a979924f8f47d531533479a56fdecd3d5",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "leather",
+    "nombre": "Leather",
+    "grupo": "items",
+    "archivo": "items-334-0.png",
+    "sha256": "60e11e2770a6af4e19435eda143ec5d6bdc7179fdcfec5723ce9d3df34507a61",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "milk_bucket",
+    "nombre": "Milk Bucket",
+    "grupo": "items",
+    "archivo": "items-335-0.png",
+    "sha256": "317cdfc9c83f2f937e2db809a49602026ae7a22d3d4a5fc9ea361eeec4a3f865",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "brick",
+    "nombre": "Brick",
+    "grupo": "items",
+    "archivo": "items-336-0.png",
+    "sha256": "99c0fd5c3f7c61bfaaa6e9d903c7e5f5358fb01eb2d16a1fbbfe77e065b191ae",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "clay_ball",
+    "nombre": "Clay",
+    "grupo": "items",
+    "archivo": "items-337-0.png",
+    "sha256": "f7e3d2dee830d7c0e3c832e3ab937221cb296aa39899acfa775f37c5539debe6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "reeds",
+    "nombre": "Sugar Canes",
+    "grupo": "items",
+    "archivo": "items-338-0.png",
+    "sha256": "a34c372a0f67e56130e0833ee0fbd3f678b80c643e662902e53913071bf5a233",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "paper",
+    "nombre": "Paper",
+    "grupo": "items",
+    "archivo": "items-339-0.png",
+    "sha256": "5dd8b52f072f4873573bfc99ca0fa0a078b2ea994a2bb42a00f2df4ad41a983c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "book",
+    "nombre": "Book",
+    "grupo": "items",
+    "archivo": "items-340-0.png",
+    "sha256": "8cd1ecf0f4547c30bcdc36ad25fc7ed0c6c6b265033e4c8c8b4f62830c69b198",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "slime_ball",
+    "nombre": "Slimeball",
+    "grupo": "items",
+    "archivo": "items-341-0.png",
+    "sha256": "34956c46b767af871612ff2bb590cbb5c835272a6a507d2ba765c49ed3fbd374",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chest_minecart",
+    "nombre": "Minecart with Chest",
+    "grupo": "items",
+    "archivo": "items-342-0.png",
+    "sha256": "80c426992ee07ace1ffdd5b372aa5c3498b15c2d63a9001b68794d9826782391",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "furnace_minecart",
+    "nombre": "Minecart with Furnace",
+    "grupo": "items",
+    "archivo": "items-343-0.png",
+    "sha256": "f1eaa7cefaf33772e4c63097318ba02ee0a2c5419f7a1f19f5321308f732965e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "egg",
+    "nombre": "Egg",
+    "grupo": "items",
+    "archivo": "items-344-0.png",
+    "sha256": "29db6b90ac2b82290d326d19545a2313c37537fa7e27f7390c0d38c5a6316199",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "compass",
+    "nombre": "Compass",
+    "grupo": "items",
+    "archivo": "items-345-0.png",
+    "sha256": "be52a3e3ab93b3f9bf7fac3725a7dd3d0aebbe10005652155ccbe0c4e5420be0",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "fishing_rod",
+    "nombre": "Fishing Rod",
+    "grupo": "items",
+    "archivo": "items-346-0.png",
+    "sha256": "e3d6fc0bdc333c3b22c7aaf4a487388461727c082b3266eeb9f4e6b42c4ad413",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "clock",
+    "nombre": "Clock",
+    "grupo": "items",
+    "archivo": "items-347-0.png",
+    "sha256": "b8d692abe98d170175060f54c89d43906498893fe3355f713d96df387b4f81ef",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "glowstone_dust",
+    "nombre": "Glowstone Dust",
+    "grupo": "items",
+    "archivo": "items-348-0.png",
+    "sha256": "5fdfa4858946b5d23e5f2bc915f49a8511c1bac73006a0fa6ebf8acd40a33a26",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "fish",
+    "nombre": "Raw Fish",
+    "grupo": "items",
+    "archivo": "items-349-0.png",
+    "sha256": "813b0cdf3ba4269d6bba5787c732377832c2542066492016434df259ba951180",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cooked_fish",
+    "nombre": "Cooked Fish",
+    "grupo": "items",
+    "archivo": "items-350-0.png",
+    "sha256": "a4b40554b684f9f723c667cdf048529749d57ec0b3e76fe94afc59e98d6e3a6f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dye",
+    "nombre": "Ink Sack",
+    "grupo": "items",
+    "archivo": "items-351-0.png",
+    "sha256": "1efd63d2999dd9c01f7c652c421147d33a31b84a4d50094646f9f75001874c42",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "bone",
+    "nombre": "Bone",
+    "grupo": "items",
+    "archivo": "items-352-0.png",
+    "sha256": "48bf5b9bc6ed1f18b0784834ba78c651c698d73fc16c39869f7f020b8ae6ad50",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "sugar",
+    "nombre": "Sugar",
+    "grupo": "items",
+    "archivo": "items-353-0.png",
+    "sha256": "8c9c15e2abdc5c39c6efc44ffdd3cd82bdcdedc3e8321d9e7566f6a52f7c2ef4",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cake",
+    "nombre": "Cake",
+    "grupo": "items",
+    "archivo": "items-354-0.png",
+    "sha256": "236394762b6b2017b14374c9172dc22189d7c08d7dbf2d60d07b4b78c9fe9363",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "bed",
+    "nombre": "Bed",
+    "grupo": "items",
+    "archivo": "items-355-0.png",
+    "sha256": "3aff731b42a7cd7393832d4749bae75fbb44121e1d2516cc00bf1a9d59ba8421",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "repeater",
+    "nombre": "Redstone Repeater",
+    "grupo": "items",
+    "archivo": "items-356-0.png",
+    "sha256": "c2fef6dc672dc0fd04981b6f68a650111dcb5053b5a63aead044d84bc53906b4",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cookie",
+    "nombre": "Cookie",
+    "grupo": "items",
+    "archivo": "items-357-0.png",
+    "sha256": "e5c6a7a0adb460e0e44cfe43d90522282e533156e675643e2b38740e635b0080",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "filled_map",
+    "nombre": "Map",
+    "grupo": "items",
+    "archivo": "items-358-0.png",
+    "sha256": "855a9ec40ef1714904f3c4b5534d56c5908d7013d6c9db3c767af1d30fc370ad",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "shears",
+    "nombre": "Shears",
+    "grupo": "items",
+    "archivo": "items-359-0.png",
+    "sha256": "c423c688e1d3f178a9ec8daa6c312207decf3f80865a51f1a809514cc3b273e2",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "melon",
+    "nombre": "Melon",
+    "grupo": "items",
+    "archivo": "items-360-0.png",
+    "sha256": "fd74e5c49644d968ada8381feb3a0050a8de49c43fd46ec2d78f38dfd4149732",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "pumpkin_seeds",
+    "nombre": "Pumpkin Seeds",
+    "grupo": "items",
+    "archivo": "items-361-0.png",
+    "sha256": "ff6c49a6f201d9acc344dffecb2211542182f3bf6afa1fd7e9f015285b0e58ee",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "melon_seeds",
+    "nombre": "Melon Seeds",
+    "grupo": "items",
+    "archivo": "items-362-0.png",
+    "sha256": "48fb04504adb85f77a26e91c4eb8cc30e624d25ba4403d34fd47db2b6bd20dd4",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "beef",
+    "nombre": "Raw Beef",
+    "grupo": "items",
+    "archivo": "items-363-0.png",
+    "sha256": "37bcff2be460573c8c36c842e085effa88a45136c240bc44f0fd2fc37897fc45",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cooked_beef",
+    "nombre": "Steak",
+    "grupo": "items",
+    "archivo": "items-364-0.png",
+    "sha256": "10649ba9679be78de4d944157cf5a6b4fc7361dee22f8f92c594d1652d3650cb",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chicken",
+    "nombre": "Raw Chicken",
+    "grupo": "items",
+    "archivo": "items-365-0.png",
+    "sha256": "fd068e3aaff2574344a68e1cc0958b5b8796acc6295f676bf18c1558c0a555de",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cooked_chicken",
+    "nombre": "Cooked Chicken",
+    "grupo": "items",
+    "archivo": "items-366-0.png",
+    "sha256": "4382087dd0268c68358f7cdf7359d59711f56418a652ca9e08fb4694f86a7cc0",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "rotten_flesh",
+    "nombre": "Rotten Flesh",
+    "grupo": "items",
+    "archivo": "items-367-0.png",
+    "sha256": "84e9ce05a2d6c4d9f1d2ea109a6013943e8eecabf36cf29d8a58283cc9cf5f8a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "ender_pearl",
+    "nombre": "Ender Pearl",
+    "grupo": "items",
+    "archivo": "items-368-0.png",
+    "sha256": "88cb8ca6a9793639810e5930df4ea735c7f07b8d0cc478fdbf6c70d59f4cff0c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "blaze_rod",
+    "nombre": "Blaze Rod",
+    "grupo": "items",
+    "archivo": "items-369-0.png",
+    "sha256": "c0177d35121a225a6d43a055541f086da59398d098d2ade05c7cc7cde8f8dd4b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "ghast_tear",
+    "nombre": "Ghast Tear",
+    "grupo": "items",
+    "archivo": "items-370-0.png",
+    "sha256": "b7213806f88c397b53a4ad398fc14e40d16ca06e108c91f2e33819bc17af5f19",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "gold_nugget",
+    "nombre": "Gold Nugget",
+    "grupo": "items",
+    "archivo": "items-371-0.png",
+    "sha256": "bfb8f49046b015e2c9e9ef3adfd3ab2d123fa4f4f311e54eeefb21b85251b7c0",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "nether_wart",
+    "nombre": "Nether Wart",
+    "grupo": "items",
+    "archivo": "items-372-0.png",
+    "sha256": "cef469b4fe3dfe6a24a7f77dfa7172bac041e23d444785e716470f2d4126d19c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "potion",
+    "nombre": "Potion",
+    "grupo": "items",
+    "archivo": "items-373-0.png",
+    "sha256": "ca48e3be5936ff49598e71b188acadda69810240b949a126264644268f9c76b6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "glass_bottle",
+    "nombre": "Glass Bottle",
+    "grupo": "items",
+    "archivo": "items-374-0.png",
+    "sha256": "43c5b76161d174b5c94f3e9e114bc8d9c1626a59f097e6e3d848237bc6dd7871",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "spider_eye",
+    "nombre": "Spider Eye",
+    "grupo": "items",
+    "archivo": "items-375-0.png",
+    "sha256": "a4f9c2362afc2ed09e791c1e53dbba59ded9b824c539e40eca2a7258a0e521fc",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "fermented_spider_eye",
+    "nombre": "Fermented Spider Eye",
+    "grupo": "items",
+    "archivo": "items-376-0.png",
+    "sha256": "321487afdac8e4a67ff797bff3c48aa5503ed5235356cc94b99d7cac8e28e8bc",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "blaze_powder",
+    "nombre": "Blaze Powder",
+    "grupo": "items",
+    "archivo": "items-377-0.png",
+    "sha256": "2ff8c69a84d7529fa576fd514ca3eb40d0913bf62c2e326a496ba58ed64e152d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "magma_cream",
+    "nombre": "Magma Cream",
+    "grupo": "items",
+    "archivo": "items-378-0.png",
+    "sha256": "21eb13ed7ac74cd27368e02c17d2ee00bfa4914f3347789c1acfd29a096379e8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "brewing_stand",
+    "nombre": "Brewing Stand",
+    "grupo": "items",
+    "archivo": "items-379-0.png",
+    "sha256": "88db571a7f7ffbc2fd0ff1efe0122d97111189838f336b65acdd2b6de709abcf",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cauldron",
+    "nombre": "Cauldron",
+    "grupo": "items",
+    "archivo": "items-380-0.png",
+    "sha256": "6486fc23dceb7f6282b1744b3f915bdb7e8a935cd2b0296e55fbdbd67f18c81c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "ender_eye",
+    "nombre": "Eye of Ender",
+    "grupo": "items",
+    "archivo": "items-381-0.png",
+    "sha256": "1d85913ed44c1fd2858f8a26ed27dce6d326df4db51675bafbd17a2ff4cba974",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "speckled_melon",
+    "nombre": "Glistering Melon",
+    "grupo": "items",
+    "archivo": "items-382-0.png",
+    "sha256": "eeaba2a2ffa61a5e5fe9af8380d5ca64ce354eb4def93b5ad190f0a7507d0995",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "experience_bottle",
+    "nombre": "Bottle o' Enchanting",
+    "grupo": "items",
+    "archivo": "items-384-0.png",
+    "sha256": "366ae08ea78f38db9cabb0b5693636cf9d29fa9426acb7471f3ca06e2d1ab77f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "fire_charge",
+    "nombre": "Fire Charge",
+    "grupo": "items",
+    "archivo": "items-385-0.png",
+    "sha256": "e896e97bb32eecd07a5221ecd64ecb05d8f342f93db1ad89c4c0cacf003caed8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "writable_book",
+    "nombre": "Book and Quill",
+    "grupo": "items",
+    "archivo": "items-386-0.png",
+    "sha256": "6b316ad5378312545ce5e4638743d18055c866e56683d223e59b13dbd9b32b0e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "written_book",
+    "nombre": "Written Book",
+    "grupo": "items",
+    "archivo": "items-387-0.png",
+    "sha256": "62d63e9fb4b45eac969235ce6a786e9d26b1f7eeccc45c698b3dd1a1a336decf",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "emerald",
+    "nombre": "Emerald",
+    "grupo": "items",
+    "archivo": "items-388-0.png",
+    "sha256": "46befadddb642e423f9f7487ae6886a230c1d4af0af94f2797bfd16dfa427a19",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "item_frame",
+    "nombre": "Item Frame",
+    "grupo": "items",
+    "archivo": "items-389-0.png",
+    "sha256": "e7699913425de475913cbdb120388cacaf401d617b2a1e19bcd5bd4b04ef906d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "flower_pot",
+    "nombre": "Flower Pot",
+    "grupo": "items",
+    "archivo": "items-390-0.png",
+    "sha256": "6fefd5ca13716603ef02f0313900c1bcf0ecad6d1c74803b50dc435c7991e6c3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "carrot",
+    "nombre": "Carrot",
+    "grupo": "items",
+    "archivo": "items-391-0.png",
+    "sha256": "b05606b5ebe4267602beb661f64c8e9dbb42726807a94be1e810a347dbac09e0",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "potato",
+    "nombre": "Potato",
+    "grupo": "items",
+    "archivo": "items-392-0.png",
+    "sha256": "b3356b2bfcd0de7960a49d1f793c01fff0172ddf95079ff316a8894389c3da53",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "baked_potato",
+    "nombre": "Baked Potato",
+    "grupo": "items",
+    "archivo": "items-393-0.png",
+    "sha256": "c4e9a87d211e2fd7eb6396e2eeba350dc9968ed10dbd63af5936aec6c04078da",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "poisonous_potato",
+    "nombre": "Poisonous Potato",
+    "grupo": "items",
+    "archivo": "items-394-0.png",
+    "sha256": "03cfbae9ddd8a3d05c7865c2d3a54caf4fc41ef10bf8f6efb96b81ce4d115a1d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "map",
+    "nombre": "Empty Map",
+    "grupo": "items",
+    "archivo": "items-395-0.png",
+    "sha256": "f7f8f90b9e4e7646e7bfbe46c7b185bc91d44572eecd74637f9ee54cdd4594ad",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_carrot",
+    "nombre": "Golden Carrot",
+    "grupo": "items",
+    "archivo": "items-396-0.png",
+    "sha256": "2dcb207d598c386f6fffc2325c0c5f9fb5e2e11573a224a20a6e5ccbd470b756",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "skull",
+    "nombre": "Mob Head (Skeleton)",
+    "grupo": "items",
+    "archivo": "items-397-0.png",
+    "sha256": "b425d6dbffb27f491442cc4cb6732531a023326598e0f909bfb49d684fe582b3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "carrot_on_a_stick",
+    "nombre": "Carrot on a Stick",
+    "grupo": "items",
+    "archivo": "items-398-0.png",
+    "sha256": "32f253b7918fca6c4f4bb250284ec80b64ecc391502a78b7dc6c36ff4153b09c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "nether_star",
+    "nombre": "Nether Star",
+    "grupo": "items",
+    "archivo": "items-399-0.png",
+    "sha256": "ec0bacbfac00adb42202ee4280eb2043da7954243043bb3f19c85b7e8b24c867",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "pumpkin_pie",
+    "nombre": "Pumpkin Pie",
+    "grupo": "items",
+    "archivo": "items-400-0.png",
+    "sha256": "bd83c8e698c57ac4f1c32a7e9d504f80e3f4a97796735c904ff1b40adcdab6a7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "fireworks",
+    "nombre": "Firework Rocket",
+    "grupo": "items",
+    "archivo": "items-401-0.png",
+    "sha256": "3a76583c451b4a01c57618f04de805e51a80d769c0ff42053b429ec06b2ed806",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "firework_charge",
+    "nombre": "Firework Star",
+    "grupo": "items",
+    "archivo": "items-402-0.png",
+    "sha256": "c98015d3c8912cc78e5b638b3be7b026cf50903a456c9f56866d59842aec1cf8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "enchanted_book",
+    "nombre": "Enchanted Book",
+    "grupo": "items",
+    "archivo": "items-403-0.png",
+    "sha256": "adb9960d7ff27c1edb8f2248370efeb749a38edac2707575bb5950ae5bc5f8f4",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "comparator",
+    "nombre": "Redstone Comparator",
+    "grupo": "items",
+    "archivo": "items-404-0.png",
+    "sha256": "55d168bf471f12cdaabe992614ded303adcc9efb337a29ddb3a74af70420fde6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "netherbrick",
+    "nombre": "Nether Brick",
+    "grupo": "items",
+    "archivo": "items-405-0.png",
+    "sha256": "653fd44346c22c3001d91850b09dbc3f89e9cd148a1d47d00a78e167115d8825",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "quartz",
+    "nombre": "Nether Quartz",
+    "grupo": "items",
+    "archivo": "items-406-0.png",
+    "sha256": "be7670d179116603bd894e9e7c7e4e4409319045300542dd0aba308c5255b8e6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "tnt_minecart",
+    "nombre": "Minecart with TNT",
+    "grupo": "items",
+    "archivo": "items-407-0.png",
+    "sha256": "0afb3d8486b8ee11009c1aeacc633d997b2e5d95d743882752f1fa0d279d6606",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "hopper_minecart",
+    "nombre": "Minecart with Hopper",
+    "grupo": "items",
+    "archivo": "items-408-0.png",
+    "sha256": "002645caa2edeac65bf0917b6ef80087e511dd91c901562b8f2f6842e99ad2d1",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "prismarine_shard",
+    "nombre": "Prismarine Shard",
+    "grupo": "items",
+    "archivo": "items-409-0.png",
+    "sha256": "784a0ec4ab37a5c98a30e1859ad9fa741c867519301669a8f633fcb3180dd2a6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "prismarine_crystals",
+    "nombre": "Prismarine Crystals",
+    "grupo": "items",
+    "archivo": "items-410-0.png",
+    "sha256": "10d02da01b4b3fff946c2fcdaa2744e5d072a9174f062cb8f818d1487ad0a509",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "rabbit",
+    "nombre": "Raw Rabbit",
+    "grupo": "items",
+    "archivo": "items-411-0.png",
+    "sha256": "a2ed386c6478c4178fea71c1c2c999e31208b1f99a8e5bd356f05fd7ea900921",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cooked_rabbit",
+    "nombre": "Cooked Rabbit",
+    "grupo": "items",
+    "archivo": "items-412-0.png",
+    "sha256": "d3b2d32820c877b0e3279494386914d0bc9f3f92a8075235868bc3c252b0b189",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "rabbit_stew",
+    "nombre": "Rabbit Stew",
+    "grupo": "items",
+    "archivo": "items-413-0.png",
+    "sha256": "1ff012011c4b0e040064f3d4540223ca787ac3a3d28ad2dbe68e4619048c3167",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "rabbit_foot",
+    "nombre": "Rabbit's Foot",
+    "grupo": "items",
+    "archivo": "items-414-0.png",
+    "sha256": "3633033d53eadfe4a436284d9ebd0f9f9944052a0d19537dc46e53dd62215d72",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "rabbit_hide",
+    "nombre": "Rabbit Hide",
+    "grupo": "items",
+    "archivo": "items-415-0.png",
+    "sha256": "0b9e8a02a1466be09c958f7edd78560882c4bd0dae07f1cecc3a6a2b68eae4ba",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "armor_stand",
+    "nombre": "Armor Stand",
+    "grupo": "items",
+    "archivo": "items-416-0.png",
+    "sha256": "6dc1e58f83b27f4396ca4ef85247b59e107d3982b30da24034e3d188736c71c9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_horse_armor",
+    "nombre": "Iron Horse Armor",
+    "grupo": "items",
+    "archivo": "items-417-0.png",
+    "sha256": "af255afd18ee2472211ff5361ab871c3384003ee09f3a9f388ec7d8221d0e640",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "golden_horse_armor",
+    "nombre": "Golden Horse Armor",
+    "grupo": "items",
+    "archivo": "items-418-0.png",
+    "sha256": "c9f4b1aa4947dc8851925e6060bb44db425a63278b10b5989ee7e7d33f6b4693",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "diamond_horse_armor",
+    "nombre": "Diamond Horse Armor",
+    "grupo": "items",
+    "archivo": "items-419-0.png",
+    "sha256": "0f1fdf13f2f2ec55fb5865e284df19e00e4fc9b81a0ced109d29f3bcc7236f73",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lead",
+    "nombre": "Lead",
+    "grupo": "items",
+    "archivo": "items-420-0.png",
+    "sha256": "edcb84281a43906cad421047e5ceb2f0e0f3886b410ba1055032d52aa7a38d84",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "name_tag",
+    "nombre": "Name Tag",
+    "grupo": "items",
+    "archivo": "items-421-0.png",
+    "sha256": "6653565998402996c0dbc5527b4bf4dc6058937daec05f9e41ff6d2d35cd4bb7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "command_block_minecart",
+    "nombre": "Minecart with Command Block",
+    "grupo": "items",
+    "archivo": "items-422-0.png",
+    "sha256": "689e8a5d2b3541d14e4351c2e0c9d46a8948aaf8edd48691c73bfd85bc542d91",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "mutton",
+    "nombre": "Raw Mutton",
+    "grupo": "items",
+    "archivo": "items-423-0.png",
+    "sha256": "2086d9e3d3ba5f177fd6b56673295dda0f02447fb93ac7a82694a80d0445d54f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cooked_mutton",
+    "nombre": "Cooked Mutton",
+    "grupo": "items",
+    "archivo": "items-424-0.png",
+    "sha256": "91b2480df3e0c50951bfc5bdd564445b2fb4061889d88a2daca25bc0c4b03df8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "banner",
+    "nombre": "Banner",
+    "grupo": "items",
+    "archivo": "items-425-0.png",
+    "sha256": "b7f35c75d532af686b1a44e740e5d741ca99a28efd9bf2c7ea7fdd3a13b26105",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "end_crystal",
+    "nombre": "End Crystal",
+    "grupo": "items",
+    "archivo": "items-426-0.png",
+    "sha256": "4de40c67237a05557346356753c5c68dc1104d94e6414e616022c74653d65ef9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "spruce_door",
+    "nombre": "Spruce Door",
+    "grupo": "items",
+    "archivo": "items-427-0.png",
+    "sha256": "fc356819f25d046c474e8b6a872fa2daad8dbac04d0e6e2f81be073c076fb52f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "birch_door",
+    "nombre": "Birch Door",
+    "grupo": "items",
+    "archivo": "items-428-0.png",
+    "sha256": "e03e9fcd35104aebbe5a22b2160fd7b69db60f3fd6cca5c21d945886b61c400a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "jungle_door",
+    "nombre": "Jungle Door",
+    "grupo": "items",
+    "archivo": "items-429-0.png",
+    "sha256": "26a9038b9ce9663f14a3eac2c8bebbab4df3c92965589c9031867ae82c8a2bb5",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "acacia_door",
+    "nombre": "Acacia Door",
+    "grupo": "items",
+    "archivo": "items-430-0.png",
+    "sha256": "55b278601df1f151fe71fc90fbc23eba5247da7aba86171a8f6519bd11a5f896",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dark_oak_door",
+    "nombre": "Dark Oak Door",
+    "grupo": "items",
+    "archivo": "items-431-0.png",
+    "sha256": "b3c17025809a4e738a969624f6d8221ca6a962726893d5feab0f123f810cc9c5",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chorus_fruit",
+    "nombre": "Chorus Fruit",
+    "grupo": "items",
+    "archivo": "items-432-0.png",
+    "sha256": "a647a576270f6110a3cb206ea9d78a23bd7cea58a1e1d5711ce1307d4ea87c78",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "popped_chorus_fruit",
+    "nombre": "Popped Chorus Fruit",
+    "grupo": "items",
+    "archivo": "items-433-0.png",
+    "sha256": "4a12e731be79252305cec92f01f20e2547520710e3ef4e3d4a83f2533089bb65",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "beetroot",
+    "nombre": "Beetroot",
+    "grupo": "items",
+    "archivo": "items-434-0.png",
+    "sha256": "520b7d72df7ee43919e1bf14e23f9bf90e3e38c5b6cdbf99db46b29b0fecabb9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "beetroot_seeds",
+    "nombre": "Beetroot Seeds",
+    "grupo": "items",
+    "archivo": "items-435-0.png",
+    "sha256": "de633c87ee2e4c6d198d10baf2a26f8148a9a936f5912e1fa537593f0be08f76",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "beetroot_soup",
+    "nombre": "Beetroot Soup",
+    "grupo": "items",
+    "archivo": "items-436-0.png",
+    "sha256": "144da929ef449fccafe9466a8a76799c07ad2e3a557bfcab4db68d130b7d4322",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dragon_breath",
+    "nombre": "Dragon's Breath",
+    "grupo": "items",
+    "archivo": "items-437-0.png",
+    "sha256": "17ae820fefceab0b5209d35863a3f34ea26c78271d2c3ef91addee920ace15a7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "splash_potion",
+    "nombre": "Splash Potion",
+    "grupo": "items",
+    "archivo": "items-438-0.png",
+    "sha256": "7d5aceab6e36b4abeed54e7bcf0bf64cac6d0a02f4b0031c8c59f9ae29137808",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "spectral_arrow",
+    "nombre": "Spectral Arrow",
+    "grupo": "items",
+    "archivo": "items-439-0.png",
+    "sha256": "1ddd0688dd19a53eaa694cbd7c902a4d1157564e7961d425d7838a15ba8eada7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "tipped_arrow",
+    "nombre": "Tipped Arrow",
+    "grupo": "items",
+    "archivo": "items-440-0.png",
+    "sha256": "2243b0154453c0db2c4ce8bc8b7502033fbcb2ae0bc1d52635b668fa4ed7e7b7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "lingering_potion",
+    "nombre": "Lingering Potion",
+    "grupo": "items",
+    "archivo": "items-441-0.png",
+    "sha256": "27b3f6b984cb04f88aad817c5f094321f739967b114cc6def82f8457efe3a2f8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "shield",
+    "nombre": "Shield",
+    "grupo": "items",
+    "archivo": "items-442-0.png",
+    "sha256": "15ea65a5a6e6636492458fb37481e7c1fb536a3ea832caed8291b543bce8a0cd",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "elytra",
+    "nombre": "Elytra",
+    "grupo": "items",
+    "archivo": "items-443-0.png",
+    "sha256": "cc90a03fb7f68ee7b3ea9903f75b255d09ae2d35353d5ce7a1a1deb132606953",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "spruce_boat",
+    "nombre": "Spruce Boat",
+    "grupo": "items",
+    "archivo": "items-444-0.png",
+    "sha256": "8b1b48f5e6fcf62179f735fc6056270e7dea252bfb9f299aa45026a980532c7b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "birch_boat",
+    "nombre": "Birch Boat",
+    "grupo": "items",
+    "archivo": "items-445-0.png",
+    "sha256": "575e9eb83d0d7d1f4e26fc412bf1336bbe72c44cb545cd6e6c58f243f2b9780c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "jungle_boat",
+    "nombre": "Jungle Boat",
+    "grupo": "items",
+    "archivo": "items-446-0.png",
+    "sha256": "baa9b0f9e44a8084e525732f54e2a5d939d2c57e7ccca18a891ec3dc5ebdd24c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "acacia_boat",
+    "nombre": "Acacia Boat",
+    "grupo": "items",
+    "archivo": "items-447-0.png",
+    "sha256": "708400a7ed838893dec9f97f15af40f36c56c88295cafba0021e690d0ea1a505",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dark_oak_boat",
+    "nombre": "Dark Oak Boat",
+    "grupo": "items",
+    "archivo": "items-448-0.png",
+    "sha256": "7b7495d94b33787700a142d11280efc54cd4c8ff69dc4d87c94a0483e546da1b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "totem_of_undying",
+    "nombre": "Totem of Undying",
+    "grupo": "items",
+    "archivo": "items-449-0.png",
+    "sha256": "14d49c55d38deb3c8ddbd54fb72db2cdfde714d1d959df067364a33a1e194982",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "shulker_shell",
+    "nombre": "Shulker Shell",
+    "grupo": "items",
+    "archivo": "items-450-0.png",
+    "sha256": "08bcd34870a735838da98eea7982820e54d810d7a1f1892a6c174e7d504300d2",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "iron_nugget",
+    "nombre": "Iron Nugget",
+    "grupo": "items",
+    "archivo": "items-452-0.png",
+    "sha256": "3dc4ebb3aff3aabb41230e79426a446aec3fb7193faba06cd5cee26d777400c2",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "knowledge_book",
+    "nombre": "Knowledge Book",
+    "grupo": "items",
+    "archivo": "items-453-0.png",
+    "sha256": "bf59b8bd2146187ebedf95ac196a92a9a1bf23512e3b82ab07029266461c5f32",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "record_13",
+    "nombre": "13 Disc",
+    "grupo": "items",
+    "archivo": "items-2256-0.png",
+    "sha256": "8930f16bb33292e2b9afcbfae0c830314a6bfa7621a0bc81b85305f7041edec1",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "record_cat",
+    "nombre": "Cat Disc",
+    "grupo": "items",
+    "archivo": "items-2257-0.png",
+    "sha256": "f92ef02aec70b005dcd7c919853b54a6243d34113dff3ee211e979fd998f48e1",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "record_blocks",
+    "nombre": "Blocks Disc",
+    "grupo": "items",
+    "archivo": "items-2258-0.png",
+    "sha256": "e44ce09547e4121662a5cff3f8c614e8e9e1c10874025debd7bf12935d490ed4",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "record_chirp",
+    "nombre": "Chirp Disc",
+    "grupo": "items",
+    "archivo": "items-2259-0.png",
+    "sha256": "5c80af922e73fbb060f9fdde7a7196395eade560073edc2a12068e20f72001a3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "record_far",
+    "nombre": "Far Disc",
+    "grupo": "items",
+    "archivo": "items-2260-0.png",
+    "sha256": "eeb2a4d2f8184138dc92b0cc91cb0ccecae4d794a587d896ceb3d71d59489e88",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "record_mall",
+    "nombre": "Mall Disc",
+    "grupo": "items",
+    "archivo": "items-2261-0.png",
+    "sha256": "4d751d5f0c068fafb057243987e7f6b4e4828f7ff5f5928dea6d665989c6ad0f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "record_mellohi",
+    "nombre": "Mellohi Disc",
+    "grupo": "items",
+    "archivo": "items-2262-0.png",
+    "sha256": "addd79d07b4f58f44d4c7587a017efc13e9207d70783ecc16fc3aa9933440c85",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "record_stal",
+    "nombre": "Stal Disc",
+    "grupo": "items",
+    "archivo": "items-2263-0.png",
+    "sha256": "248a54ab136979bc86a14c82f70ec19f64e8ffcd2230f3fa78c29875362f6a32",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "record_strad",
+    "nombre": "Strad Disc",
+    "grupo": "items",
+    "archivo": "items-2264-0.png",
+    "sha256": "754b2033eeeeb092c49d55dcf78af29e48e5a65c89131fc2e4ca67986a27e026",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "record_ward",
+    "nombre": "Ward Disc",
+    "grupo": "items",
+    "archivo": "items-2265-0.png",
+    "sha256": "2e37694d11345c83e7ecaae049569710a5434359cc7412c04095e9712c07e6c9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "record_11",
+    "nombre": "11 Disc",
+    "grupo": "items",
+    "archivo": "items-2266-0.png",
+    "sha256": "4f1ebe5fd30d2c93b6b6c99ac4b5c21983931621751f82fb4a0654116cbf7e2c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "record_wait",
+    "nombre": "Wait Disc",
+    "grupo": "items",
+    "archivo": "items-2267-0.png",
+    "sha256": "4cdcc23c60ad113451737b2cfab5aa8ebf6cfad54b772d5258c9c06be3bc2564",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "item",
+    "nombre": "Dropped Item",
+    "grupo": "entities",
+    "archivo": "entities-1.png",
+    "sha256": "bccc40438fd848370a140e018bb29c9754ff8b1c87af73117af0a6f2c559dd2e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "xp_orb",
+    "nombre": "Experience Orb",
+    "grupo": "entities",
+    "archivo": "entities-2.png",
+    "sha256": "a046f07115b9686de33c8a8fcf45280fadfc8d7d274bd74c9b390b4658f2e647",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "area_effect_cloud",
+    "nombre": "Area Effect Cloud",
+    "grupo": "entities",
+    "archivo": "entities-3.png",
+    "sha256": "2e7ff00421c63f5f3078eccd4118457b0f2d92fc6b2133b0693b281ed5768119",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "elder_guardian",
+    "nombre": "Elder Guardian",
+    "grupo": "entities",
+    "archivo": "entities-4.png",
+    "sha256": "dd36a9f973f1bcd8f00f6531fea4713c43e935874a8c6c6d7fd8abe00fd94896",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wither_skeleton",
+    "nombre": "Wither Skeleton",
+    "grupo": "entities",
+    "archivo": "entities-5.png",
+    "sha256": "55573fa1f24afde6e039ac75a5aef701e87ecac05854f112a4aa1d1586a58374",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "stray",
+    "nombre": "Stray",
+    "grupo": "entities",
+    "archivo": "entities-6.png",
+    "sha256": "ec7ecb999c5b4c21d6526cc0e76589a120ed4cb82506aeb4d4800132a0705000",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "egg",
+    "nombre": "Egg",
+    "grupo": "entities",
+    "archivo": "entities-7.png",
+    "sha256": "401fa6938896879488d29a2e957bb4922cbe9e50aa1838e6fe3dcce7465e022f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "leash_knot",
+    "nombre": "Lead Knot",
+    "grupo": "entities",
+    "archivo": "entities-8.png",
+    "sha256": "edcb84281a43906cad421047e5ceb2f0e0f3886b410ba1055032d52aa7a38d84",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "painting",
+    "nombre": "Painting",
+    "grupo": "entities",
+    "archivo": "entities-9.png",
+    "sha256": "f6c10c7015192fffb88c6147e937aaf392b998436ca4d6b11d6a478bbbf9f3a3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "arrow",
+    "nombre": "Arrow",
+    "grupo": "entities",
+    "archivo": "entities-10.png",
+    "sha256": "03cd53614464edb7f20a346f4a489a22ec1088b1abdaa7b229f881b4ea0fbe22",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "snowball",
+    "nombre": "Snowball",
+    "grupo": "entities",
+    "archivo": "entities-11.png",
+    "sha256": "91b6678494714dc650c5be5ddcd34e7d6789897e964c085298e39f3f9aa0fd30",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "fireball",
+    "nombre": "Ghast Fireball",
+    "grupo": "entities",
+    "archivo": "entities-12.png",
+    "sha256": "e896e97bb32eecd07a5221ecd64ecb05d8f342f93db1ad89c4c0cacf003caed8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "small_fireball",
+    "nombre": "Blaze Fireball",
+    "grupo": "entities",
+    "archivo": "entities-13.png",
+    "sha256": "e896e97bb32eecd07a5221ecd64ecb05d8f342f93db1ad89c4c0cacf003caed8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "ender_pearl",
+    "nombre": "Ender Pearl",
+    "grupo": "entities",
+    "archivo": "entities-14.png",
+    "sha256": "88cb8ca6a9793639810e5930df4ea735c7f07b8d0cc478fdbf6c70d59f4cff0c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "eye_of_ender_signal",
+    "nombre": "Eye of Ender",
+    "grupo": "entities",
+    "archivo": "entities-15.png",
+    "sha256": "1d85913ed44c1fd2858f8a26ed27dce6d326df4db51675bafbd17a2ff4cba974",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "potion",
+    "nombre": "Splash Potion",
+    "grupo": "entities",
+    "archivo": "entities-16.png",
+    "sha256": "2df7fe0519a89bfa047b8cfe30a0a2ecc5a375b8d75fb82a48e73eeb43cfb419",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "xp_bottle",
+    "nombre": "Bottle o' Enchanting",
+    "grupo": "entities",
+    "archivo": "entities-17.png",
+    "sha256": "7fb93bb8286a07d678fbb560bf922a4daca3657a014dee1076247720f26d722d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "item_frame",
+    "nombre": "Item Frame",
+    "grupo": "entities",
+    "archivo": "entities-18.png",
+    "sha256": "e7699913425de475913cbdb120388cacaf401d617b2a1e19bcd5bd4b04ef906d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wither_skull",
+    "nombre": "Wither Skull",
+    "grupo": "entities",
+    "archivo": "entities-19.png",
+    "sha256": "84726ac2e80602c870bf920664072f7553a10471b66ccfa91aa1b2b76f5059af",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "tnt",
+    "nombre": "Primed TNT",
+    "grupo": "entities",
+    "archivo": "entities-20.png",
+    "sha256": "6074419a7adb66528c3d39e31ee0c70021a9fa5fe458872049d565223d1326ae",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "falling_block",
+    "nombre": "Falling Block",
+    "grupo": "entities",
+    "archivo": "entities-21.png",
+    "sha256": "d9fda610dfdc174972d5defcb60bcc631456afe814d61143615b3d9db3a840e9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "fireworks_rocket",
+    "nombre": "Firework Rocket",
+    "grupo": "entities",
+    "archivo": "entities-22.png",
+    "sha256": "3a76583c451b4a01c57618f04de805e51a80d769c0ff42053b429ec06b2ed806",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "husk",
+    "nombre": "Husk",
+    "grupo": "entities",
+    "archivo": "entities-23.png",
+    "sha256": "50e74026fb4bbb57e404812e05e783da697946b634ffcbfbc32eb3a9063cdcb6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "spectral_arrow",
+    "nombre": "Spectral Arrow",
+    "grupo": "entities",
+    "archivo": "entities-24.png",
+    "sha256": "98fbae2f5b45014aba7a404f5ed21ab633f84bece8c55b8234e2af4534a89f9b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "shulker_bullet",
+    "nombre": "Shulker Bullet",
+    "grupo": "entities",
+    "archivo": "entities-25.png",
+    "sha256": "9dd0c02411ff3b452a048e92fdc5bc997a856282db742e385525919fdd1c81c0",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "dragon_fireball",
+    "nombre": "Dragon Fireball",
+    "grupo": "entities",
+    "archivo": "entities-26.png",
+    "sha256": "4de976f3def00eaee87f25c88fa51b832f02e46a7f11aae83f96d8666cd81b61",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "zombie_villager",
+    "nombre": "Zombie Villager",
+    "grupo": "entities",
+    "archivo": "entities-27.png",
+    "sha256": "6c44c76bc3dd062118e2f03f28e385a0dd894388cf7a10ec9b33b94a8f75f0c6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "skeleton_horse",
+    "nombre": "Skeleton Horse",
+    "grupo": "entities",
+    "archivo": "entities-28.png",
+    "sha256": "343e8938aa8ecf62fbd40e8b410b8053affad347d481ab6efb3a82cb770f5793",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "zombie_horse",
+    "nombre": "Zombie Horse",
+    "grupo": "entities",
+    "archivo": "entities-29.png",
+    "sha256": "0200b457d3da73feb36bac34ff68d22b7921c848afd7dde5a5700678fc553478",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "armor_stand",
+    "nombre": "Armor Stand",
+    "grupo": "entities",
+    "archivo": "entities-30.png",
+    "sha256": "6dc1e58f83b27f4396ca4ef85247b59e107d3982b30da24034e3d188736c71c9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "donkey",
+    "nombre": "Donkey",
+    "grupo": "entities",
+    "archivo": "entities-31.png",
+    "sha256": "e495df6cc0c862ebec0287656ef65fc2f0e8c8570ad6128eab9ff75efb3de27c",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "mule",
+    "nombre": "Mule",
+    "grupo": "entities",
+    "archivo": "entities-32.png",
+    "sha256": "e8e92783c8b01606bad2eb13276b0c50905b0edc3d45355f18aed96b2452d736",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "evocation_fangs",
+    "nombre": "Evocation Fangs",
+    "grupo": "entities",
+    "archivo": "entities-33.png",
+    "sha256": "d34cf1d0b8738d911c01f79eda39e95f7eccda259077e01ed285b5c8a9cb1a84",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "evocation_illager",
+    "nombre": "Evoker",
+    "grupo": "entities",
+    "archivo": "entities-34.png",
+    "sha256": "110a78aeea26f0eecbfb5d5ab9f5d41ea0fc8ecc5101ab07e6e3351d58e9188a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "vex",
+    "nombre": "Vex",
+    "grupo": "entities",
+    "archivo": "entities-35.png",
+    "sha256": "802acf5b20281cfa09cdf18eea96ee8c2d5fcf395534d45a6904b30be23fcf57",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "vindication_illager",
+    "nombre": "Vindicator",
+    "grupo": "entities",
+    "archivo": "entities-36.png",
+    "sha256": "f8640facd7bc0f3870b81be05bfd4ddb26540cb809deaa3ec552331c7574c053",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "illusion_illager",
+    "nombre": "Illusioner",
+    "grupo": "entities",
+    "archivo": "entities-37.png",
+    "sha256": "0b6501032d5c47e6c4e09cb8ba51cadd7b54433bf2e456d7e81354c19a1ed72a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "commandblock_minecart",
+    "nombre": "Minecart with Command Block",
+    "grupo": "entities",
+    "archivo": "entities-40.png",
+    "sha256": "689e8a5d2b3541d14e4351c2e0c9d46a8948aaf8edd48691c73bfd85bc542d91",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "boat",
+    "nombre": "Boat",
+    "grupo": "entities",
+    "archivo": "entities-41.png",
+    "sha256": "af99620a72ea8672a7f48f9c33ebad4b45d536a7b13b75cbc2425538d523239b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "minecart",
+    "nombre": "Minecart",
+    "grupo": "entities",
+    "archivo": "entities-42.png",
+    "sha256": "22f6ec0abe2a7bed015a59c3c03e4bdfe974b3a22fcec635c7bbe07dca283f9b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chest_minecart",
+    "nombre": "Storage Minecart",
+    "grupo": "entities",
+    "archivo": "entities-43.png",
+    "sha256": "80c426992ee07ace1ffdd5b372aa5c3498b15c2d63a9001b68794d9826782391",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "furnace_minecart",
+    "nombre": "Powered Minecart",
+    "grupo": "entities",
+    "archivo": "entities-44.png",
+    "sha256": "f1eaa7cefaf33772e4c63097318ba02ee0a2c5419f7a1f19f5321308f732965e",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "tnt_minecart",
+    "nombre": "Minecart with TNT",
+    "grupo": "entities",
+    "archivo": "entities-45.png",
+    "sha256": "0afb3d8486b8ee11009c1aeacc633d997b2e5d95d743882752f1fa0d279d6606",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "hopper_minecart",
+    "nombre": "Minecart with Hopper",
+    "grupo": "entities",
+    "archivo": "entities-46.png",
+    "sha256": "002645caa2edeac65bf0917b6ef80087e511dd91c901562b8f2f6842e99ad2d1",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "spawner_minecart",
+    "nombre": "Minecart with Spawner",
+    "grupo": "entities",
+    "archivo": "entities-47.png",
+    "sha256": "247acbc48805966ab142b62486621002a88235f79392ccefa7d2742ad1421320",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "creeper",
+    "nombre": "Creeper",
+    "grupo": "entities",
+    "archivo": "entities-50.png",
+    "sha256": "fbe0ca3d082a79ca92b377a2c64523e957755e2b0b7d2ae8fcea12a5e95f885d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "skeleton",
+    "nombre": "Skeleton",
+    "grupo": "entities",
+    "archivo": "entities-51.png",
+    "sha256": "c52c9436c19794d482f77a5bacb6a879c1655247b15d0d7b9f593730bc461b7b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "spider",
+    "nombre": "Spider",
+    "grupo": "entities",
+    "archivo": "entities-52.png",
+    "sha256": "6d5de39a0d3314c890ec8a5ee82e6e5cc9baecce0e9e37bebfd8c7fadb7be836",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "giant",
+    "nombre": "Giant Zombie",
+    "grupo": "entities",
+    "archivo": "entities-53.png",
+    "sha256": "4a674f10b7c3ddb89544ee43fcbee8202879d07529ea48c7e67022a0b32a2352",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "zombie",
+    "nombre": "Zombie",
+    "grupo": "entities",
+    "archivo": "entities-54.png",
+    "sha256": "4a674f10b7c3ddb89544ee43fcbee8202879d07529ea48c7e67022a0b32a2352",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "slime",
+    "nombre": "Slime",
+    "grupo": "entities",
+    "archivo": "entities-55.png",
+    "sha256": "2f5ef48b06c5a933fc3bf762284b5300ff636cf1c246ccfc791fa93990efe231",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "ghast",
+    "nombre": "Ghast",
+    "grupo": "entities",
+    "archivo": "entities-56.png",
+    "sha256": "83d9211f9e80d275fe31008090367f7c3313be39a8d6dde5fec946edc954ab62",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "zombie_pigman",
+    "nombre": "Zombie Pigman",
+    "grupo": "entities",
+    "archivo": "entities-57.png",
+    "sha256": "9739bca6de551c66ddef0f9aac6acaada663ae9d115652b30950a03657d771af",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "enderman",
+    "nombre": "Enderman",
+    "grupo": "entities",
+    "archivo": "entities-58.png",
+    "sha256": "aaab1efcb23689cc99fc4459888bc95681911b8efd8ae3b8b0458a0f2fddb299",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cave_spider",
+    "nombre": "Cave Spider",
+    "grupo": "entities",
+    "archivo": "entities-59.png",
+    "sha256": "61b3c76b97e1fc999f5eccc57877ddbe736f85137f8cf97fe14f48e95d1d739a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "silverfish",
+    "nombre": "Silverfish",
+    "grupo": "entities",
+    "archivo": "entities-60.png",
+    "sha256": "81529e84a995648ba7638d43a3e8e2985b0fec50ca45568519116bed4d84263d",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "blaze",
+    "nombre": "Blaze",
+    "grupo": "entities",
+    "archivo": "entities-61.png",
+    "sha256": "7f625de976fa1fc7fd76b2dd53c1624a5a82778684e673982b5b615dca063d17",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "magma_cube",
+    "nombre": "Magma Cube",
+    "grupo": "entities",
+    "archivo": "entities-62.png",
+    "sha256": "85dd34cc7037f2549caf353940a8876f6690b572e968476dc88d855926fb8936",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "ender_dragon",
+    "nombre": "Ender Dragon",
+    "grupo": "entities",
+    "archivo": "entities-63.png",
+    "sha256": "d9e9bc869104cbc2f2bd97eb531a2eaae8ac02859eb21f9a274b57e8793a7ea1",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wither",
+    "nombre": "Wither",
+    "grupo": "entities",
+    "archivo": "entities-64.png",
+    "sha256": "f638fef7659e2d98776b115f6c3ea4ff994c5fe68e29830ecd06c5b275906c05",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "bat",
+    "nombre": "Bat",
+    "grupo": "entities",
+    "archivo": "entities-65.png",
+    "sha256": "00739d66b4717bda995e0397e06dfd098202d874ed72704d05c85036dad8e5a7",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "witch",
+    "nombre": "Witch",
+    "grupo": "entities",
+    "archivo": "entities-66.png",
+    "sha256": "6a9629fc2b1175c7f0ecaf1da284a859bf63e5c3a51d56b1cc3ff3e53f08f5ce",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "endermite",
+    "nombre": "Endermite",
+    "grupo": "entities",
+    "archivo": "entities-67.png",
+    "sha256": "1f8aa37b0f90c99b743382d38841483d05134908645d770ba2260919e2e4a68f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "guardian",
+    "nombre": "Guardian",
+    "grupo": "entities",
+    "archivo": "entities-68.png",
+    "sha256": "2269ec21af1998ad91269ba4d325826f231e326e4078624300d423c39116d817",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "shulker",
+    "nombre": "Shulker",
+    "grupo": "entities",
+    "archivo": "entities-69.png",
+    "sha256": "84c2f89d59ba12694fed306213e11db3a2cc067d5bd701e321b0be9bd76dc948",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "pig",
+    "nombre": "Pig",
+    "grupo": "entities",
+    "archivo": "entities-90.png",
+    "sha256": "a113882c0c79aba581b08e4a08e32df2a9e557d8021ed9a0749f6132289f34a8",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "sheep",
+    "nombre": "Sheep",
+    "grupo": "entities",
+    "archivo": "entities-91.png",
+    "sha256": "ddc0d7808218a30a5493475fa9d32f99cf761290eb04a9dac35a7ab92c0f0066",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "cow",
+    "nombre": "Cow",
+    "grupo": "entities",
+    "archivo": "entities-92.png",
+    "sha256": "5409ec356e711aa4ea68bad2cb3ac4f1214f3170421f05e0f2a216fb446dc61f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "chicken",
+    "nombre": "Chicken",
+    "grupo": "entities",
+    "archivo": "entities-93.png",
+    "sha256": "09200400e64b6269ffdfe0ad951de25a899a9416fbf85b4cbc9efc7e3542ef83",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "squid",
+    "nombre": "Squid",
+    "grupo": "entities",
+    "archivo": "entities-94.png",
+    "sha256": "921cbc20837649e8295ea1c2d6aa30c925b9f6a376074b35585c46bc71b29164",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "wolf",
+    "nombre": "Wolf",
+    "grupo": "entities",
+    "archivo": "entities-95.png",
+    "sha256": "1c8a023eaa850f790a413eadcf87e6e32c2fbddade9b06fc92dfc1f8d92f0982",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "mooshroom",
+    "nombre": "Mooshroom",
+    "grupo": "entities",
+    "archivo": "entities-96.png",
+    "sha256": "8d53c4cc21222014711b077f7bb8e728ba4d022284a3dfe12bafd69d5f3c62f2",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "snowman",
+    "nombre": "Snow Golem",
+    "grupo": "entities",
+    "archivo": "entities-97.png",
+    "sha256": "1e6692fc064225823a23ecf9565a217569cfd42102871dfbfc7de7ac7520aca6",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "ocelot",
+    "nombre": "Ocelot",
+    "grupo": "entities",
+    "archivo": "entities-98.png",
+    "sha256": "be8a687d9ef27f8c47c9f49fc8e5a60bb0ee713e8eb7ed2276d094d987ff8571",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "villager_golem",
+    "nombre": "Iron Golem",
+    "grupo": "entities",
+    "archivo": "entities-99.png",
+    "sha256": "1b28643818b4105b71bae9751efa5578a8dab2321565f44b9f5d7f2fdcc4f270",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "horse",
+    "nombre": "Horse",
+    "grupo": "entities",
+    "archivo": "entities-100.png",
+    "sha256": "e6018a85944b00a69cf513bf3b8b7c4126e3c3a550235f5efb7de7b315a4faa3",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "rabiit",
+    "nombre": "Rabbit",
+    "grupo": "entities",
+    "archivo": "entities-101.png",
+    "sha256": "68dea09372dd0727225ca3a31ddedb3c78029baa0a7e7c31c0340d05573fcfa4",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "polar_bear",
+    "nombre": "Polar Bear",
+    "grupo": "entities",
+    "archivo": "entities-102.png",
+    "sha256": "4ce7b137243d8bdc3a1f30be36ed814b8d1c31fc36cb049510b7e518dc00608b",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "llama",
+    "nombre": "Llama",
+    "grupo": "entities",
+    "archivo": "entities-103.png",
+    "sha256": "e772c80e33526c0b0a634ceaa1e9b3d40f0290e5dfa170985628174ef1fb0acf",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "llama_spit",
+    "nombre": "Llama Spit",
+    "grupo": "entities",
+    "archivo": "entities-104.png",
+    "sha256": "09886f8c9181fe635847677c0664a3ad3e9ede8fe8917d9cc8f7d5fde179507f",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "parrot",
+    "nombre": "Parrot",
+    "grupo": "entities",
+    "archivo": "entities-105.png",
+    "sha256": "56a342295c2185f39e265c87e4602571ce3aec77b0cf205b40782a65f34f008a",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "villager",
+    "nombre": "Villager",
+    "grupo": "entities",
+    "archivo": "entities-120.png",
+    "sha256": "c10ccafcd4a274d2fe4985acc531455c913de1668528a15c82a0d9a6ab1449ea",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  },
+  {
+    "id": "ender_crystal",
+    "nombre": "Ender Crystal",
+    "grupo": "entities",
+    "archivo": "entities-200.png",
+    "sha256": "4de40c67237a05557346356753c5c68dc1104d94e6414e616022c74653d65ef9",
+    "fuente": "https://minecraft-ids.grahamedgecombe.com/api",
+    "derechos": "Mojang; consultar assets/minecraft/CREDITOS.md"
+  }
+]

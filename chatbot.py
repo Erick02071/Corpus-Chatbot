@@ -43,7 +43,7 @@ SINONIMOS = {
     r'\bendermen\b': 'enderman', r'\bgolems\b': 'golem',
 }
 VACIAS = set('a al algo algun alguna aunque con como cual cuando de del donde el ella en es esta este estos hay la las lo los me mi mis o para por porque puedo que se si sobre su sus te tengo tiene un una unos usar yo hacer hago consigo conseguir busco forma formas minecraft java edition quiero necesito encuentro encontrar'.split())
-ENTIDADES = set('wither esqueleto aldeano diamante lapislazuli esmeralda hierro oro cuero pez tortuga enderman creeper zombi bruja evocador saqueador ghast blaze piglin strider shulker arana lobo caballo oveja pollo gato trigo patata zanahoria cactus cacao semilla roble saco portal nether elitros mapa coordenada armadura escudo espada pico libro encantamiento infinidad flecha tolva vagoneta horno observador piston redstone andamio champinon cristal dragon golem base castillo casa cama nieve hielo agua lava comida hambre'.split())
+ENTIDADES = set('cueva obsidiana experiencia fortaleza muerte inventario wither esqueleto aldeano diamante lapislazuli esmeralda hierro oro cuero pez tortuga enderman creeper zombi bruja evocador saqueador ghast blaze piglin strider shulker arana lobo caballo oveja pollo gato trigo patata zanahoria cactus cacao semilla roble saco portal nether elitros mapa coordenada armadura escudo espada pico libro encantamiento infinidad flecha tolva vagoneta horno observador piston redstone andamio champinon cristal dragon golem base castillo casa cama nieve hielo agua lava comida hambre'.split())
 
 
 def normalizar(texto):
@@ -99,6 +99,9 @@ class Chatbot:
             self.filas.append({**fila, 'claves': corpus[fila['id_respuesta']]['palabras_clave_es'],
                                'origen': 'corpus_arqade'})
         self.basicos = json.loads((self.carpeta / 'conocimientos_basicos.json').read_text(encoding='utf-8'))
+        complemento = self.carpeta / 'conocimientos_complementarios.json'
+        if complemento.is_file():
+            self.basicos += json.loads(complemento.read_text(encoding='utf-8'))
         for dato in self.basicos:
             self.filas.append({
                 'id_respuesta': dato['id'], 'id_pregunta': dato['id'],
@@ -108,6 +111,7 @@ class Chatbot:
                 'estado_revision': 'sintesis_basica_documentada', 'origen': 'ampliacion_documentada',
                 'fuente_oficial_adicional': dato['fuentes'][0], 'fuentes': dato['fuentes'],
                 'url_pregunta': dato['fuentes'][0], 'url_respuesta_fuente': '',
+                'atribuciones': dato.get('atribuciones', []),
             })
         self.indices = {f['id_respuesta']: i for i, f in enumerate(self.filas)}
         documentos = list(map(lambda f: normalizar(f['consulta_cubierta'] + ' ' + f['claves']), self.filas))
@@ -188,6 +192,9 @@ class Chatbot:
 
     def _basico_aplicable(self, limpio, original):
         tokens = set(limpio.split())
+        for dato in self.basicos:
+            if any(re.search(patron, original) for patron in dato.get('patrones', [])):
+                return dato['id']
         reglas = (
             (lambda: 'wither' in tokens and not tokens & {'esqueleto', 'storm'} and bool(re.search(r'\b(?:invocar|invoco|invoca|invocarlo|invocacion|summon|crear|creo|hacer|hago|aparecer)\b', original)), 'base-wither'),
             (lambda: 'diamante' in tokens and not tokens & {'espada', 'fortuna', 'probabilidad', 'arcilla', 'grava', 'maxima', 'encantamiento', 'portal', 'libro'}, 'base-diamantes'),

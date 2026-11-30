@@ -7,6 +7,7 @@ from uuid import uuid4
 import streamlit as st
 
 from chatbot import Chatbot
+from imagenes import imagenes_relacionadas
 from reglas_chat import es_version
 
 ESTILO = """
@@ -50,6 +51,7 @@ h2, h3 { font-weight: 600 !important; }
 .turn.assistant { padding: .5rem 0 1rem 1rem; border-left: 3px solid #9bb77a; }
 .turn .author { font-size: .74rem; font-weight: 600; color: #57724a; margin-bottom: .45rem; }
 .turn .body { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.8; font-size: 1rem; }
+[data-testid="stImage"] img { image-rendering: pixelated; }
 [data-testid="stBottom"] > div { background: #afd394; }
 [data-testid="stChatInput"] { border-radius: 10px; border: 1px solid #b9c9ac; background: #ffffff; box-shadow: 0 4px 18px #34482a08; }
 [data-testid="stChatInput"]:focus-within { border-color: #557c3e; }
@@ -173,6 +175,15 @@ def main():
                     f'<div class="body">{html.escape(texto)}</div></div>', unsafe_allow_html=True)
         if usuario:
             continue
+        fila = bot.filas[bot.indices[mensaje['id_respuesta']]] if mensaje.get('id_respuesta') in bot.indices else None
+        imagenes = []
+        if fila and mensaje.get('estado') != 'version_sin_verificar':
+            pregunta = st.session_state.historial[indice - 1]['texto'] if indice else ''
+            imagenes = imagenes_relacionadas(pregunta, fila['consulta_cubierta'] + ' ' + fila['claves'])
+            if imagenes:
+                for columna, imagen in zip(st.columns(3), imagenes):
+                    with columna:
+                        st.image(str(imagen['ruta']), width=88, caption=imagen['nombre'])
         if mensaje.get('origen') == 'enseñado_por_usuario':
             st.caption('Aprendido de ti')
         if mensaje.get('enlace_recomendado'):
@@ -185,6 +196,13 @@ def main():
                     st.link_button('Consultar fuente' if len(fuentes) == 1 else f'Consultar fuente {numero}', fuente)
                 if mensaje.get('nota'):
                     st.caption(mensaje['nota'])
+                if fila:
+                    for credito in fila.get('atribuciones', []):
+                        autor = html.escape(credito['autor'])
+                        st.markdown(f"Síntesis de [{autor}]({credito['url_autor'] or credito['url']}) en Arqade · {credito['licencia']} · [Original]({credito['url']})")
+                    if imagenes:
+                        st.markdown('Imágenes: [Minecraft ID List](https://minecraft-ids.grahamedgecombe.com/api). '
+                                    'Contenido del juego © Mojang. Iconos clásicos de referencia.')
         if indice == len(st.session_state.historial) - 1 and mensaje.get('id_respuesta') in bot.indices:
             fila = bot.filas[bot.indices[mensaje['id_respuesta']]]
             if fila['tipo_respuesta'] == 'informativa':

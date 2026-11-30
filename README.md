@@ -140,6 +140,28 @@ explicar el proceso académico. Los documentos arquitectura_corpus.md,
 revision_corpus.md, preparacion_espanol.md y preparacion_respuestas.md describen
 esas etapas.
 
+## Respuestas ilustradas y ampliación del corpus
+
+El chat muestra hasta tres iconos relacionados con la pregunta y el tema de una
+respuesta respaldada. Por ejemplo, diamantes muestra un diamante y la invocación
+del Wither muestra al Wither. No añade imágenes arbitrarias a mensajes fuera de
+tema ni a respuestas que no puede confirmar. La selección reconoce nombres en
+inglés y alias en español de los elementos más habituales.
+
+Los 544 PNG de `assets/minecraft` están guardados localmente y funcionan sin
+internet. Proceden de los ZIP públicos de Minecraft ID List. Son iconos clásicos,
+no un catálogo completo de versiones recientes. Fuentes y derechos se documentan
+en `assets/minecraft/CREDITOS.md` y en «Fuentes y contexto» del chat.
+`python descargar_imagenes.py` permite volver a descargarlos y crear el catálogo.
+
+La nueva recopilación de Arqade contiene 255 preguntas con respuestas aceptadas,
+conservadas para revisión en `fuentes_complementarias/arqade_aceptadas.json`.
+No se cuentan como 255 respuestas nuevas activadas ni como preguntas necesariamente
+distintas del corpus previo. Cinco síntesis revisadas en español se incorporan
+desde `conocimientos_complementarios.json`, con atribución a los autores originales.
+El chatbot dispone de 358 respuestas utilizables: 343 del corpus previo, 10 básicas
+y 5 complementarias. Para renovar la muestra: `python ampliar_fuentes.py`.
+
 ## GitHub y despliegue
 
 Repositorio: https://github.com/Erick02071/Corpus-Chatbot

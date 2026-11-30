@@ -1,0 +1,123 @@
+[
+  {
+    "id": "extra-cuevas",
+    "intencion": "explorar_mundo",
+    "consulta": "¿Cómo evito perderme en las cuevas?",
+    "claves": "cueva cuevas perderme perdido antorchas orientacion salida",
+    "respuesta": "Coloca las antorchas siempre en el mismo lado al avanzar por una cueva y sigue el lado contrario al regresar. Marca los cruces con señales o bloques reconocibles. Lleva antorchas, comida y herramientas de repuesto. Esta técnica ayuda a orientarte, pero no garantiza una salida si cambias de ruta sin marcarla.",
+    "patrones": [
+      "como (?:evito |hago para )?no perderme",
+      "como evito perderme",
+      "(?:me perdi|estoy perdido).*cueva"
+    ],
+    "fuentes": [
+      "https://gaming.stackexchange.com/questions/19817/how-do-i-not-get-lost-underground",
+      "https://gaming.stackexchange.com/a/19820"
+    ],
+    "version": "Java; síntesis limitada a la mecánica indicada. Fuente histórica de Arqade.",
+    "atribuciones": [
+      {
+        "autor": "zzzzBov",
+        "url_autor": "https://gaming.stackexchange.com/users/6425/zzzzbov",
+        "url": "https://gaming.stackexchange.com/a/19820",
+        "licencia": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "extra-obsidiana",
+    "intencion": "fabricar_construir",
+    "consulta": "¿La obsidiana protege contra las explosiones?",
+    "claves": "obsidiana explosion explosiones tnt creeper proteger resistencia",
+    "respuesta": "La obsidiana es una buena barrera contra explosiones normales de TNT o creepers: su resistencia puede impedir que la explosión destruya los bloques que quedan detrás. Debe formar una barrera adecuada; los huecos dejan pasar la explosión. Esto no significa que proteja de todas las criaturas o de cualquier mecanismo destructivo.",
+    "patrones": [
+      "obsidiana.*explos",
+      "explos.*obsidiana"
+    ],
+    "fuentes": [
+      "https://gaming.stackexchange.com/questions/20846/do-blasts-pass-through-obsidian",
+      "https://gaming.stackexchange.com/a/20861"
+    ],
+    "version": "Java; síntesis limitada a la mecánica indicada. Fuente histórica de Arqade.",
+    "atribuciones": [
+      {
+        "autor": "Nick T",
+        "url_autor": "https://gaming.stackexchange.com/users/2259/nick-t",
+        "url": "https://gaming.stackexchange.com/a/20861",
+        "licencia": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "extra-muerte",
+    "intencion": "sobrevivir_combates",
+    "consulta": "¿Qué pasa con mis objetos cuando muero?",
+    "claves": "muerte morir muero objetos inventario recuperar desaparecen tiempo minutos",
+    "respuesta": "En una partida normal, sin conservar inventario, al morir dejas tus objetos en el suelo y puedes volver a recogerlos. Desaparecen tras unos cinco minutos mientras la zona permanece cargada. La lava, las explosiones u otros peligros pueden destruirlos antes. Los objetos guardados en cofres no se pierden por la muerte del jugador. Las reglas del mundo pueden cambiar este comportamiento.",
+    "patrones": [
+      "(?:objetos|cosas|inventario).*(?:muero|morir|muerte)",
+      "(?:muero|morir|muerte).*(?:objetos|cosas|inventario)"
+    ],
+    "fuentes": [
+      "https://gaming.stackexchange.com/questions/7744/what-persists-after-a-respawn-in-minecraft",
+      "https://gaming.stackexchange.com/a/10080"
+    ],
+    "version": "Java; síntesis limitada a la mecánica indicada. Fuente histórica de Arqade.",
+    "atribuciones": [
+      {
+        "autor": "badp",
+        "url_autor": "https://gaming.stackexchange.com/users/23/badp",
+        "url": "https://gaming.stackexchange.com/a/10080",
+        "licencia": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "extra-experiencia",
+    "intencion": "encantar_equipo",
+    "consulta": "¿Para qué sirven los niveles de experiencia?",
+    "claves": "experiencia niveles nivel subir encantamientos orbes",
+    "respuesta": "Los orbes llenan tu barra de experiencia y te permiten subir de nivel. Puedes gastar niveles para encantar equipo en una mesa de encantamientos. Desde Java 1.8, la mesa también necesita lapislázuli: el requisito para elegir un encantamiento y los niveles que consume no son lo mismo. Por ejemplo, una opción que requiere nivel 30 consume tres niveles y tres unidades de lapislázuli.",
+    "patrones": [
+      "para que (?:sirve|sirven).*experiencia",
+      "para que (?:sirve|sirven).*niveles"
+    ],
+    "fuentes": [
+      "https://gaming.stackexchange.com/questions/30018/whats-the-point-of-leveling-up-in-minecraft",
+      "https://gaming.stackexchange.com/a/38552"
+    ],
+    "version": "Java; síntesis limitada a la mecánica indicada. Fuente histórica de Arqade.",
+    "atribuciones": [
+      {
+        "autor": "John the Green",
+        "url_autor": "https://gaming.stackexchange.com/users/5029/john-the-green",
+        "url": "https://gaming.stackexchange.com/a/38552",
+        "licencia": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "extra-fortaleza",
+    "intencion": "explorar_mundo",
+    "consulta": "¿Cómo encuentro una fortaleza del End?",
+    "claves": "fortaleza fortalezas stronghold ojos ender encontrar portal end",
+    "respuesta": "En las versiones de Java que incluyen ojos de Ender, puedes lanzarlos para seguir la dirección de una fortaleza. Avanza en esa dirección y vuelve a lanzar otro ojo para corregir el rumbo. La publicación original incluye datos de distribución de versiones antiguas; no uses sus cifras de cantidad o distancia como regla para tu versión actual.",
+    "patrones": [
+      "(?:encuentro|encontrar|localizar|busco|buscar).*fortaleza",
+      "donde.*fortaleza"
+    ],
+    "fuentes": [
+      "https://gaming.stackexchange.com/questions/30340/how-can-i-find-my-worlds-strongholds",
+      "https://gaming.stackexchange.com/a/30350"
+    ],
+    "version": "Java; síntesis limitada a la mecánica indicada. Fuente histórica de Arqade.",
+    "atribuciones": [
+      {
+        "autor": "user3389",
+        "url_autor": "",
+        "url": "https://gaming.stackexchange.com/a/30350",
+        "licencia": "CC BY-SA 4.0"
+      }
+    ]
+  }
+]
