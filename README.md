@@ -246,3 +246,14 @@ ese modo. Las respuestas generadas sin referencias válidas se descartan. Las re
 La configuración, comandos de instalación y límites están en [GUIA_IA_LOCAL.md](GUIA_IA_LOCAL.md).
 No se garantiza el conocimiento completo de Minecraft ni la exactitud de todas las
 respuestas del modelo. Las pruebas con respuestas simuladas no prueban su calidad factual.
+
+## Fondo que acompaña la conversación
+
+El paisaje local avanza con cada pregunta: pradera, subsuelo, cuevas, Nether y End.
+Llega al End tras 20 preguntas y permanece allí. Al seleccionar un chat se recupera
+su progreso; un chat nuevo vuelve a la superficie. No depende del desplazamiento
+del ratón ni necesita internet. El recorrido es visual, no una representación
+geográfica de las dimensiones. Los mensajes mantienen paneles claros y el fondo
+respeta la preferencia de reducir movimiento.
+
+Recurso y prompt: [assets/paisaje/LEEME.md](assets/paisaje/LEEME.md).

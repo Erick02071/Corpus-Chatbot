@@ -12,6 +12,7 @@ import streamlit.components.v1 as componentes
 from chatbot import Chatbot, REVISION_MOTOR
 from imagenes import imagenes_relacionadas
 from ia_local import ModeloLocal
+from paisaje import estilo_paisaje, recorrido
 from reglas_chat import es_version
 
 recordar_espacio = componentes.declare_component('minecraft_espacio', path=str(Path(__file__).parent / 'componentes' / 'espacio'))
@@ -19,7 +20,7 @@ recordar_espacio = componentes.declare_component('minecraft_espacio', path=str(P
 ESTILO = """
 <style>
 :root { --forest: #305d39; --ink: #24362a; --muted: #657366; --line: #dce4d7; }
-.stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"], [data-testid="stHeader"] { background-color: #afd394 !important; }
+.stApp { background-color: #263329; }
 .stApp { color: var(--ink); }
 .stApp, button, input, textarea { font-family: 'Segoe UI', Arial, sans-serif; }
 .block-container { max-width: 860px; padding-top: 2.3rem; padding-bottom: 3rem; }
@@ -164,10 +165,15 @@ def main():
         st.stop()
 
     bot = st.session_state.bot
+    preguntas = sum(m['rol'] == 'user' for m in st.session_state.historial)
+    escenario, progreso = recorrido(preguntas)
+    st.markdown(estilo_paisaje(preguntas), unsafe_allow_html=True)
     with st.sidebar:
         st.markdown('<div class="brand"><span class="grass-block" aria-hidden="true"></span>'
                     '<div><strong>Compañero Minecraft</strong><small>Tu guía de supervivencia</small></div></div>', unsafe_allow_html=True)
         st.button('Nuevo chat', key='nuevo_chat', on_click=reiniciar, use_container_width=True, type='primary')
+        st.caption(f'Recorrido · {escenario}')
+        st.progress(int(progreso), text='Superficie → End')
         st.caption('Conversaciones')
         if isinstance(recordado, dict) and not recordado.get('persistente', True):
             st.caption('El navegador no permite recordar este espacio. Conserva el enlace para volver a tus chats.')

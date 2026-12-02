@@ -34,9 +34,11 @@ class PruebasInterfaz(unittest.TestCase):
         app = self.nueva_app()
         try:
             self.assertFalse(app.exception)
+            self.assertEqual(app.get('progress')[0].value, 0)
             app.chat_input[0].set_value('¿Dónde encuentro diamantes?').run()
             self.assertFalse(app.exception)
             self.assertEqual(len(app.session_state['historial']), 2)
+            self.assertEqual(app.get('progress')[0].value, 5)
             self.assertIn('pico de hierro', app.session_state['historial'][-1]['texto'])
             self.assertFalse([b for b in app.button if b.key and b.key.startswith('opcion_')])
             app.text_input(key='version_usuario').set_value('1.21.2').run()
@@ -46,8 +48,10 @@ class PruebasInterfaz(unittest.TestCase):
             anterior = app.session_state['bot'].chat
             app.button(key='nuevo_chat').click().run()
             self.assertFalse(app.session_state['historial'])
+            self.assertEqual(app.get('progress')[0].value, 0)
             app.button(key='chat_' + anterior).click().run()
             self.assertEqual(len(app.session_state['historial']), 4)
+            self.assertEqual(app.get('progress')[0].value, 10)
         finally:
             self.cerrar(app)
 
