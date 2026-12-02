@@ -160,8 +160,8 @@ conservadas para revisión en `fuentes_complementarias/arqade_aceptadas.json`.
 No se cuentan como 255 respuestas nuevas activadas ni como preguntas necesariamente
 distintas del corpus previo. Cinco síntesis revisadas en español se incorporan
 desde `conocimientos_complementarios.json`, con atribución a los autores originales.
-El chatbot dispone de 382 respuestas utilizables: 343 del corpus previo, 10 básicas,
-5 complementarias y 24 técnicas revisadas. Para renovar la muestra: `python ampliar_fuentes.py`.
+El chatbot dispone de 450 respuestas utilizables: 343 del corpus previo, 10 básicas,
+5 complementarias, 24 técnicas y 68 entradas generadas por las tablas de recetas y materiales. Para renovar la muestra: `python ampliar_fuentes.py`.
 
 ## Bugs, trucos y atajos
 
@@ -208,3 +208,20 @@ archivo principal. Las dependencias se instalan desde requirements.txt.
 La configuración visual está en .streamlit/config.toml.
 
 [Guía oficial de despliegue](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
+
+## Vocabulario y recetas
+
+`juego.py` reconoce más de 900 formas de nombres e identificadores mediante el catálogo
+local, un registro de criaturas y alias revisados en español e inglés. Reconocer
+un nombre no equivale a tener una respuesta sobre todas sus propiedades. Un término
+no cubierto pide contexto en lugar de etiquetarse automáticamente como ajeno al juego.
+
+Las recetas se resuelven por objeto, material e intención de fabricación, antes de
+buscar respuestas del foro. Incluyen herramientas, armaduras y objetos básicos.
+La netherita usa reglas distintas para Java 1.16–1.19.4 y desde 1.20. Las respuestas
+cortas como «de netherita» o «el material es de netherita» completan la pregunta
+anterior; el contexto se guarda también al recargar la conversación.
+
+Esta ampliación no es un modelo generativo ni cubre cualquier palabra o receta
+nueva. Si falta una receta, no se sustituye por una respuesta de minería. Las fuentes
+se muestran por respuesta; los créditos del registro están en `catalogo_juego/CREDITOS.md`.

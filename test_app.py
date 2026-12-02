@@ -78,6 +78,18 @@ class PruebasInterfaz(unittest.TestCase):
         finally:
             self.cerrar(app)
 
+    def test_receta_y_material_en_turnos_separados(self):
+        app = self.nueva_app()
+        try:
+            app.chat_input[0].set_value('como se craftea un pico').run()
+            self.assertEqual(app.session_state['historial'][-1]['estado'], 'aclaracion_receta')
+            app.chat_input[0].set_value('el material es de netherita').run()
+            self.assertFalse(app.exception)
+            self.assertEqual(app.session_state['historial'][-1]['id_respuesta'], 'receta-pickaxe-netherita')
+            self.assertIn('plantilla de mejora', app.session_state['historial'][-1]['texto'])
+        finally:
+            self.cerrar(app)
+
 
 if __name__ == '__main__':
     unittest.main()

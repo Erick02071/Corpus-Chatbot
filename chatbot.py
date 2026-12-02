@@ -17,10 +17,13 @@ from sklearn.tree import DecisionTreeClassifier
 
 from memoria import Memoria
 from mapas import enlace_chunkbase
+from juego import Vocabulario, conocimientos, es_receta, es_fragmento_material, resolver_receta
 from reglas_chat import PATRON_VERSION, es_afirmacion_util, es_seguimiento, es_version, extraer_ensenanza, regla_ajena, respuesta_ajena, separar_preguntas, texto_simple
 
 BASE = Path(__file__).resolve().parent
+REVISION_MOTOR = 'vocabulario-recetas-2026-12-02'
 SINONIMOS = {
+    r'\b(?:netherite|neterita)\b': 'netherita',
     r'\blapis\s+lazuli\b': 'lapislazuli',
     r'\belitras?\b': 'elitros', r'\balas\b': 'elitros',
     r'\b(?:volar|vuelo|volando|bolar)\b': 'volar',
@@ -44,7 +47,7 @@ SINONIMOS = {
     r'\bendermen\b': 'enderman', r'\bgolems\b': 'golem',
 }
 VACIAS = set('a al algo algun alguna aunque con como cual cuando de del donde el ella en es esta este estos hay la las lo los me mi mis o para por porque puedo que se si sobre su sus te tengo tiene un una unos usar yo hacer hago consigo conseguir busco forma formas minecraft java edition quiero necesito encuentro encontrar'.split())
-ENTIDADES = set('bug fallo atajo truco teclado inventario chunk duplicacion cueva obsidiana experiencia fortaleza muerte inventario wither esqueleto aldeano diamante lapislazuli esmeralda hierro oro cuero pez tortuga enderman creeper zombi bruja evocador saqueador ghast blaze piglin strider shulker arana lobo caballo oveja pollo gato trigo patata zanahoria cactus cacao semilla roble saco portal nether elitros mapa coordenada armadura escudo espada pico libro encantamiento infinidad flecha tolva vagoneta horno observador piston redstone andamio champinon cristal dragon golem base castillo casa cama nieve hielo agua lava comida hambre'.split())
+ENTIDADES = set('netherita cobre amatista material madera piedra palo hacha pala azada casco pechera pantalones botas bug fallo atajo truco teclado inventario chunk duplicacion cueva obsidiana experiencia fortaleza muerte inventario wither esqueleto aldeano diamante lapislazuli esmeralda hierro oro cuero pez tortuga enderman creeper zombi bruja evocador saqueador ghast blaze piglin strider shulker arana lobo caballo oveja pollo gato trigo patata zanahoria cactus cacao semilla roble saco portal nether elitros mapa coordenada armadura escudo espada pico libro encantamiento infinidad flecha tolva vagoneta horno observador piston redstone andamio champinon cristal dragon golem base castillo casa cama nieve hielo agua lava comida hambre'.split())
 
 
 def normalizar(texto):
@@ -88,6 +91,8 @@ class Resultado:
 class Chatbot:
     def __init__(self, carpeta=BASE, usuario='local', ruta_memoria=None):
         self.carpeta = Path(carpeta)
+        self.revision = REVISION_MOTOR
+        self.vocabulario = Vocabulario()
         with (self.carpeta / 'corpus_espanol_preparado.csv').open(encoding='utf-8-sig', newline='') as archivo:
             corpus = {r['id_respuesta']: r for r in csv.DictReader(archivo)}
         with (self.carpeta / 'respuestas.csv').open(encoding='utf-8-sig', newline='') as archivo:
@@ -106,6 +111,7 @@ class Chatbot:
         tecnico = self.carpeta / 'conocimientos_tecnicos.json'
         self.tecnicos = json.loads(tecnico.read_text(encoding='utf-8')) if tecnico.is_file() else []
         self.basicos += self.tecnicos
+        self.basicos += conocimientos()
         for dato in self.basicos:
             self.filas.append({
                 'id_respuesta': dato['id'], 'id_pregunta': dato['id'],
@@ -294,7 +300,7 @@ class Chatbot:
         enseñanza = extraer_ensenanza(mensaje)
         if enseñanza:
             palabras = normalizar(enseñanza)
-            if not set(palabras.split()) & ENTIDADES:
+            if not set(palabras.split()) & ENTIDADES and not self.vocabulario.reconocer(enseñanza):
                 return Resultado('Puedo recordar datos de tu partida o de Minecraft. Incluye a qué objeto, criatura o lugar se refiere el dato.', estado='enseñanza')
             self.memoria.aprender(enseñanza, palabras)
             return Resultado('Lo recordaré como un dato que me enseñaste sobre Minecraft. Podré usarlo en próximas conversaciones de este espacio.',
@@ -303,6 +309,19 @@ class Chatbot:
         if version:
             self.version = version.group()
         consulta = mensaje
+        if es_fragmento_material(mensaje):
+            # Recupera también una aclaración corta guardada por una versión anterior del chat.
+            anterior = self.pregunta_pendiente
+            if not es_receta(anterior):
+                for turno in reversed(self.memoria.turnos(self.chat)[-5:]):
+                    pregunta = turno['pregunta']
+                    if es_receta(pregunta):
+                        anterior = pregunta
+                        break
+                    if not es_fragmento_material(pregunta) and not es_version(pregunta):
+                        break
+            if es_receta(anterior):
+                consulta = anterior + ' ' + mensaje
         solo_version = es_version(mensaje) or bool(re.fullmatch(r'(?:java|version|uso java|estoy en)\s+' + PATRON_VERSION, simple))
         if self.pregunta_pendiente and (solo_version or es_seguimiento(mensaje)):
             if solo_version:
@@ -331,6 +350,17 @@ class Chatbot:
                              'No puedo confirmar un método de duplicación sin una fuente para esa versión.',
                              intencion='diagnosticar_bugs', estado='bug_sin_verificar',
                              enlace_recomendado='https://duckduckgo.com/?' + urlencode({'q': 'site:bugs.mojang.com Minecraft Java ' + self.version + ' ' + consulta}))
+        receta = resolver_receta(consulta, self.version, self.vocabulario)
+        if receta:
+            if receta.get('id') in self.indices:
+                return self._entregar(self.indices[receta['id']], 1.0, consulta)
+            return Resultado(receta.get('aclaracion', 'No tengo una receta comprobada para esa combinación de objeto y material. ¿Puedes confirmar el nombre y la versión?'),
+                             intencion='fabricar_construir', estado='aclaracion_receta')
+        if 'netherita' in normalizar(consulta).split() and not es_receta(consulta):
+            if re.search(r'^(?:que es|para que sirve|como (?:consigo|obtengo|conseguir|obtener)|donde (?:consigo|obtengo)|explicame|netherita\b|netherite\b)', consulta_tecnica):
+                return self._entregar(self.indices['material-netherita'], 1.0, consulta)
+            return Resultado('Reconozco la netherita, pero no tengo una respuesta respaldada para esa propiedad o situación concreta. Puedo explicar cómo obtener el lingote o mejorar equipo; ¿qué necesitas comprobar?',
+                             estado='sin_conocimiento')
         personal = self._dato_personal(limpio)
         if personal:
             return personal
@@ -338,18 +368,23 @@ class Chatbot:
         if aprendido in self.indices:
             return self._entregar(self.indices[aprendido], 1.0, consulta)
         basico = self._basico_aplicable(limpio, texto_simple(consulta))
+        fabricacion_estricta = bool(re.search(r'\b(?:crafte\w*|craft\w*|fabric\w*|recetas?)\b', texto_simple(consulta)))
+        if fabricacion_estricta and basico not in {'base-mesa', 'base-portal'}:
+            basico = ''
         if basico:
             return self._entregar(self.indices[basico], 1.0, consulta)
         if limpio in self.consultas_exactas:
             return self._entregar(self.consultas_exactas[limpio], 1.0, consulta)
         entidades = set(limpio.split()) & ENTIDADES
+        if fabricacion_estricta:
+            return Resultado('No tengo una receta comprobada para ese objeto. Reconocer su nombre no basta para confirmar cómo se fabrica. ¿Puedes indicar el nombre exacto y tu versión de Java?',
+                             intencion='fabricar_construir', estado='sin_conocimiento',
+                             enlace_recomendado='https://minecraft.wiki/?' + urlencode({'search': consulta}))
         if not entidades:
-            if re.search(r'\bminecraft\b', simple):
-                return Resultado('Todavía no tengo suficiente información sobre ese aspecto de Minecraft. ¿Puedes precisar qué necesitas?',
-                                 estado='sin_conocimiento', enlace_recomendado='https://minecraft.wiki/?' + urlencode({'search': mensaje}))
-            texto, enlace = respuesta_ajena(mensaje)
-            self.pregunta_pendiente = ''
-            return Resultado(texto, estado='fuera_de_tema', enlace_recomendado=enlace)
+            reconocido = self.vocabulario.reconocer(consulta)
+            return Resultado('Reconozco ese término de Minecraft, pero todavía no tengo una respuesta respaldada para esa pregunta. ¿Qué quieres hacer con él?' if reconocido else
+                             'No encuentro una respuesta respaldada. ¿Te refieres a un objeto, criatura o mecánica de Minecraft? Dame su nombre o un poco más de contexto.',
+                             estado='sin_conocimiento', enlace_recomendado='https://minecraft.wiki/?' + urlencode({'search': mensaje}))
         if len(limpio.split()) == 1:
             return Resultado('¿Qué quieres hacer con ese objeto o criatura? Cuéntame tu duda y te respondo aquí mismo.', estado='aclaracion')
         vp = self.palabras.transform([limpio])

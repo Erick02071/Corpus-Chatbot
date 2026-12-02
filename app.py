@@ -6,7 +6,7 @@ from uuid import uuid4
 
 import streamlit as st
 
-from chatbot import Chatbot
+from chatbot import Chatbot, REVISION_MOTOR
 from imagenes import imagenes_relacionadas
 from reglas_chat import es_version
 
@@ -76,7 +76,10 @@ def cargar_historial():
 
 
 def iniciar_sesion():
-    if 'bot' not in st.session_state:
+    if 'bot' not in st.session_state or getattr(st.session_state.bot, 'revision', '') != REVISION_MOTOR:
+        chat_anterior = st.session_state.bot.chat if 'bot' in st.session_state else ''
+        if 'bot' in st.session_state:
+            st.session_state.bot.memoria.conexion.close()
         espacio = st.query_params.get('espacio', '')
         if not re.fullmatch(r'[a-f0-9]{32}', espacio):
             espacio = uuid4().hex
@@ -84,7 +87,9 @@ def iniciar_sesion():
         usuario = hashlib.sha256(espacio.encode()).hexdigest()
         st.session_state.bot = Chatbot(usuario=usuario)
         chats = [c for c in st.session_state.bot.memoria.chats() if c['titulo'] != 'Nueva conversación']
-        if chats:
+        if chat_anterior in {c['id'] for c in chats}:
+            st.session_state.bot.abrir_chat(chat_anterior)
+        elif chats:
             st.session_state.bot.abrir_chat(chats[0]['id'])
         cargar_historial()
 
@@ -178,8 +183,8 @@ def main():
         fila = bot.filas[bot.indices[mensaje['id_respuesta']]] if mensaje.get('id_respuesta') in bot.indices else None
         imagenes = []
         if fila and mensaje.get('estado') != 'version_sin_verificar':
-            pregunta = st.session_state.historial[indice - 1]['texto'] if indice else ''
-            imagenes = imagenes_relacionadas(pregunta, fila['consulta_cubierta'] + ' ' + fila['claves'])
+            pregunta = mensaje.get('consulta_contexto') or (st.session_state.historial[indice - 1]['texto'] if indice else '')
+            imagenes = imagenes_relacionadas(pregunta, fila['consulta_cubierta'])
             if imagenes:
                 for columna, imagen in zip(st.columns(3), imagenes):
                     with columna:
