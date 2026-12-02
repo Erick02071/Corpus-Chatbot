@@ -161,9 +161,9 @@ conservadas para revisión en `fuentes_complementarias/arqade_aceptadas.json`.
 No se cuentan como 255 respuestas nuevas activadas ni como preguntas necesariamente
 distintas del corpus previo. Cinco síntesis revisadas en español se incorporan
 desde `conocimientos_complementarios.json`, con atribución a los autores originales.
-El chatbot dispone de 1240 registros utilizables: 343 del corpus previo, 10 básicos,
+El chatbot dispone de 1244 registros utilizables: 343 del corpus previo, 10 básicos,
 5 complementarios, 24 técnicos, 68 de recetas y materiales, 8 referencias sobre criaturas
-y exploración y 782 recetas por producto del catálogo Java 1.21.1. Este último contiene
+y exploración, 4 recomendaciones documentadas y 782 recetas por producto del catálogo Java 1.21.1. Este último contiene
 1470 variantes de receta y 1333 objetos; no son frases raspadas de un foro.
 El vocabulario reconoce 3581 formas en español e inglés, con nombres de recursos oficiales. Para renovar la muestra: `python ampliar_fuentes.py`.
 
@@ -257,3 +257,14 @@ geográfica de las dimensiones. Los mensajes mantienen paneles claros y el fondo
 respeta la preferencia de reducir movimiento.
 
 Recurso y prompt: [assets/paisaje/LEEME.md](assets/paisaje/LEEME.md).
+
+## Recomendaciones rápidas
+
+`conocimientos_recomendaciones.json` incorpora cuatro síntesis con guías oficiales:
+materiales para una primera construcción, combinaciones estéticas, prioridades de
+supervivencia y equipo para explorar el Overworld. `recomendaciones.py` reconoce
+solicitudes naturales de consejo y cambios de tema en preguntas de seguimiento.
+Estas respuestas se entregan directamente, sin esperar a Ollama. No se presentan
+como recetas obligatorias ni se aplican automáticamente a expediciones especializadas.
+El resto de preguntas que pasan por generación local siguen dependiendo de la
+velocidad del modelo y del hardware. No se realizó un nuevo raspado masivo.

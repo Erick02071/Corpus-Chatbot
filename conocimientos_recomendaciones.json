@@ -1,0 +1,47 @@
+[
+  {
+    "id": "recomendacion-construccion",
+    "consulta": "Qué materiales recomiendas para una construcción sencilla",
+    "claves": "construccion construir casa sencilla materiales empezar madera piedra refugio",
+    "respuesta": "Para una primera casa te recomiendo tablones y adoquín: son materiales fáciles de reunir y puedes combinarlos sin buscar bloques raros.\n\nMi propuesta: base y esquinas de adoquín, paredes de tablones y techo con escaleras de madera. Añade una puerta e iluminación interior. Es una sugerencia de diseño, no una receta obligatoria.\n\nSi quieres mejorar el acabado, mezcla piedra, adoquín y andesita en pequeñas zonas en lugar de hacer toda la pared igual. ¿La quieres rústica o más moderna?",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/make-your-houses-better"
+    ],
+    "version": "Consejos generales basados en guías oficiales. Las propuestas de diseño y prioridades son recomendaciones editoriales, no reglas ni recetas del juego.",
+    "intencion": "recomendar_construccion"
+  },
+  {
+    "id": "recomendacion-estilo",
+    "consulta": "Qué materiales recomiendas para una casa bonita",
+    "claves": "casa bonita rustica moderna medieval paleta decorar combinar bloques",
+    "respuesta": "Para una casa rústica elegiría madera y adoquín; para un aspecto de piedra más variado, combinaría piedra, ladrillos de piedra y andesita. Son propuestas estéticas: no hay un material obligatorio.\n\nEmpieza con dos o tres materiales y repítelos en paredes, esquinas y techo para que el conjunto se vea coherente. ¿Prefieres un estilo rústico o de piedra?",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/make-your-houses-better"
+    ],
+    "version": "Consejos generales basados en guías oficiales. Las propuestas de diseño y prioridades son recomendaciones editoriales, no reglas ni recetas del juego.",
+    "intencion": "recomendar_construccion"
+  },
+  {
+    "id": "recomendacion-supervivencia",
+    "consulta": "Qué recomiendas para empezar en supervivencia",
+    "claves": "supervivencia sobrevivir empezar principiante primera noche consejos prioridades",
+    "respuesta": "Para empezar en supervivencia, prioriza esto:\n\n1. Consigue madera y fabrica una mesa de trabajo y herramientas.\n2. Reúne comida antes de alejarte.\n3. Prepara un refugio cerrado e iluminado antes de la noche.\n4. Consigue piedra para mejorar tus herramientas y hacer un horno.\n\nDejaría la decoración para después de tener comida y un lugar seguro. ¿Es tu primer día o ya tienes una base?",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/how-minecraft"
+    ],
+    "version": "Consejos generales basados en guías oficiales. Las propuestas de diseño y prioridades son recomendaciones editoriales, no reglas ni recetas del juego.",
+    "intencion": "recomendar_supervivencia"
+  },
+  {
+    "id": "recomendacion-exploracion",
+    "consulta": "Qué llevo para salir a explorar",
+    "claves": "exploracion explorar viaje llevar equipo mochila biomas perderme expedicion",
+    "respuesta": "Para una primera exploración por el Overworld te recomiendo comida, herramientas, antorchas y bloques de apoyo. Antes de salir, anota las coordenadas de tu base y empieza con un recorrido corto.\n\nLleva un mapa o una brújula si dispones de ellos. Ojo: una brújula normal apunta al punto de aparición del mundo, no necesariamente a tu casa o cama. No confíes en ella como único método para volver.\n\n¿Vas a explorar la superficie o entrar en cuevas?",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/exploring-minecraft",
+      "https://www.minecraft.net/en-us/article/taking-inventory--compass"
+    ],
+    "version": "Consejos generales basados en guías oficiales. Las propuestas de diseño y prioridades son recomendaciones editoriales, no reglas ni recetas del juego.",
+    "intencion": "recomendar_exploracion"
+  }
+]

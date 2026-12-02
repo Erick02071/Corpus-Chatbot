@@ -19,10 +19,11 @@ from memoria import Memoria
 from mapas import enlace_chunkbase
 from juego import Vocabulario, conocimientos, es_receta, es_fragmento_material, resolver_receta
 from recetario import Recetario
+from recomendaciones import recomendacion
 from reglas_chat import PATRON_VERSION, es_afirmacion_util, es_seguimiento, es_version, extraer_ensenanza, regla_ajena, respuesta_ajena, separar_preguntas, texto_simple
 
 BASE = Path(__file__).resolve().parent
-REVISION_MOTOR = 'ia-local-instruct-historial-2026-12-02'
+REVISION_MOTOR = 'recomendaciones-rapidas-2026-12-02'
 SINONIMOS = {
     r'\b(?:netherite|neterita)\b': 'netherita',
     r'\blapis\s+lazuli\b': 'lapislazuli',
@@ -118,6 +119,7 @@ class Chatbot:
         tecnico = self.carpeta / 'conocimientos_tecnicos.json'
         self.tecnicos = json.loads(tecnico.read_text(encoding='utf-8')) if tecnico.is_file() else []
         self.basicos += self.tecnicos
+        self.basicos += json.loads((self.carpeta / 'conocimientos_recomendaciones.json').read_text(encoding='utf-8'))
         self.basicos += conocimientos()
         self.basicos += self.recetario.registros
         for dato in self.basicos:
@@ -268,7 +270,7 @@ class Chatbot:
     def _usar_modelo(self, mensaje, resultado):
         if resultado.estado in {'saludo', 'feedback', 'enseñanza', 'version_anotada', 'referencia_mapa', 'aclaracion_receta', 'memoria_personal', 'aclaracion_version', 'bug_sin_verificar', 'version_sin_verificar'}:
             return False
-        if resultado.id_respuesta.startswith(('receta-', 'catalogo-receta-', 'material-', 'bug-')):
+        if resultado.id_respuesta.startswith(('receta-', 'catalogo-receta-', 'material-', 'bug-', 'recomendacion-')):
             return False
         categoria = regla_ajena(mensaje)
         return not categoria or categoria == 'edicion' or bool(re.search(r'\bminecraft\b', texto_simple(mensaje)))
@@ -398,6 +400,12 @@ class Chatbot:
         if not limpio:
             return Resultado('Cuéntame qué objeto o criatura te está dando problemas.', estado='aclaracion')
         consulta_tecnica = texto_simple(consulta).strip(' ¿?¡!.')
+        consejo = recomendacion(mensaje)
+        if not consejo and es_seguimiento(mensaje) and recomendacion(self.pregunta_pendiente):
+            consejo = recomendacion('recomiendame ' + mensaje)
+        consejo = consejo or recomendacion(consulta)
+        if consejo:
+            return self._entregar(self.indices[consejo], 1.0, consulta)
         for dato in self.tecnicos:
             if any(re.search(patron, consulta_tecnica) for patron in dato.get('patrones', [])):
                 return self._entregar(self.indices[dato['id']], 1.0, consulta)
