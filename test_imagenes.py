@@ -3,7 +3,7 @@ import hashlib
 import unittest
 
 from chatbot import Chatbot
-from imagenes import BASE, catalogo, imagenes_relacionadas
+from imagenes import BASE, catalogo, imagenes_relacionadas, imagenes_de_respuesta
 
 
 class PruebasImagenes(unittest.TestCase):
@@ -18,6 +18,26 @@ class PruebasImagenes(unittest.TestCase):
 
     def test_sin_coincidencia_no_inventa_imagen(self):
         self.assertFalse(imagenes_relacionadas('precio del dolar'))
+
+    def test_cambio_material_no_hereda_imagenes_anteriores(self):
+        bot = Chatbot(ruta_memoria=':memory:')
+        try:
+            bot.responder('como se craftea un pico de diamante')
+            for pregunta, esperado in [('y un pico de piedra?', 'stone_pickaxe'), ('y uno de hierro?', 'iron_pickaxe')]:
+                resultado = bot.responder(pregunta)
+                fila = bot.filas[bot.indices[resultado.id_respuesta]]
+                contexto = bot.memoria.turnos(bot.chat)[-1]['resultado']['consulta_contexto']
+                imagenes = imagenes_de_respuesta(contexto, fila)
+                self.assertEqual(imagenes[0]['id'], esperado)
+                self.assertFalse({'diamond', 'diamond_pickaxe'} & {i['id'] for i in imagenes})
+        finally:
+            bot.memoria.conexion.close()
+
+    def test_receta_guardada_con_contexto_antiguo(self):
+        fila = {'id_respuesta': 'receta-pickaxe-stone', 'consulta_cubierta': 'Cómo fabricar pico de piedra'}
+        imagenes = imagenes_de_respuesta('como crafteo pico de diamante y uno de piedra', fila)
+        self.assertEqual(imagenes[0]['id'], 'stone_pickaxe')
+        self.assertNotIn('diamond', [i['id'] for i in imagenes])
 
     def test_catalogo_local_integro(self):
         self.assertGreater(len(catalogo()), 500)

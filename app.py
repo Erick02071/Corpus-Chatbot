@@ -10,7 +10,7 @@ import streamlit as st
 import streamlit.components.v1 as componentes
 
 from chatbot import Chatbot, REVISION_MOTOR
-from imagenes import imagenes_relacionadas
+from imagenes import imagenes_relacionadas, imagenes_de_respuesta
 from ia_local import ModeloLocal
 from paisaje import estilo_paisaje, recorrido
 from reglas_chat import es_version
@@ -239,7 +239,7 @@ def main():
         imagenes = []
         if fila and mensaje.get('estado') != 'version_sin_verificar':
             pregunta = mensaje.get('consulta_contexto') or (st.session_state.historial[indice - 1]['texto'] if indice else '')
-            imagenes = imagenes_relacionadas(pregunta, fila['consulta_cubierta'])
+            imagenes = imagenes_de_respuesta(pregunta, fila)
         elif mensaje.get('origen') == 'modelo_local':
             pregunta = mensaje.get('consulta_contexto') or (st.session_state.historial[indice - 1]['texto'] if indice else '')
             imagenes = imagenes_relacionadas(pregunta)

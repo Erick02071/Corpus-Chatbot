@@ -114,6 +114,20 @@ def catalogo():
     return json.loads(ruta.read_text(encoding='utf-8')) if ruta.is_file() else []
 
 
+@lru_cache(maxsize=1)
+def nombres_oficiales():
+    ruta = BASE.parent.parent / 'catalogo_juego' / 'nombres.json'
+    return json.loads(ruta.read_text(encoding='utf-8')) if ruta.is_file() else {}
+
+
+def imagenes_de_respuesta(consulta, fila):
+    """Una receta resuelta determina el objeto, aunque el contexto cite materiales anteriores."""
+    tema = fila['consulta_cubierta']
+    if fila['id_respuesta'].startswith(('receta-', 'catalogo-receta-')):
+        return imagenes_relacionadas(tema)
+    return imagenes_relacionadas(consulta, tema)
+
+
 def imagenes_relacionadas(consulta, tema='', limite=3):
     """Prioriza la pregunta real; el tema de la respuesta aporta contexto secundario."""
     consulta, tema = simple(consulta), simple(tema)
@@ -122,6 +136,9 @@ def imagenes_relacionadas(consulta, tema='', limite=3):
         nombre, alias = ALIAS.get(imagen['id'], (imagen['nombre'], ''))
         # Las frases inglesas se reconocen como unidades; los alias españoles incluyen tokens.
         terminos = {simple(imagen['nombre']), simple(imagen['id'].replace('_', ' '))}
+        oficiales = nombres_oficiales().get(imagen['id'], {})
+        terminos.update(simple(n) for n in oficiales.values())
+        nombre = ALIAS.get(imagen['id'], (oficiales.get('es_mx', imagen['nombre']), ''))[0]
         terminos.update(FRASES.get(imagen['id'], alias.split()))
         terminos.discard('')
         terminos -= {'de', 'del', 'la', 'las', 'los', 'en', 'el', 'con', 'almas', 'hierro' if imagen['id'] != 'iron_ingot' else ''}
