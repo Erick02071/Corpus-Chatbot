@@ -108,6 +108,18 @@ class Vocabulario:
                 for forma in [identificador.replace('_', ' '), *nombres.values()]:
                     self.terminos.setdefault(limpio(forma), set()).add(identificador)
         self.max_palabras = max(map(lambda t: len(t.split()), self.terminos), default=1)
+        archivo = BASE / 'fuentes_ampliadas' / 'titulos_busqueda.json'
+        if archivo.is_file():
+            for titulo in json.loads(archivo.read_text(encoding='utf-8')):
+                if len(titulo.split()) <= 4:
+                    self.terminos.setdefault(limpio(titulo), set()).add('wiki:' + titulo)
+        self.max_palabras = max(map(lambda t: len(t.split()), self.terminos), default=1)
+        archivo = BASE / 'fuentes_ampliadas' / 'nombres.json'
+        if archivo.is_file():
+            for identificador, nombre in json.loads(archivo.read_text(encoding='utf-8')).items():
+                self.terminos.setdefault(limpio(nombre), set()).add(identificador)
+                self.terminos.setdefault(limpio(identificador.replace('_', ' ')), set()).add(identificador)
+        self.max_palabras = max(map(lambda t: len(t.split()), self.terminos), default=1)
 
     def reconocer(self, texto):
         palabras = limpio(texto).split()

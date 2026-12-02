@@ -161,11 +161,11 @@ conservadas para revisión en `fuentes_complementarias/arqade_aceptadas.json`.
 No se cuentan como 255 respuestas nuevas activadas ni como preguntas necesariamente
 distintas del corpus previo. Cinco síntesis revisadas en español se incorporan
 desde `conocimientos_complementarios.json`, con atribución a los autores originales.
-El chatbot dispone de 1244 registros utilizables: 343 del corpus previo, 10 básicos,
+Antes de la ampliación enciclopédica, la base disponía de 1244 registros utilizables: 343 del corpus previo, 10 básicos,
 5 complementarios, 24 técnicos, 68 de recetas y materiales, 8 referencias sobre criaturas
 y exploración, 4 recomendaciones documentadas y 782 recetas por producto del catálogo Java 1.21.1. Este último contiene
 1470 variantes de receta y 1333 objetos; no son frases raspadas de un foro.
-El vocabulario reconoce 3581 formas en español e inglés, con nombres de recursos oficiales. Para renovar la muestra: `python ampliar_fuentes.py`.
+El vocabulario inicial reconocía 3581 formas en español e inglés, con nombres de recursos oficiales. Para renovar la muestra: `python ampliar_fuentes.py`.
 
 ## Bugs, trucos y atajos
 
@@ -268,3 +268,25 @@ Estas respuestas se entregan directamente, sin esperar a Ollama. No se presentan
 como recetas obligatorias ni se aplican automáticamente a expediciones especializadas.
 El resto de preguntas que pasan por generación local siguen dependiendo de la
 velocidad del modelo y del hardware. No se realizó un nuevo raspado masivo.
+
+## Ampliación enciclopédica del 2 de diciembre de 2026
+
+La base anterior de 1244 registros se conserva. Se añaden 2986 fichas estructuradas,
+1882 fragmentos de Minecraft Wiki en español y 8 extractos breves de guías oficiales:
+6120 registros en total. Se recopilaron 648 artículos de la Wiki; se excluyeron
+secciones de historial, galerías, navegación y referencias del índice de respuestas.
+Son registros y fragmentos, no 6120 preguntas independientes revisadas a mano.
+
+Las fichas cubren biomas, alimentos, bloques, herramientas, objetos, encantamientos
+y medidas de entidades de Java 26.1. Los recuentos de biomas tienen referencias
+separadas para Java 1.21.1, 1.21.11 y 26.1. Las preguntas sobre recuentos y propiedades
+identificadas, y las definiciones de artículos reconocidos, se responden directamente
+sin esperar al modelo. El modelo recibe ahora primero la referencia seleccionada
+por el motor, con fragmentos más extensos para no perder datos importantes.
+
+No es conocimiento exhaustivo ni equivale a estar actualizado a cualquier versión.
+La Wiki puede contener información histórica y no todos los datos se han comprobado
+manualmente. Las respuestas muestran revisión, fuente y límites de versión.
+Las recetas, el corpus de foros, las imágenes y el historial siguen utilizándose.
+
+Procedencia, licencias y reconstrucción: [fuentes_ampliadas/CREDITOS.md](fuentes_ampliadas/CREDITOS.md).

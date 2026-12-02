@@ -1,0 +1,90 @@
+[
+  {
+    "id": "oficial-how-minecraft",
+    "consulta": "Cómo jugar a Minecraft",
+    "claves": "Cómo jugar a Minecraft ¡Te damos la bienvenida! Minecraft es un juego que consiste en colocar bloques y vivir aventuras. Se trata de una experiencia de supervivencia sobre mantenerse con vida en tu propio mundo de fantasía, el cual también es un espacio creativo para construir casi cualquier cosa que te imagines. Sabemos que Minecraft puede resultar intimidante para los ",
+    "respuesta": "¡Te damos la bienvenida! Minecraft es un juego que consiste en colocar bloques y vivir aventuras. Se trata de una experiencia de supervivencia sobre mantenerse con vida en tu propio mundo de fantasía, el cual también es un espacio creativo para construir casi cualquier cosa que te imagines. Sabemos que Minecraft puede resultar intimidante para los novatos, así que hemos diseñado esta sencilla guía para que comiences con buen pie. Tienes nuestra palabra: ¡tendrás toda la experiencia de un maestro minero en poco tiempo! Recomendamos que comiences a leer la guía por los Consejos para comenzar a jugar y sobrevivir . Aun así, cualquier forma que elijas de empezar a jugar a Minecraft será la correcta. ¿Cómo quieres jugar a Minecraft? Selecciona Un jugador en el menú principal, y luego Crear nuevo mundo. Verás esto: Los secretos para una larga supervivencia son un suministro estable de comida y mantenerse a salvo de los monstruos. Por suerte, construir un refugio es fácil. Tu mano es tu primera herramienta de extracción, así que úsala para golpear árboles o tierra hasta que se\n\nExtracto de la guía oficial; consulta la fuente para el artículo completo.",
+    "fuentes": [
+      "https://www.minecraft.net/es-es/article/how-minecraft"
+    ],
+    "version": "Guía oficial recopilada el 2 de diciembre de 2026; puede describir mecánicas históricas. Extracto de hasta 180 palabras.",
+    "intencion": "consulta_guia_oficial"
+  },
+  {
+    "id": "oficial-how-craft",
+    "consulta": "How to craft",
+    "claves": "How to craft Puede que ya te hayas olido que la fabricación juega un gran papel en Minecraft. No tienes por qué fabricar nada, pero esto implicará que, seguramente, no llegues muy lejos en el juego. Tú eliges cómo enfocar el tema de la fabricación. Si te ha picado la curiosidad sobre el arte de la fabricación, ¡echemos un vistazo a los conceptos básicos! Lo pri",
+    "respuesta": "Puede que ya te hayas olido que la fabricación juega un gran papel en Minecraft. No tienes por qué fabricar nada, pero esto implicará que, seguramente, no llegues muy lejos en el juego. Tú eliges cómo enfocar el tema de la fabricación. Si te ha picado la curiosidad sobre el arte de la fabricación, ¡echemos un vistazo a los conceptos básicos! Lo primero es prepararse. No se puede fabricar nada de la nada (aunque sería muy guay, inspirador y seguramente destruyera el tejido del universo). Para empezar, vamos a fabricar algo que te ayudará con la fabricación en si misma: una mesa de fabricación . La mesa de fabricación permite usar todas las recetas de fabricación disponibles en Minecraft. Hay montones de artículos básicos que se pueden crear sin una mesa de fabricación: bloques de construcción, herramientas de extracción y armaduras (seguridad y estilo, dos en uno), por ejemplo. Tanto si vas a fabricar desde el inventario como si lo vas a hacer desde una mesa de fabricación, necesitarás dos cosas: una receta y suministros. Para hacer tortitas se necesitan\n\nExtracto de la guía oficial; consulta la fuente para el artículo completo.",
+    "fuentes": [
+      "https://www.minecraft.net/es-es/article/how-craft"
+    ],
+    "version": "Guía oficial recopilada el 2 de diciembre de 2026; puede describir mecánicas históricas. Extracto de hasta 180 palabras.",
+    "intencion": "consulta_guia_oficial"
+  },
+  {
+    "id": "oficial-exploring-minecraft",
+    "consulta": "Exploración de la Superficie en Minecraft",
+    "claves": "Exploración de la Superficie en Minecraft El mundo de Minecraft es enorme y, en muchos casos, intimidante. De hecho, algunos se atreverían a decir que es infinito . Los bloques cubren la tierra hasta donde alcanza la mirada, e incluso más allá. Te llevaría literalmente la vida entera explorar todo el terreno de un solo mundo. Este mundo tan vasto promete sorpresas sin fin, ya sean emociona",
+    "respuesta": "El mundo de Minecraft es enorme y, en muchos casos, intimidante. De hecho, algunos se atreverían a decir que es infinito . Los bloques cubren la tierra hasta donde alcanza la mirada, e incluso más allá. Te llevaría literalmente la vida entera explorar todo el terreno de un solo mundo. Este mundo tan vasto promete sorpresas sin fin, ya sean emocionantes y adorables o extrañas e incluso un tanto aterradoras. ¿Qué habrá más allá del próximo bioma? ¡Vamos a explorarlo juntos! Descubrir nuevos lugares siempre es emocionante, y un mundo de Minecraft puede contener más de 60 tipos distintos de bioma (los entornos de Minecraft), cada uno con su propia temática y estilo. Los biomas pueden tener distintos entornos, como bosques y desiertos. Algunos tienen bloques que no aparecen en ninguna otra zona. Otros contienen estructuras , objetos, criaturas y secretos específicos. Algunos de estos biomas, como la llanura y el bosque, se generan a una frecuencia más alta al crear un nuevo mundo con las opciones estándar. Estos biomas tienen los recursos básicos que necesitas para sobrevivir y construir\n\nExtracto de la guía oficial; consulta la fuente para el artículo completo.",
+    "fuentes": [
+      "https://www.minecraft.net/es-es/article/exploring-minecraft"
+    ],
+    "version": "Guía oficial recopilada el 2 de diciembre de 2026; puede describir mecánicas históricas. Extracto de hasta 180 palabras.",
+    "intencion": "consulta_guia_oficial"
+  },
+  {
+    "id": "oficial-minecraft-mobs",
+    "consulta": "Todos los conocimientos que necesitas sobre las criaturas de Minecraft",
+    "claves": "Todos los conocimientos que necesitas sobre las criaturas de Minecraft Minecraft es mucho más que un mundo con bloques. También es un mundo con criaturas. Y no, con «criaturas» no nos referimos a niños pequeños (bueno, puede que haya algo parecido, pero ya hablaremos de ello). Nos referimos a objetos móviles, personajes no jugadores que habitan todas las dimensiones de Minecraft. Comprender cómo interactuar con cada c",
+    "respuesta": "Minecraft es mucho más que un mundo con bloques. También es un mundo con criaturas. Y no, con «criaturas» no nos referimos a niños pequeños (bueno, puede que haya algo parecido, pero ya hablaremos de ello). Nos referimos a objetos móviles, personajes no jugadores que habitan todas las dimensiones de Minecraft. Comprender cómo interactuar con cada criatura puede resultar útil, e incluso crucial, al jugar al modo de supervivencia. Tanto un encuentro con un explosivo creeper como con una dócil vaca pueden presentar desafíos y oportunidades singulares. Vamos a aprender todo lo que hay que saber sobre las criaturas de Minecraft. Te puedes encontrar criaturas de todas las formas y tamaños. Algunas vuelan por los cielos, otras nadan en el océano. Todas ellas están categorizadas en tres tipos distintos de comportamiento que dictan su nivel de agresividad: neutrales, pasivas y hostiles. Las criaturas pasivas son seres amables que no tienen nada contra ti. Sus reacciones frente a los jugadores pueden variar (algunas huyen en cuanto te ven), pero el denominador común de este grupo de criaturas es que nunca te\n\nExtracto de la guía oficial; consulta la fuente para el artículo completo.",
+    "fuentes": [
+      "https://www.minecraft.net/es-es/article/minecraft-mobs"
+    ],
+    "version": "Guía oficial recopilada el 2 de diciembre de 2026; puede describir mecánicas históricas. Extracto de hasta 180 palabras.",
+    "intencion": "consulta_guia_oficial"
+  },
+  {
+    "id": "oficial-health-minecraft",
+    "consulta": "Todos los conocimientos que necesitas sobre la salud en Minecraft",
+    "claves": "Todos los conocimientos que necesitas sobre la salud en Minecraft La Superficie es un lugar alucinante con un vasto paisaje lleno de bloques e innumerables joyas ocultas. Sin embargo, si juegas en el modo de supervivencia, también es un lugar bastante peligroso. Peor aún si estás en el Nether o en el End. Si alguna vez has tenido un encontronazo poco amigable , también te habrás dado cuenta de que los corazones r",
+    "respuesta": "La Superficie es un lugar alucinante con un vasto paisaje lleno de bloques e innumerables joyas ocultas. Sin embargo, si juegas en el modo de supervivencia, también es un lugar bastante peligroso. Peor aún si estás en el Nether o en el End. Si alguna vez has tenido un encontronazo poco amigable , también te habrás dado cuenta de que los corazones rojos de la parte inferior de la pantalla se agitan y se ponen negros. O peor, ¡desaparecen del todo hasta que aparece la infame pantalla de muerte! Pues eso es porque te han hecho daño a la salud, amigui. Afortunadamente, hay algunas cosas que puedes hacer para evitarlo. Vamos a determinar qué mecánicas afectan a la salud y las mejores formas de gestionar la barra de corazones rojos para que viajes más lejos, pelees más fuerte y construyas durante mucho más tiempo. Al jugar en el modo de supervivencia, verás una fila de corazones sobre la barra de la parte inferior de la pantalla. Se trata de la barra de salud, y muestra tu estado de salud, cuánto\n\nExtracto de la guía oficial; consulta la fuente para el artículo completo.",
+    "fuentes": [
+      "https://www.minecraft.net/es-es/article/health-minecraft"
+    ],
+    "version": "Guía oficial recopilada el 2 de diciembre de 2026; puede describir mecánicas históricas. Extracto de hasta 180 palabras.",
+    "intencion": "consulta_guia_oficial"
+  },
+  {
+    "id": "oficial-how-survive-your-first-night-minecraft",
+    "consulta": "How to survive your first night in Minecraft",
+    "claves": "How to survive your first night in Minecraft La Superficie, el cúbico paisaje en el que aparece el jugador al entrar en un nuevo mundo de Minecraft es un lugar luminoso y tranquilo. Bueno, ¡por lo menos durante el día! Sin embargo, la noche puede convertirse en una experiencia que algunos tacharían de terrorífica (especialmente si se trata de su primera aventura nocturna en el modo superviven",
+    "respuesta": "La Superficie, el cúbico paisaje en el que aparece el jugador al entrar en un nuevo mundo de Minecraft es un lugar luminoso y tranquilo. Bueno, ¡por lo menos durante el día! Sin embargo, la noche puede convertirse en una experiencia que algunos tacharían de terrorífica (especialmente si se trata de su primera aventura nocturna en el modo supervivencia de Minecraft). Con la puesta de sol, la oscuridad cae sobre el mundo, y con ella, las criaturas hostiles. Para los nuevos jugadores, enfrentarse a estas criaturas puede resultar un desafío, y, claro, ¡a nadie le gusta que le derroten una y otra vez! Sobre todo si no sabes cómo contraatacar o evitarlas. Así pues, ¿cómo te mantienes con vida cuando hay monstruos gruñendo y acechando por todas partes? Afortunadamente, hay más de una forma de afrontar esta situación. Depende de ti elegir una u otra. Las criaturas son personajes no jugables de todas formas y tamaños. Algunas sobrevuelan los biomas, mientras que otras se sumergen en el océano. Las criaturas pueden ser o bien pasivas (no te atacarán), o bien\n\nExtracto de la guía oficial; consulta la fuente para el artículo completo.",
+    "fuentes": [
+      "https://www.minecraft.net/es-es/article/how-survive-your-first-night-minecraft"
+    ],
+    "version": "Guía oficial recopilada el 2 de diciembre de 2026; puede describir mecánicas históricas. Extracto de hasta 180 palabras.",
+    "intencion": "consulta_guia_oficial"
+  },
+  {
+    "id": "oficial-make-your-houses-better",
+    "consulta": "Make Your Houses Better",
+    "claves": "Make Your Houses Better Tutorial Difficulty: 1/10 They say that the best artists never stop learning, and since Minecraft is an art (depending on who you ask, but we all know it is), then builders never stop learning, too. What better way to keep improving your skills and knowledge than with Avomance 's tutorial that's all about making your Minecraft buildings look better",
+    "respuesta": "Tutorial Difficulty: 1/10 They say that the best artists never stop learning, and since Minecraft is an art (depending on who you ask, but we all know it is), then builders never stop learning, too. What better way to keep improving your skills and knowledge than with Avomance 's tutorial that's all about making your Minecraft buildings look better in five easy ways? The tutorial is about houses, but the tips can apply to just about any building! The first way is with depth : adding overhangs on to roofs, varying the materials you use, and making sure there aren't too many \"flat areas\" on your houses: swapping out glass blocks for panes, putting your front door into a little recess, and decorating the base of your house with steps to make it look less like a big ol' block on the landscape. The next step is texture . By varying the materials on your house, even if it's just cobblestone and wood, you're already part of the way there! A neat trick that a lot of the pro Minecrafters\n\nExtracto de la guía oficial; consulta la fuente para el artículo completo.",
+    "fuentes": [
+      "https://www.minecraft.net/es-es/article/make-your-houses-better"
+    ],
+    "version": "Guía oficial recopilada el 2 de diciembre de 2026; puede describir mecánicas históricas. Extracto de hasta 180 palabras.",
+    "intencion": "consulta_guia_oficial"
+  },
+  {
+    "id": "oficial-minecraft-controls",
+    "consulta": "Minecraft Controls",
+    "claves": "Minecraft Controls La información e imágenes siguientes se han extraído e inspirado parcialmente en \"Minecraft Guide to Exploration\". Puedes conseguir el libro aquí . - Jugar a Minecraft significa presionar botones. Botones que a veces se encuentran en teclados, a veces en mandos, en un ratón o incluso botones virtuales en una pantalla. No obstante, para poder extrae",
+    "respuesta": "La información e imágenes siguientes se han extraído e inspirado parcialmente en \"Minecraft Guide to Exploration\". Puedes conseguir el libro aquí . - Jugar a Minecraft significa presionar botones. Botones que a veces se encuentran en teclados, a veces en mandos, en un ratón o incluso botones virtuales en una pantalla. No obstante, para poder extraer y fabricar con éxito, hay que saber qué botones pulsar y cuando: de esto va el artículo. A continuación, encontrarás los sistemas de control predeterminados para ratón y teclado, mando y pantalla táctil. Los controles básicos de Minecraft son prácticamente iguales en ambas versiones del juego: Bedrock y Java. Así que, a menos que se mencione que existe una diferencia, puedes asumir que el funcionamiento será el mismo en ambos. ¿No te gustan las elecciones predeterminadas? Puedes cambiarlas con nuestra bendición. Hacerlo es pan comido: ve al menú de opciones para poder personalizar con exactitud tus interacciones con Minecraft en tu dispositivo. Si te haces un lío al personalizar la configuración, cuentas con una opción en este mismo menú para devolver todos los controles\n\nExtracto de la guía oficial; consulta la fuente para el artículo completo.",
+    "fuentes": [
+      "https://www.minecraft.net/es-es/article/minecraft-controls"
+    ],
+    "version": "Guía oficial recopilada el 2 de diciembre de 2026; puede describir mecánicas históricas. Extracto de hasta 180 palabras.",
+    "intencion": "consulta_guia_oficial"
+  }
+]

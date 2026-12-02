@@ -89,3 +89,9 @@ Son comprobaciones de esos casos, no una evaluación exhaustiva de exactitud.
 Los modelos sin documentos habían inventado datos; por eso se exige respaldo.
 El historial conserva conversaciones y datos enseñados; no reentrena los pesos
 del modelo ni convierte automáticamente cada pregunta en conocimiento verificado.
+
+La ampliación enciclopédica incorpora 6120 registros en total. Los recuentos de
+biomas, propiedades técnicas identificadas y definiciones reconocidas se sirven
+directamente sin generación. También se recuperan fragmentos de la Wiki cuando
+un tema explícito y varias palabras de la pregunta coinciden con su texto. Las
+respuestas indican la revisión y pueden describir versiones históricas.

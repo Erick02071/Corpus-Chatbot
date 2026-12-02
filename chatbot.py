@@ -8,6 +8,7 @@ import re
 import sys
 import unicodedata
 from dataclasses import asdict, dataclass, fields
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -20,10 +21,11 @@ from mapas import enlace_chunkbase
 from juego import Vocabulario, conocimientos, es_receta, es_fragmento_material, resolver_receta
 from recetario import Recetario
 from recomendaciones import recomendacion
+from enciclopedia import Enciclopedia
 from reglas_chat import PATRON_VERSION, es_afirmacion_util, es_seguimiento, es_version, extraer_ensenanza, regla_ajena, respuesta_ajena, separar_preguntas, texto_simple
 
 BASE = Path(__file__).resolve().parent
-REVISION_MOTOR = 'recomendaciones-rapidas-2026-12-02'
+REVISION_MOTOR = 'enciclopedia-ampliada-2026-12-02'
 SINONIMOS = {
     r'\b(?:netherite|neterita)\b': 'netherita',
     r'\blapis\s+lazuli\b': 'lapislazuli',
@@ -52,10 +54,19 @@ VACIAS = set('a al algo algun alguna aunque con como cual cuando de del donde el
 ENTIDADES = set('netherita cobre amatista material madera piedra palo hacha pala azada casco pechera pantalones botas bug fallo atajo truco teclado inventario chunk duplicacion cueva obsidiana experiencia fortaleza muerte inventario wither esqueleto aldeano diamante lapislazuli esmeralda hierro oro cuero pez tortuga enderman creeper zombi bruja evocador saqueador ghast blaze piglin strider shulker arana lobo caballo oveja pollo gato trigo patata zanahoria cactus cacao semilla roble saco portal nether elitros mapa coordenada armadura escudo espada pico libro encantamiento infinidad flecha tolva vagoneta horno observador piston redstone andamio champinon cristal dragon golem base castillo casa cama nieve hielo agua lava comida hambre'.split())
 
 
+@lru_cache(maxsize=24000)
+def corregir_termino(palabra):
+    cercana = difflib.get_close_matches(palabra, sorted(ENTIDADES), n=1, cutoff=0.9)
+    return cercana[0] if cercana else palabra
+
+
 def normalizar(texto):
     texto = unicodedata.normalize('NFKD', texto.casefold())
     texto = ''.join(c for c in texto if not unicodedata.combining(c))
     texto = re.sub(r'\bdonde saco\b', 'donde consigo', texto)
+    if re.search(r'\bofertas?\b', texto):
+        texto = re.sub(r'\b(?:agot\w*|acabaron|acabado|acabadas)\b', 'reponer', texto)
+        texto = re.sub(r'\breponen\b', 'reponer', texto)
     texto = re.sub(r'\bno (?:tienen|tiene|dan|tengan) (?:bebes|crias)\b', 'no reproducir', texto)
     for patron, sustituto in SINONIMOS.items():
         texto = re.sub(patron, sustituto, texto)
@@ -66,9 +77,7 @@ def normalizar(texto):
         elif palabra.endswith('es') and palabra[:-2] in ENTIDADES:
             palabra = palabra[:-2]
         if palabra not in ENTIDADES and len(palabra) >= 6:
-            cercana = difflib.get_close_matches(palabra, sorted(ENTIDADES), n=1, cutoff=0.9)
-            if cercana:
-                palabra = cercana[0]
+            palabra = corregir_termino(palabra)
         if palabra not in VACIAS:
             palabras.append(palabra)
     return ' '.join(palabras)
@@ -98,6 +107,7 @@ class Chatbot:
         self.modelo_local = modelo_local
         self.vocabulario = Vocabulario()
         self.recetario = Recetario()
+        self.enciclopedia = Enciclopedia()
         with (self.carpeta / 'corpus_espanol_preparado.csv').open(encoding='utf-8-sig', newline='') as archivo:
             corpus = {r['id_respuesta']: r for r in csv.DictReader(archivo)}
         with (self.carpeta / 'respuestas.csv').open(encoding='utf-8-sig', newline='') as archivo:
@@ -122,6 +132,7 @@ class Chatbot:
         self.basicos += json.loads((self.carpeta / 'conocimientos_recomendaciones.json').read_text(encoding='utf-8'))
         self.basicos += conocimientos()
         self.basicos += self.recetario.registros
+        self.basicos += self.enciclopedia.registros
         for dato in self.basicos:
             self.filas.append({
                 'id_respuesta': dato['id'], 'id_pregunta': dato['id'],
@@ -268,7 +279,7 @@ class Chatbot:
         return resultado
 
     def _usar_modelo(self, mensaje, resultado):
-        if resultado.estado in {'saludo', 'feedback', 'enseñanza', 'version_anotada', 'referencia_mapa', 'aclaracion_receta', 'memoria_personal', 'aclaracion_version', 'bug_sin_verificar', 'version_sin_verificar'}:
+        if resultado.estado in {'saludo', 'feedback', 'enseñanza', 'version_anotada', 'referencia_mapa', 'aclaracion_receta', 'memoria_personal', 'aclaracion_version', 'bug_sin_verificar', 'version_sin_verificar', 'dato_enciclopedia'}:
             return False
         if resultado.id_respuesta.startswith(('receta-', 'catalogo-receta-', 'material-', 'bug-', 'recomendacion-')):
             return False
@@ -278,10 +289,15 @@ class Chatbot:
     def _generar_local(self, mensaje, respaldo):
         vp = self.palabras.transform([normalizar(self._consulta_actual)])
         puntos = (self.matriz_palabras @ vp.T).toarray().ravel()
+        puntos *= np.array([not f['id_respuesta'].startswith(('ficha-', 'biomas-cantidad-')) for f in self.filas])
         indices = [int(i) for i in np.argsort(puntos)[::-1][:4] if puntos[i] > 0.05]
+        if respaldo.id_respuesta in self.indices:
+            primero = self.indices[respaldo.id_respuesta]
+            indices = [primero] + [i for i in indices if i != primero]
+            indices = indices[:4]
         referencias = [{'id': self.filas[i]['id_respuesta'],
                         'pregunta': self.filas[i]['consulta_cubierta'],
-                        'respuesta': self.filas[i]['respuesta_es'][:700],
+                        'respuesta': self.filas[i]['respuesta_es'][:1100],
                         'version': self.filas[i]['version_minecraft']} for i in indices]
         if not referencias:
             return respaldo
@@ -292,6 +308,9 @@ class Chatbot:
             respaldo.nota = (respaldo.nota + ' ' if respaldo.nota else '') + 'El modelo local no respondió. Se muestra el resultado del corpus.'
             return respaldo
         if not respuesta['minecraft']:
+            if self.vocabulario.reconocer(self._consulta_actual):
+                respaldo.nota = (respaldo.nota + ' ' if respaldo.nota else '') + 'Se conserva el corpus: el modelo clasificó incorrectamente un término del juego como ajeno.'
+                return respaldo
             texto, enlace = respuesta_ajena(mensaje)
             return Resultado(texto, estado='fuera_de_tema', enlace_recomendado=enlace)
         ids_ofrecidos = {r['id'] for r in referencias}
@@ -428,6 +447,13 @@ class Chatbot:
         receta_catalogo = self.recetario.resolver(consulta, self.vocabulario)
         if receta_catalogo:
             return self._entregar(self.indices[receta_catalogo], 1.0, consulta)
+        ficha = self.enciclopedia.resolver(mensaje, self.version, self.vocabulario)
+        if ficha and ficha in self.indices and not ficha.startswith('wiki-'):
+            resultado = self._entregar(self.indices[ficha], 1.0, consulta)
+            resultado.estado = 'dato_enciclopedia'
+            if ficha.startswith('biomas-cantidad-') and self.version and self.version not in {'1.21.1', '1.21.11', '26.1'}:
+                resultado.nota += f' Tu versión {self.version} no tiene un recuento propio en este catálogo; se muestra la referencia de Java 26.1.'
+            return resultado
         if 'netherita' in normalizar(consulta).split() and not es_receta(consulta):
             if re.search(r'^(?:que es|para que sirve|como (?:consigo|obtengo|conseguir|obtener)|donde (?:consigo|obtengo)|explicame|netherita\b|netherite\b)', consulta_tecnica):
                 return self._entregar(self.indices['material-netherita'], 1.0, consulta)
@@ -447,6 +473,10 @@ class Chatbot:
             return self._entregar(self.indices[basico], 1.0, consulta)
         if limpio in self.consultas_exactas:
             return self._entregar(self.consultas_exactas[limpio], 1.0, consulta)
+        if ficha and ficha.startswith('wiki-'):
+            resultado = self._entregar(self.indices[ficha], 1.0, consulta)
+            resultado.estado = 'dato_enciclopedia'
+            return resultado
         if re.search(r'\b(?:pesa|pesan|peso|kilogramos|kilometros por hora)\b', texto_simple(consulta)):
             return Resultado('No tengo un dato documentado para esa medida en Minecraft. ¿Te refieres a una mecánica concreta del juego?', estado='sin_conocimiento')
         entidades = set(limpio.split()) & ENTIDADES
@@ -471,6 +501,8 @@ class Chatbot:
         vc = self.caracteres.transform([limpio])
         puntuaciones = (0.8 * (self.matriz_palabras @ vp.T).toarray().ravel()
                         + 0.2 * (self.matriz_caracteres @ vc.T).toarray().ravel())
+        # Una medida técnica no responde una pregunta general sobre comportamiento.
+        puntuaciones *= np.array([not f['id_respuesta'].startswith(('ficha-', 'biomas-cantidad-')) for f in self.filas])
         acciones = set(limpio.split()) & {'quitar', 'reproducir', 'entrar'}
         if acciones:
             compatibles = np.array([acciones <= a for a in self.acciones_documentos])
@@ -489,6 +521,11 @@ class Chatbot:
         mejor = int(np.argmax(puntuaciones))
         puntos = float(puntuaciones[mejor])
         if puntos < 0.24:
+            fragmento = self.enciclopedia.buscar_fragmento(consulta)
+            if fragmento:
+                resultado = self._entregar(self.indices[fragmento], 1.0, consulta)
+                resultado.estado = 'dato_enciclopedia'
+                return resultado
             return Resultado('Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?',
                              estado='sin_conocimiento', enlace_recomendado='https://minecraft.wiki/?' + urlencode({'search': mensaje}),
                              tema_predicho=tema)

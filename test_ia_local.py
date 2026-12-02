@@ -55,9 +55,9 @@ class PruebasIALocal(unittest.TestCase):
         modelo.responder.return_value = {'minecraft': False, 'respuesta': 'Fuera de tema.', 'fuentes': []}
         bot = Chatbot(ruta_memoria=':memory:', modelo_local=modelo)
         try:
-            self.assertEqual(bot.responder('explicame el warden').estado, 'fuera_de_tema')
+            self.assertEqual(bot.responder('cual es la capital de Francia').estado, 'fuera_de_tema')
             modelo.responder.side_effect = OSError('sin servicio local')
-            resultado = bot.responder('que es el warden')
+            resultado = bot.responder('explicame con detalle el warden')
             self.assertIn('modelo local no respondió', resultado.nota)
             self.assertEqual(len(bot.memoria.turnos(bot.chat)), 2)
         finally:
@@ -68,9 +68,21 @@ class PruebasIALocal(unittest.TestCase):
         modelo.responder.return_value = {'minecraft': True, 'respuesta': 'El Warden vive en Marte.', 'fuentes': ['inventada']}
         bot = Chatbot(ruta_memoria=':memory:', modelo_local=modelo)
         try:
-            resultado = bot.responder('que es el warden')
+            resultado = bot.responder('explicame con detalle el warden')
             self.assertEqual(resultado.estado, 'sin_conocimiento')
             self.assertNotIn('Marte', resultado.texto)
+        finally:
+            bot.memoria.conexion.close()
+
+    def test_modelo_no_expulsa_un_termino_reconocido_del_juego(self):
+        modelo = MagicMock()
+        modelo.responder.return_value = {'minecraft': False, 'respuesta': 'Ajeno.', 'fuentes': []}
+        bot = Chatbot(ruta_memoria=':memory:', modelo_local=modelo)
+        try:
+            resultado = bot.responder('explicame con detalle el warden')
+            modelo.responder.assert_called_once()
+            self.assertNotEqual(resultado.estado, 'fuera_de_tema')
+            self.assertIn('clasificó incorrectamente', resultado.nota)
         finally:
             bot.memoria.conexion.close()
 

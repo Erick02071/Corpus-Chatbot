@@ -261,11 +261,11 @@ def main():
                 if mensaje.get('nota'):
                     st.caption(mensaje['nota'])
                 for credito in mensaje.get('atribuciones', []):
-                    st.markdown(f"Referencia de [{html.escape(credito['autor'])}]({credito['url_autor'] or credito['url']}) en Arqade · {credito['licencia']} · [Original]({credito['url']})")
+                    st.markdown(f"Referencia de [{html.escape(credito['autor'])}]({credito['url_autor'] or credito['url']}) en {html.escape(credito.get('sitio', 'Arqade'))} · {credito['licencia']} · [Original]({credito['url']})")
                 if fila:
                     for credito in fila.get('atribuciones', []):
                         autor = html.escape(credito['autor'])
-                        st.markdown(f"Síntesis de [{autor}]({credito['url_autor'] or credito['url']}) en Arqade · {credito['licencia']} · [Original]({credito['url']})")
+                        st.markdown(f"Síntesis de [{autor}]({credito['url_autor'] or credito['url']}) en {html.escape(credito.get('sitio', 'Arqade'))} · {credito['licencia']} · [Original]({credito['url']})")
                 if imagenes:
                     st.markdown('Imágenes: [Minecraft ID List](https://minecraft-ids.grahamedgecombe.com/api). '
                                 'Contenido del juego © Mojang. Iconos clásicos de referencia.')
