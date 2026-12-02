@@ -35,7 +35,7 @@ def regla_ajena(texto):
         return 'edicion'
     if re.search(r'\b(?:pizza|cocinar|receta de cocina|pastel de chocolate|gastronomia)\b', simple):
         return 'cocina'
-    if re.search(r'\b(?:francia|capital de|dolar|euros|anillo|joyeria|futbol|politica|presidente|laptop|comprar una computadora)\b', simple):
+    if re.search(r'\b(?:francia|capital de|dolar|euros|anillo|joyeria|futbol|politica|presidente|laptop|comprar una computadora|galaxias?|astronomia|planetas?)\b', simple):
         return 'general'
     if re.search(r'\b(?:python|javascript|programar|programacion|html)\b', simple):
         return 'programacion'

@@ -56,7 +56,10 @@ class Memoria:
 
     def chats(self):
         return list(map(dict, self.conexion.execute(
-            'SELECT id, titulo FROM chats WHERE usuario=? ORDER BY actualizado DESC, rowid DESC', (self.usuario,))))
+            '''SELECT c.id, c.titulo, c.actualizado,
+                (SELECT count(*) FROM turnos t WHERE t.chat=c.id AND t.usuario=c.usuario) AS cantidad_turnos,
+                (SELECT max(id) FROM turnos t WHERE t.chat=c.id AND t.usuario=c.usuario) AS ultimo_turno
+               FROM chats c WHERE c.usuario=? ORDER BY c.actualizado DESC, ultimo_turno DESC, c.rowid DESC''', (self.usuario,))))
 
     def turnos(self, chat):
         filas = self.conexion.execute('SELECT pregunta, resultado FROM turnos WHERE chat=? AND usuario=? ORDER BY id',

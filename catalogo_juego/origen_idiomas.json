@@ -1,0 +1,15 @@
+{
+  "version": "1.21.1",
+  "manifest": "https://piston-meta.mojang.com/v1/packages/ff28881989ffb510d0a02b605b0aeff6aebc314b/1.21.1.json",
+  "indice": "https://piston-meta.mojang.com/v1/packages/6f45ea829e0722691d5758ae0e330d6ad10f4734/17.json",
+  "idiomas": {
+    "es_mx": {
+      "url": "https://resources.download.minecraft.net/9f/9f27e602a373614cf5ce2c414d5ae16e0c6f85c7",
+      "sha1": "9f27e602a373614cf5ce2c414d5ae16e0c6f85c7"
+    },
+    "es_es": {
+      "url": "https://resources.download.minecraft.net/18/18a9a656134a6154289f835fd73570bf0b6b335b",
+      "sha1": "18a9a656134a6154289f835fd73570bf0b6b335b"
+    }
+  }
+}

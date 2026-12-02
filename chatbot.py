@@ -18,10 +18,11 @@ from sklearn.tree import DecisionTreeClassifier
 from memoria import Memoria
 from mapas import enlace_chunkbase
 from juego import Vocabulario, conocimientos, es_receta, es_fragmento_material, resolver_receta
+from recetario import Recetario
 from reglas_chat import PATRON_VERSION, es_afirmacion_util, es_seguimiento, es_version, extraer_ensenanza, regla_ajena, respuesta_ajena, separar_preguntas, texto_simple
 
 BASE = Path(__file__).resolve().parent
-REVISION_MOTOR = 'vocabulario-recetas-2026-12-02'
+REVISION_MOTOR = 'ia-local-instruct-historial-2026-12-02'
 SINONIMOS = {
     r'\b(?:netherite|neterita)\b': 'netherita',
     r'\blapis\s+lazuli\b': 'lapislazuli',
@@ -86,13 +87,16 @@ class Resultado:
     fuentes: tuple = ()
     tema_predicho: str = ''
     enlace_recomendado: str = ''
+    atribuciones: tuple = ()
 
 
 class Chatbot:
-    def __init__(self, carpeta=BASE, usuario='local', ruta_memoria=None):
+    def __init__(self, carpeta=BASE, usuario='local', ruta_memoria=None, modelo_local=None):
         self.carpeta = Path(carpeta)
         self.revision = REVISION_MOTOR
+        self.modelo_local = modelo_local
         self.vocabulario = Vocabulario()
+        self.recetario = Recetario()
         with (self.carpeta / 'corpus_espanol_preparado.csv').open(encoding='utf-8-sig', newline='') as archivo:
             corpus = {r['id_respuesta']: r for r in csv.DictReader(archivo)}
         with (self.carpeta / 'respuestas.csv').open(encoding='utf-8-sig', newline='') as archivo:
@@ -108,10 +112,14 @@ class Chatbot:
         complemento = self.carpeta / 'conocimientos_complementarios.json'
         if complemento.is_file():
             self.basicos += json.loads(complemento.read_text(encoding='utf-8'))
+        ampliacion = self.carpeta / 'conocimientos_mundo.json'
+        if ampliacion.is_file():
+            self.basicos += json.loads(ampliacion.read_text(encoding='utf-8'))
         tecnico = self.carpeta / 'conocimientos_tecnicos.json'
         self.tecnicos = json.loads(tecnico.read_text(encoding='utf-8')) if tecnico.is_file() else []
         self.basicos += self.tecnicos
         self.basicos += conocimientos()
+        self.basicos += self.recetario.registros
         for dato in self.basicos:
             self.filas.append({
                 'id_respuesta': dato['id'], 'id_pregunta': dato['id'],
@@ -131,6 +139,7 @@ class Chatbot:
         self.matriz_palabras = self.palabras.fit_transform(documentos)
         self.matriz_caracteres = self.caracteres.fit_transform(documentos)
         self.entidades_documentos = [set(d.split()) & ENTIDADES for d in documentos]
+        self.identificadores_documentos = [self.vocabulario.reconocer(f['consulta_cubierta'] + ' ' + f['claves']) for f in self.filas]
         self.acciones_documentos = [set(d.split()) & {'quitar', 'reproducir', 'entrar'} for d in documentos]
         # El árbol propone el tópico; las reglas y la similitud eligen la respuesta concreta.
         self.arbol = DecisionTreeClassifier(max_depth=12, min_samples_leaf=2, random_state=42)
@@ -243,6 +252,8 @@ class Chatbot:
     def responder(self, mensaje):
         self._consulta_actual = mensaje.strip()
         resultado = self._responder(mensaje.strip())
+        if self.modelo_local and self._usar_modelo(mensaje, resultado):
+            resultado = self._generar_local(mensaje, resultado)
         guardado = asdict(resultado)
         guardado['version_usuario'] = self.version
         guardado['consulta_contexto'] = self._consulta_actual
@@ -253,6 +264,54 @@ class Chatbot:
             if resultado.estado != 'fuera_de_tema':
                 self.pregunta_pendiente = self._consulta_actual
         return resultado
+
+    def _usar_modelo(self, mensaje, resultado):
+        if resultado.estado in {'saludo', 'feedback', 'enseñanza', 'version_anotada', 'referencia_mapa', 'aclaracion_receta', 'memoria_personal', 'aclaracion_version', 'bug_sin_verificar', 'version_sin_verificar'}:
+            return False
+        if resultado.id_respuesta.startswith(('receta-', 'catalogo-receta-', 'material-', 'bug-')):
+            return False
+        categoria = regla_ajena(mensaje)
+        return not categoria or categoria == 'edicion' or bool(re.search(r'\bminecraft\b', texto_simple(mensaje)))
+
+    def _generar_local(self, mensaje, respaldo):
+        vp = self.palabras.transform([normalizar(self._consulta_actual)])
+        puntos = (self.matriz_palabras @ vp.T).toarray().ravel()
+        indices = [int(i) for i in np.argsort(puntos)[::-1][:4] if puntos[i] > 0.05]
+        referencias = [{'id': self.filas[i]['id_respuesta'],
+                        'pregunta': self.filas[i]['consulta_cubierta'],
+                        'respuesta': self.filas[i]['respuesta_es'][:700],
+                        'version': self.filas[i]['version_minecraft']} for i in indices]
+        if not referencias:
+            return respaldo
+        try:
+            respuesta = self.modelo_local.responder(mensaje, self.memoria.turnos(self.chat), referencias, self.version,
+                                                   self.memoria.conocimientos())
+        except (OSError, ValueError, KeyError, TypeError):
+            respaldo.nota = (respaldo.nota + ' ' if respaldo.nota else '') + 'El modelo local no respondió. Se muestra el resultado del corpus.'
+            return respaldo
+        if not respuesta['minecraft']:
+            texto, enlace = respuesta_ajena(mensaje)
+            return Resultado(texto, estado='fuera_de_tema', enlace_recomendado=enlace)
+        ids_ofrecidos = {r['id'] for r in referencias}
+        if not any(f in ids_ofrecidos for f in respuesta['fuentes']):
+            return Resultado('Reconozco la consulta, pero no tengo información suficiente en mis referencias para responderla con seguridad. ¿Puedes precisar el objeto, la situación y la versión?',
+                             estado='sin_conocimiento', nota='La respuesta generada se descartó porque no aportó referencias válidas.')
+        fuentes = []
+        atribuciones = []
+        for identificador in respuesta['fuentes']:
+            if identificador in ids_ofrecidos:
+                fila = self.filas[self.indices[identificador]]
+                fuentes.extend([fila.get('fuente_oficial_adicional', ''), fila.get('url_pregunta', ''), *fila.get('fuentes', [])])
+                atribuciones.extend(fila.get('atribuciones', []))
+                if fila.get('autor_respuesta_fuente'):
+                    atribuciones.append({'autor': fila['autor_respuesta_fuente'],
+                                         'url_autor': fila.get('url_autor_respuesta_fuente', ''),
+                                         'url': fila.get('url_respuesta_fuente') or fila['url_pregunta'],
+                                         'licencia': fila.get('licencia_respuesta_fuente', '')})
+        fuentes = tuple(dict.fromkeys(f for f in fuentes if f))
+        nota = 'Respuesta redactada en tu equipo con referencias del corpus.'
+        return Resultado(respuesta['respuesta'].strip(), estado='respuesta_generada', origen='modelo_local',
+                         fuentes=fuentes, nota=nota, atribuciones=tuple(atribuciones))
 
     def _responder(self, mensaje):
         mapa = enlace_chunkbase(mensaje)
@@ -279,6 +338,8 @@ class Chatbot:
         if simple in {'adios', 'hasta luego', 'nos vemos', 'salir'}:
             return Resultado('Hasta luego. Que los creepers respeten tu próxima construcción.', estado='saludo')
         if simple in {'que puedes hacer', 'quien eres', 'como funcionas', 'ayuda'}:
+            if self.modelo_local:
+                return Resultado('Soy tu compañero de Minecraft. Puedo conversar sobre materiales, recetas, criaturas, construcciones, trucos y fallos, usando tu historial y el corpus local. Indica edición y versión cuando puedan cambiar la respuesta. Todo se procesa en tu equipo.', estado='saludo')
             return Resultado('Te ayudo con supervivencia, atajos, trucos y bugs documentados de Minecraft Java; recuerdo el contexto y los datos que me enseñas. '
                              'Puedes preguntarme por recursos, aldeanos, portales, equipo o exploración.', estado='saludo')
         if simple in {'que es minecraft', 'de que trata minecraft', 'explicame minecraft'}:
@@ -356,6 +417,9 @@ class Chatbot:
                 return self._entregar(self.indices[receta['id']], 1.0, consulta)
             return Resultado(receta.get('aclaracion', 'No tengo una receta comprobada para esa combinación de objeto y material. ¿Puedes confirmar el nombre y la versión?'),
                              intencion='fabricar_construir', estado='aclaracion_receta')
+        receta_catalogo = self.recetario.resolver(consulta, self.vocabulario)
+        if receta_catalogo:
+            return self._entregar(self.indices[receta_catalogo], 1.0, consulta)
         if 'netherita' in normalizar(consulta).split() and not es_receta(consulta):
             if re.search(r'^(?:que es|para que sirve|como (?:consigo|obtengo|conseguir|obtener)|donde (?:consigo|obtengo)|explicame|netherita\b|netherite\b)', consulta_tecnica):
                 return self._entregar(self.indices['material-netherita'], 1.0, consulta)
@@ -375,11 +439,19 @@ class Chatbot:
             return self._entregar(self.indices[basico], 1.0, consulta)
         if limpio in self.consultas_exactas:
             return self._entregar(self.consultas_exactas[limpio], 1.0, consulta)
+        if re.search(r'\b(?:pesa|pesan|peso|kilogramos|kilometros por hora)\b', texto_simple(consulta)):
+            return Resultado('No tengo un dato documentado para esa medida en Minecraft. ¿Te refieres a una mecánica concreta del juego?', estado='sin_conocimiento')
         entidades = set(limpio.split()) & ENTIDADES
         if fabricacion_estricta:
             return Resultado('No tengo una receta comprobada para ese objeto. Reconocer su nombre no basta para confirmar cómo se fabrica. ¿Puedes indicar el nombre exacto y tu versión de Java?',
                              intencion='fabricar_construir', estado='sin_conocimiento',
                              enlace_recomendado='https://minecraft.wiki/?' + urlencode({'search': consulta}))
+        entidades_documentos = self.entidades_documentos
+        if not entidades:
+            reconocido = self.vocabulario.reconocer(consulta)
+            if reconocido and any(reconocido & ids for ids in self.identificadores_documentos):
+                entidades = reconocido
+                entidades_documentos = self.identificadores_documentos
         if not entidades:
             reconocido = self.vocabulario.reconocer(consulta)
             return Resultado('Reconozco ese término de Minecraft, pero todavía no tengo una respuesta respaldada para esa pregunta. ¿Qué quieres hacer con él?' if reconocido else
@@ -396,7 +468,7 @@ class Chatbot:
             compatibles = np.array([acciones <= a for a in self.acciones_documentos])
             if compatibles.any():
                 puntuaciones *= compatibles
-        cobertura = np.array([len(entidades & e) / len(entidades) for e in self.entidades_documentos])
+        cobertura = np.array([len(entidades & e) / len(entidades) for e in entidades_documentos])
         mejor_cobertura = max(cobertura[puntuaciones > 0], default=0)
         if len(entidades) > 1 and mejor_cobertura <= 0.5 and not acciones:
             puntuaciones[:] = 0

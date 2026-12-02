@@ -1,0 +1,91 @@
+[
+  {
+    "id": "mundo-warden",
+    "consulta": "¿Qué es el Warden y dónde aparece?",
+    "claves": "warden vigilante deep dark criatura ubicacion overworld ciego vibraciones",
+    "respuesta": "El Warden es una criatura peligrosa del bioma Deep Dark, en las profundidades del Overworld. Es ciego: localiza a sus presas mediante vibraciones, olfato y contacto. Tiene un ataque sónico que atraviesa obstáculos. Conviene evitarlo en lugar de intentar combatirlo.",
+    "fuentes": [
+      "https://www.minecraft.net/fr-fr/article/warden",
+      "https://www.minecraft.net/nb-no/article/around-block--deep-dark"
+    ],
+    "version": "Descripción oficial de 2024; bioma incorporado en Java 1.19.",
+    "intencion": "informacion_general"
+  },
+  {
+    "id": "mundo-warden-evitar",
+    "consulta": "¿Cómo evito que el Warden me detecte?",
+    "claves": "warden evitar detectar detecte escapar ruido vibraciones olfato sigilo agachado",
+    "respuesta": "Reduce el ruido y muévete con sigilo para producir menos vibraciones. Mantén distancia: el Warden también usa el olfato y el contacto. Puedes distraerlo lanzando una bola de nieve lejos de ti y aprovechar para escapar. Quedarte en la oscuridad no te vuelve invisible para él: es ciego.",
+    "fuentes": [
+      "https://www.minecraft.net/fr-fr/article/warden"
+    ],
+    "version": "Estrategias descritas por Mojang en 2024. No garantizan evitar todos los ataques.",
+    "intencion": "sobrevivir_combates"
+  },
+  {
+    "id": "mundo-breeze",
+    "consulta": "¿Qué es el Breeze y dónde aparece?",
+    "claves": "breeze brisa trial chambers camaras pruebas",
+    "respuesta": "El Breeze es una criatura hostil de algunas cámaras de pruebas. Salta y dispara cargas de viento que pueden empujar entidades y activar ciertos mecanismos.",
+    "fuentes": [
+      "https://feedback.minecraft.net/hc/en-us/articles/27547857163917-Minecraft-Java-Edition-1-21-Tricky-Trials"
+    ],
+    "version": "Java 1.21.",
+    "intencion": "sobrevivir_combates"
+  },
+  {
+    "id": "mundo-maza",
+    "consulta": "¿Cómo fabrico una maza?",
+    "claves": "maza mace fabricar craftear nucleo pesado heavy core vara breeze",
+    "respuesta": "La receta de la maza de Java 1.21 combina un núcleo pesado con una vara de Breeze. El núcleo pesado se obtiene de bóvedas ominosas.",
+    "fuentes": [
+      "https://feedback.minecraft.net/hc/en-us/articles/27547857163917-Minecraft-Java-Edition-1-21-Tricky-Trials"
+    ],
+    "version": "Java 1.21.",
+    "intencion": "fabricar_construir"
+  },
+  {
+    "id": "mundo-cargas-viento",
+    "consulta": "¿Cómo consigo cargas de viento?",
+    "claves": "carga cargas viento wind charge vara breeze receta fabricar",
+    "respuesta": "En Java 1.21, una vara de Breeze se puede convertir en cuatro cargas de viento. Su proyectil produce una ráfaga que empuja entidades.",
+    "fuentes": [
+      "https://feedback.minecraft.net/hc/en-us/articles/27547857163917-Minecraft-Java-Edition-1-21-Tricky-Trials"
+    ],
+    "version": "Java 1.21.",
+    "intencion": "fabricar_construir"
+  },
+  {
+    "id": "mundo-camara-pruebas",
+    "consulta": "¿Cómo encuentro cámaras de pruebas?",
+    "claves": "camara camaras pruebas trial chambers mapa cartografo",
+    "respuesta": "Las cámaras de pruebas son estructuras subterráneas. En Java 1.21, un aldeano cartógrafo de nivel oficial puede ofrecer un mapa de explorador de pruebas para localizar una cercana.",
+    "fuentes": [
+      "https://feedback.minecraft.net/hc/en-us/articles/27547857163917-Minecraft-Java-Edition-1-21-Tricky-Trials"
+    ],
+    "version": "Java 1.21.",
+    "intencion": "explorar_mundo"
+  },
+  {
+    "id": "mundo-ajolotes",
+    "consulta": "¿Qué comen los ajolotes y cómo los reproduzco?",
+    "claves": "ajolote ajolotes axolotl reproducir comida peces tropicales cubo cubeta",
+    "respuesta": "Para reproducir ajolotes, utiliza peces tropicales transportados en cubos. No confundas el cubo con el objeto de pez tropical sin agua.",
+    "fuentes": [
+      "https://www.minecraft.net/ja-jp/article/axolotl"
+    ],
+    "version": "Descripción oficial publicada en 2025.",
+    "intencion": "gestionar_granjas"
+  },
+  {
+    "id": "mundo-escombros",
+    "consulta": "¿Cómo consigo fragmentos de netherita de escombros ancestrales?",
+    "claves": "escombros ancestrales ancient debris fragmentos netherita fundir horno",
+    "respuesta": "Los escombros ancestrales se encuentran en el Nether. Puedes extraerlos con un pico de diamante y fundirlos en un horno o alto horno para obtener fragmentos de netherita.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/taking-inventory--netherite-scrap"
+    ],
+    "version": "Descripción oficial de la actualización del Nether; no se afirma una altura óptima actual.",
+    "intencion": "minar_recursos"
+  }
+]

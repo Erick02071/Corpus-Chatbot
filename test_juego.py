@@ -73,12 +73,25 @@ class PruebasJuego(unittest.TestCase):
                 self.assertTrue(vocabulario.reconocer(termino))
 
     def test_conocer_termino_no_inventa_respuesta(self):
-        for pregunta in ['que hace el warden', 'cuanto pesa el breeze', 'como crafteo un objeto inventado xyz', 'como crafteo un diamante']:
+        for pregunta in ['cuanto pesa el warden', 'cuanto pesa el breeze', 'como crafteo un objeto inventado xyz', 'como crafteo un tridente']:
             self.bot.reiniciar()
             with self.subTest(pregunta=pregunta):
                 respuesta = self.bot.responder(pregunta)
                 self.assertNotEqual(respuesta.estado, 'fuera_de_tema')
                 self.assertFalse(respuesta.id_respuesta)
+
+    def test_catalogo_bilingue_y_referencias_nuevas(self):
+        for pregunta in ['como fabrico un catalejo', 'como crafteo un spyglass']:
+            self.bot.reiniciar()
+            respuesta = self.bot.responder(pregunta)
+            self.assertEqual(respuesta.id_respuesta, 'catalogo-receta-spyglass')
+            self.assertIn('2 × lingote de cobre', respuesta.texto)
+            self.assertIn('1 × fragmento de amatista', respuesta.texto)
+        self.bot.reiniciar()
+        respuesta = self.bot.responder('que hace el warden')
+        self.assertEqual(respuesta.id_respuesta, 'mundo-warden')
+        self.assertIn('Overworld', respuesta.texto)
+        self.assertIn('ciego', respuesta.texto)
 
     def test_aclaracion_sobrevive_a_recargar(self):
         with tempfile.TemporaryDirectory() as temporal:

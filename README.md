@@ -1,6 +1,7 @@
 # Compañero Minecraft
 
-Chat de Minecraft Java Edition con supervivencia, atajos, trucos y bugs documentados.
+Chat de Minecraft con supervivencia, atajos, trucos y bugs documentados.
+Corpus de Java y modo opcional de IA local para ampliar la conversación.
 Interfaz en Streamlit,
 respuestas directas y memoria local. Se ejecuta sin conexión después de instalar
 sus dependencias. Las fuentes externas y los enlaces de búsqueda requieren internet.
@@ -160,8 +161,11 @@ conservadas para revisión en `fuentes_complementarias/arqade_aceptadas.json`.
 No se cuentan como 255 respuestas nuevas activadas ni como preguntas necesariamente
 distintas del corpus previo. Cinco síntesis revisadas en español se incorporan
 desde `conocimientos_complementarios.json`, con atribución a los autores originales.
-El chatbot dispone de 450 respuestas utilizables: 343 del corpus previo, 10 básicas,
-5 complementarias, 24 técnicas y 68 entradas generadas por las tablas de recetas y materiales. Para renovar la muestra: `python ampliar_fuentes.py`.
+El chatbot dispone de 1240 registros utilizables: 343 del corpus previo, 10 básicos,
+5 complementarios, 24 técnicos, 68 de recetas y materiales, 8 referencias sobre criaturas
+y exploración y 782 recetas por producto del catálogo Java 1.21.1. Este último contiene
+1470 variantes de receta y 1333 objetos; no son frases raspadas de un foro.
+El vocabulario reconoce 3581 formas en español e inglés, con nombres de recursos oficiales. Para renovar la muestra: `python ampliar_fuentes.py`.
 
 ## Bugs, trucos y atajos
 
@@ -225,3 +229,20 @@ anterior; el contexto se guarda también al recargar la conversación.
 Esta ampliación no es un modelo generativo ni cubre cualquier palabra o receta
 nueva. Si falta una receta, no se sustituye por una respuesta de minería. Las fuentes
 se muestran por respuesta; los créditos del registro están en `catalogo_juego/CREDITOS.md`.
+
+## Conversación con IA local e historial
+
+La barra lateral muestra y permite buscar las conversaciones del espacio actual.
+El chat abierto queda en la dirección; un componente local recuerda el espacio
+de este navegador al volver a abrir la dirección principal. Los turnos se guardan
+en SQLite y se mantienen separados entre espacios. Borrar los datos del navegador
+no borra SQLite, pero puede perder el enlace a ese historial; conserva su dirección.
+
+La aplicación detecta Ollama y `qwen3:4b-instruct` cuando están instalados. La instalación
+y la descarga inicial requieren internet; después la generación utiliza únicamente
+la API local de Ollama. Sin modelo, sigue funcionando el corpus y la interfaz muestra
+ese modo. Las respuestas generadas sin referencias válidas se descartan. Las recetas estructuradas se responden directamente.
+
+La configuración, comandos de instalación y límites están en [GUIA_IA_LOCAL.md](GUIA_IA_LOCAL.md).
+No se garantiza el conocimiento completo de Minecraft ni la exactitud de todas las
+respuestas del modelo. Las pruebas con respuestas simuladas no prueban su calidad factual.

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Historial local</title></head>
+<body><script>
+// Componente local: recuerda el espacio de este navegador sin servicios externos.
+const clave = 'minecraft-chat.espacio.v1';
+const valido = valor => typeof valor === 'string' && /^[a-f0-9]{32}$/.test(valor);
+const enviar = (tipo, datos = {}) => parent.postMessage({isStreamlitMessage: true, type: tipo, ...datos}, '*');
+let ultimo = '';
+addEventListener('message', evento => {
+  if (evento.source !== parent || evento.data?.type !== 'streamlit:render') return;
+  let espacio = evento.data.args?.espacio;
+  let persistente = true;
+  try {
+    if (!valido(espacio)) espacio = localStorage.getItem(clave);
+    if (!valido(espacio)) espacio = crypto.randomUUID().replaceAll('-', '');
+    localStorage.setItem(clave, espacio);
+  } catch {
+    persistente = false;
+    if (!valido(espacio)) espacio = crypto.randomUUID().replaceAll('-', '');
+  }
+  if (espacio !== ultimo) {
+    ultimo = espacio;
+    enviar('streamlit:setComponentValue', {value: {espacio, persistente}, dataType: 'json'});
+  }
+  enviar('streamlit:setFrameHeight', {height: 0});
+});
+enviar('streamlit:componentReady', {apiVersion: 1});
+enviar('streamlit:setFrameHeight', {height: 0});
+</script></body></html>

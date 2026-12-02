@@ -102,6 +102,11 @@ class Vocabulario:
                 for forma in [dato['name'].replace('_', ' '), dato.get('displayName', '')]:
                     if forma:
                         self.terminos.setdefault(limpio(forma), set()).add(dato['name'])
+        archivo = BASE / 'catalogo_juego' / 'nombres.json'
+        if archivo.is_file():
+            for identificador, nombres in json.loads(archivo.read_text(encoding='utf-8')).items():
+                for forma in [identificador.replace('_', ' '), *nombres.values()]:
+                    self.terminos.setdefault(limpio(forma), set()).add(identificador)
         self.max_palabras = max(map(lambda t: len(t.split()), self.terminos), default=1)
 
     def reconocer(self, texto):
