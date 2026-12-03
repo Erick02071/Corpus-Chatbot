@@ -22,10 +22,11 @@ from juego import Vocabulario, conocimientos, es_receta, es_fragmento_material, 
 from recetario import Recetario
 from recomendaciones import recomendacion
 from enciclopedia import Enciclopedia
+from consultas_guiadas import guia_aplicable
 from reglas_chat import PATRON_VERSION, es_afirmacion_util, es_seguimiento, es_version, extraer_ensenanza, regla_ajena, respuesta_ajena, separar_preguntas, texto_simple
 
 BASE = Path(__file__).resolve().parent
-REVISION_MOTOR = 'enciclopedia-ampliada-2026-12-02'
+REVISION_MOTOR = 'evaluacion-conversacion-2026-12-03'
 SINONIMOS = {
     r'\b(?:netherite|neterita)\b': 'netherita',
     r'\blapis\s+lazuli\b': 'lapislazuli',
@@ -130,6 +131,7 @@ class Chatbot:
         self.tecnicos = json.loads(tecnico.read_text(encoding='utf-8')) if tecnico.is_file() else []
         self.basicos += self.tecnicos
         self.basicos += json.loads((self.carpeta / 'conocimientos_recomendaciones.json').read_text(encoding='utf-8'))
+        self.basicos += json.loads((self.carpeta / 'conocimientos_guiados.json').read_text(encoding='utf-8'))
         self.basicos += conocimientos()
         self.basicos += self.recetario.registros
         self.basicos += self.enciclopedia.registros
@@ -246,7 +248,7 @@ class Chatbot:
         return identificador
 
     def _dato_personal(self, limpio):
-        tokens = set(limpio.split()) - {'llama', 'llamo', 'esta', 'estoy', 'tiene', 'tienen', 'nombre', 'recuerda'}
+        tokens = set(limpio.split()) - {'llama', 'llamo', 'esta', 'estoy', 'tiene', 'tienen', 'nombre', 'recuerda', 'recuerdame', 'coordenada', 'coordenadas'}
         candidatos = []
         for dato in self.memoria.conocimientos():
             palabras = set(dato['palabras'].split())
@@ -279,12 +281,32 @@ class Chatbot:
         return resultado
 
     def _usar_modelo(self, mensaje, resultado):
-        if resultado.estado in {'saludo', 'feedback', 'enseñanza', 'version_anotada', 'referencia_mapa', 'aclaracion_receta', 'memoria_personal', 'aclaracion_version', 'bug_sin_verificar', 'version_sin_verificar', 'dato_enciclopedia'}:
+        if resultado.origen == 'limite_documental':
             return False
-        if resultado.id_respuesta.startswith(('receta-', 'catalogo-receta-', 'material-', 'bug-', 'recomendacion-')):
+        if resultado.estado in {'saludo', 'feedback', 'enseñanza', 'version_anotada', 'referencia_mapa', 'aclaracion_receta', 'memoria_personal', 'aclaracion_version', 'bug_sin_verificar', 'version_sin_verificar', 'dato_enciclopedia', 'aclaracion'}:
+            return False
+        if resultado.id_respuesta.startswith(('receta-', 'catalogo-receta-', 'material-', 'bug-', 'recomendacion-', 'guia-')) or resultado.estado == 'limite_edicion':
             return False
         categoria = regla_ajena(mensaje)
         return not categoria or categoria == 'edicion' or bool(re.search(r'\bminecraft\b', texto_simple(mensaje)))
+
+    def _apoyo_seguimiento(self, mensaje):
+        if not es_seguimiento(mensaje):
+            return None, False
+        palabras = self.enciclopedia.palabras(mensaje) - {'quedo', 'puedo', 'queda', 'estar', 'estoy'}
+        tema = self.vocabulario.reconocer(self.pregunta_pendiente)
+        apoyos = []
+        for i, fila in enumerate(self.filas):
+            if tema & self.identificadores_documentos[i] and not fila['id_respuesta'].startswith(('ficha-', 'receta-', 'catalogo-receta-')):
+                coincidencias = palabras & self.enciclopedia.palabras(fila['respuesta_es'][:1100])
+                curado = fila['id_respuesta'].startswith(('mundo-', 'extra-', 'guia-', 'base-'))
+                if coincidencias:
+                    apoyos.append((len(coincidencias), curado, i))
+        if not apoyos:
+            return None, False
+        coincidencias, curado, indice = max(apoyos)
+        directo = curado and 0 < len(palabras) <= 3 and coincidencias == len(palabras)
+        return indice, directo
 
     def _generar_local(self, mensaje, respaldo):
         vp = self.palabras.transform([normalizar(self._consulta_actual)])
@@ -295,6 +317,9 @@ class Chatbot:
             primero = self.indices[respaldo.id_respuesta]
             indices = [primero] + [i for i in indices if i != primero]
             indices = indices[:4]
+        apoyo, _ = self._apoyo_seguimiento(mensaje)
+        if apoyo is not None:
+            indices = ([apoyo] + [i for i in indices if i != apoyo])[:4]
         referencias = [{'id': self.filas[i]['id_respuesta'],
                         'pregunta': self.filas[i]['consulta_cubierta'],
                         'respuesta': self.filas[i]['respuesta_es'][:1100],
@@ -378,7 +403,7 @@ class Chatbot:
         if categoria:
             self.pregunta_pendiente = ''
             texto, enlace = respuesta_ajena(mensaje, categoria)
-            return Resultado(texto, estado='fuera_de_tema', enlace_recomendado=enlace)
+            return Resultado(texto, estado='limite_edicion' if categoria == 'edicion' else 'fuera_de_tema', enlace_recomendado=enlace)
         enseñanza = extraer_ensenanza(mensaje)
         if enseñanza:
             palabras = normalizar(enseñanza)
@@ -390,6 +415,9 @@ class Chatbot:
         version = re.search(r'\b' + PATRON_VERSION + r'\b', simple)
         if version:
             self.version = version.group()
+            declaracion = re.fullmatch(r'(?:ahora |ya |actualmente )?(?:(?:uso|juego|estoy en) )?(?:java |version )?' + PATRON_VERSION + r'[ .!]*', simple)
+            if declaracion and not es_version(simple):
+                return Resultado(f'Perfecto, tendré en cuenta Java {self.version}. ¿Qué quieres saber?', estado='version_anotada')
         consulta = mensaje
         if es_fragmento_material(mensaje):
             # Recupera también una aclaración corta guardada por una versión anterior del chat.
@@ -419,6 +447,8 @@ class Chatbot:
         if not limpio:
             return Resultado('Cuéntame qué objeto o criatura te está dando problemas.', estado='aclaracion')
         consulta_tecnica = texto_simple(consulta).strip(' ¿?¡!.')
+        if es_seguimiento(mensaje) and recomendacion(self.pregunta_pendiente) and re.search(r'\b(?:nether|end|cuevas?)\b', texto_simple(mensaje)):
+            return Resultado('Para esa expedición necesito una guía específica de la dimensión o zona. No aplicaré el equipo básico del Overworld como si bastara para todos sus peligros. ¿Qué objetivo tienes y qué versión usas?', estado='aclaracion')
         consejo = recomendacion(mensaje)
         if not consejo and es_seguimiento(mensaje) and recomendacion(self.pregunta_pendiente):
             consejo = recomendacion('recomiendame ' + mensaje)
@@ -447,12 +477,26 @@ class Chatbot:
         receta_catalogo = self.recetario.resolver(consulta, self.vocabulario)
         if receta_catalogo:
             return self._entregar(self.indices[receta_catalogo], 1.0, consulta)
-        ficha = self.enciclopedia.resolver(mensaje, self.version, self.vocabulario)
+        guia = guia_aplicable(mensaje)
+        if guia:
+            if guia == 'guia-altura-diamantes' and re.match(r'^1\.(?:[0-9]|1[0-7])(?:\.|$)', self.version):
+                return Resultado('La distribución que tengo preparada es la de Java 1.18 en adelante. No voy a darte esas alturas como válidas para tu versión anterior.', estado='version_sin_verificar')
+            resultado = self._entregar(self.indices[guia], 1.0, consulta)
+            resultado.estado = 'dato_enciclopedia'
+            return resultado
+        contexto_propiedad = self.pregunta_pendiente if es_seguimiento(mensaje) and len(mensaje.split()) <= 6 else ''
+        ficha = self.enciclopedia.resolver(mensaje, self.version, self.vocabulario, contexto_propiedad)
         if ficha and ficha in self.indices and not ficha.startswith('wiki-'):
             resultado = self._entregar(self.indices[ficha], 1.0, consulta)
             resultado.estado = 'dato_enciclopedia'
             if ficha.startswith('biomas-cantidad-') and self.version and self.version not in {'1.21.1', '1.21.11', '26.1'}:
                 resultado.nota += f' Tu versión {self.version} no tiene un recuento propio en este catálogo; se muestra la referencia de Java 26.1.'
+            return resultado
+        apoyo, directo = self._apoyo_seguimiento(mensaje)
+        if directo:
+            resultado = self._entregar(apoyo, 1.0, consulta)
+            resultado.estado = 'dato_enciclopedia'
+            resultado.nota += ' Seguimiento resuelto directamente con una síntesis documentada del mismo tema.'
             return resultado
         if 'netherita' in normalizar(consulta).split() and not es_receta(consulta):
             if re.search(r'^(?:que es|para que sirve|como (?:consigo|obtengo|conseguir|obtener)|donde (?:consigo|obtengo)|explicame|netherita\b|netherite\b)', consulta_tecnica):
@@ -480,9 +524,12 @@ class Chatbot:
         if re.search(r'\b(?:pesa|pesan|peso|kilogramos|kilometros por hora)\b', texto_simple(consulta)):
             return Resultado('No tengo un dato documentado para esa medida en Minecraft. ¿Te refieres a una mecánica concreta del juego?', estado='sin_conocimiento')
         entidades = set(limpio.split()) & ENTIDADES
+        mena = re.search(r'\b(?:mineral|mena) de (.+?)(?: en |[?.!]|$)', texto_simple(mensaje))
+        if mena and not any(not i.startswith('wiki:') for i in self.vocabulario.reconocer(mena[1])):
+            return Resultado('No tengo documentada una mena con ese nombre en mi catálogo de Java sin mods. ¿Puedes confirmar el nombre y la versión?', estado='sin_conocimiento', origen='limite_documental')
         if fabricacion_estricta:
             return Resultado('No tengo una receta comprobada para ese objeto. Reconocer su nombre no basta para confirmar cómo se fabrica. ¿Puedes indicar el nombre exacto y tu versión de Java?',
-                             intencion='fabricar_construir', estado='sin_conocimiento',
+                             intencion='fabricar_construir', estado='sin_conocimiento', origen='limite_documental',
                              enlace_recomendado='https://minecraft.wiki/?' + urlencode({'search': consulta}))
         entidades_documentos = self.entidades_documentos
         if not entidades:
@@ -503,6 +550,8 @@ class Chatbot:
                         + 0.2 * (self.matriz_caracteres @ vc.T).toarray().ravel())
         # Una medida técnica no responde una pregunta general sobre comportamiento.
         puntuaciones *= np.array([not f['id_respuesta'].startswith(('ficha-', 'biomas-cantidad-')) for f in self.filas])
+        if re.match(r'^[¿? ]*(?:que es|que son|para que sirve|como funciona|que hace)\b', texto_simple(mensaje)):
+            puntuaciones *= np.array([not f['id_respuesta'].startswith(('receta-', 'catalogo-receta-')) for f in self.filas])
         acciones = set(limpio.split()) & {'quitar', 'reproducir', 'entrar'}
         if acciones:
             compatibles = np.array([acciones <= a for a in self.acciones_documentos])
@@ -514,6 +563,8 @@ class Chatbot:
             puntuaciones[:] = 0
         if mejor_cobertura:
             puntuaciones *= (cobertura == mejor_cobertura)
+        else:
+            puntuaciones[:] = 0
         # Predicción aprendida usada solo para desempatar candidatos ya relacionados.
         tema = str(self.arbol.predict(vp)[0])
         puntuaciones += np.array([0.015 if f['intencion'] == tema and p > 0 else 0

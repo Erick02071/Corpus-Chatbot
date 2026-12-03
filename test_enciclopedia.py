@@ -64,6 +64,7 @@ class PruebasEnciclopedia(unittest.TestCase):
     def test_explicacion_tecnica_desde_texto_con_respaldo(self):
         resultado = self.bot.responder('como se bloquea una tolva con redstone')
         self.assertEqual(resultado.estado, 'dato_enciclopedia')
-        self.assertIn('bloquear con energía de redstone', resultado.texto)
+        self.assertIn('bloqueada', resultado.texto)
+        self.assertIn('señal de redstone', resultado.texto)
         self.assertTrue(resultado.fuentes)
         self.modelo.responder.assert_not_called()

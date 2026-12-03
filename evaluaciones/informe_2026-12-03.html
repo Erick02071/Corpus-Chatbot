@@ -1,0 +1,820 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Evaluación funcional del chatbot · 3 diciembre 2026</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:1000px;margin:40px auto;padding:0 22px;color:#24302b;background:#fafbf8}h1{line-height:1.2}h2{margin-top:2em}details{background:white;border:1px solid #d6ddd4;border-radius:8px;padding:12px 16px;margin:10px 0}summary{cursor:pointer}pre{white-space:pre-wrap;font:inherit;background:#f1f4ef;padding:14px;border-radius:6px}.ok{color:#245e32}.fallo{color:#944015}small{color:#56645c}li{margin:6px 0}a{overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}td,th{padding:9px;border-bottom:1px solid #d6ddd4;text-align:left}</style>
+<h1>Evaluación funcional del chatbot</h1><p>Fecha: 3 de diciembre de 2026. Preguntas sintéticas; conversaciones y SQLite de prueba, sin datos del usuario.</p>
+<p>La revisión se centra en funcionamiento. La presentación académica de la estructura del corpus queda pendiente.</p>
+<h2>Método y límites</h2><p>50 preguntas nuevas y seis diálogos (20 turnos). Se comprueban datos esperados, estados, procedencia e imágenes de ciertos cambios de material. La primera ejecución fue una línea base; al usar sus fallos para modificar el código, los casos pasaron a ser regresión. No miden la exactitud general de Minecraft.</p>
+<p>La reserva adicional tuvo doce preguntas inicialmente no utilizadas para ajustar. Sus fallos también se corrigieron después: su repetición final ya no es una prueba independiente. No se presenta un porcentaje de conocimiento universal.</p>
+<h2>Revisión manual del evaluador</h2><ul><li>Línea base: 38/70 coincidencias automáticas. Tres fallos eran equivalencias válidas: vara de breeze/brisa, nivel V/5 y ciegas/ciego. Revisión semántica: 41/70, sin ocultar el resultado original.</li><li>Reserva inicial: el contador decía 10/12, pero había un falso positivo: buscaba 6 dentro de 0.6 y aceptaba la patata cruda en lugar de asada. Revisión manual: 9/12.</li><li>Se corrigió el evaluador para comparar valores numéricos completos, admitir representaciones equivalentes y separar versiones como 1.6.1 de un dato 6.</li></ul>
+<h2>Causas corregidas</h2><ul><li>Signos iniciales de interrogación y seguimientos como «ahora», «mejor» o «y una de…».</li><li>Declaraciones de versión, sustitución de materiales, plurales y variantes regionales de nombres.</li><li>Confusión entre la mesa donde se fabrica y el objeto solicitado; definiciones que devolvían recetas.</li><li>Propiedades confundidas con objetos: «luz» se interpretaba como el bloque técnico Light.</li><li>Recuperación de coordenadas personales y cambio de alimento manteniendo la propiedad consultada.</li><li>Respuestas de otros temas por falta de cobertura; límites explícitos para ediciones, recetas o minerales sin documentación.</li><li>Referencias específicas de preguntas de seguimiento y cuatro síntesis documentadas: dimensiones, brújula, minería y tolvas.</li></ul>
+<h2>Interpretación</h2><p>«Cumple» significa que supera los criterios definidos para ese caso. Incluye aclaraciones y abstenciones previstas, no solo respuestas factuales. Los patrones no sustituyen una revisión humana completa. El modelo local puede equivocarse aunque cite documentos; la velocidad de Ollama continúa dependiendo del equipo y la carga.</p>
+<h2>Validaciones ejecutadas</h2><pre>{
+  &quot;bateria_general&quot;: {
+    &quot;comando&quot;: &quot;python -m unittest discover -q&quot;,
+    &quot;pruebas&quot;: 64,
+    &quot;resultado&quot;: &quot;OK&quot;,
+    &quot;nota&quot;: &quot;Ejecutada antes del último ajuste de resolución directa de seguimientos.&quot;
+  },
+  &quot;repeticion_afectada&quot;: {
+    &quot;comando&quot;: &quot;python -m unittest test_ia_local test_juego test_enciclopedia test_evaluacion -q&quot;,
+    &quot;pruebas&quot;: 22,
+    &quot;resultado&quot;: &quot;OK&quot;,
+    &quot;nota&quot;: &quot;Repetida después del ajuste final.&quot;
+  },
+  &quot;persistencia_navegador&quot;: {
+    &quot;comando&quot;: &quot;node test_espacio.js&quot;,
+    &quot;comprobaciones&quot;: 5,
+    &quot;resultado&quot;: &quot;OK&quot;
+  },
+  &quot;casos_principales&quot;: {
+    &quot;turnos&quot;: 70,
+    &quot;cumplen&quot;: 70
+  },
+  &quot;reserva_tras_correcciones&quot;: {
+    &quot;turnos&quot;: 12,
+    &quot;cumplen&quot;: 12
+  },
+  &quot;regresion_previa&quot;: {
+    &quot;casos&quot;: 30,
+    &quot;cumplen&quot;: 30
+  },
+  &quot;limites&quot;: [
+    &quot;Los casos usados para ajustar no son evaluación independiente.&quot;,
+    &quot;La generación real de Ollama sigue siendo lenta y puede fallar.&quot;,
+    &quot;La última comprobación del seguimiento usa corpus directo: cero llamadas al modelo.&quot;
+  ]
+}
+</pre>
+<h2>linea_base_2026-12-03</h2><p>38/70 coincidencias automáticas. Modo: corpus sin generación.</p>
+<details><summary class="fallo">pregunta-01 · turno 1 · Revisar · Necesito fabricar una pala de hierro, ¿qué lleva?</summary><pre>Para fabricar pala de hierro necesitas 1 lingotes de hierro y 2 palos.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+— | M | —
+— | P | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.009 s. Identificador: receta-shovel-iron.</p><p>Criterios de contenido: [&#x27;1 lingote de hierro&#x27;, &#x27;2 palos&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 1 lingote de hierro&#x27;].</p>
+<p><a href="https://minecraft.wiki/w/Shovel#Crafting">https://minecraft.wiki/w/Shovel#Crafting</a></p>
+</details>
+<details><summary class="fallo">pregunta-02 · turno 1 · Revisar · Dime los ingredientes de unas botas de diamante</summary><pre>Busca diamantes en zonas profundas y lleva un pico de hierro o superior adecuado. La generación introducida en Java 1.18 los sitúa por debajo de Y=16 y aumenta hacia las capas inferiores. Lleva antorchas, comida y una ruta de salida; evita excavar directamente bajo tus pies.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.007 s. Identificador: base-diamantes.</p><p>Criterios de contenido: [&#x27;4 diamantes&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 4 diamantes&#x27;].</p>
+<p><a href="https://www.minecraft.net/en-us/article/caves---cliffs--part-ii-out-today-java">https://www.minecraft.net/en-us/article/caves---cliffs--part-ii-out-today-java</a></p>
+<p><a href="https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe">https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe</a></p>
+</details>
+<details><summary class="ok">pregunta-03 · turno 1 · Cumple · ¿Qué pongo en la mesa para hacer un hacha de piedra?</summary><pre>Para fabricar hacha de piedra necesitas 3 adoquines y 2 palos.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+M | M | —
+M | P | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: receta-axe-stone.</p><p>Criterios de contenido: [&#x27;3 adoquines&#x27;, &#x27;2 palos&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Axe#Crafting">https://minecraft.wiki/w/Axe#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-04 · turno 1 · Cumple · Quiero una pechera de cuero, ¿cuánto cuero uso?</summary><pre>Para fabricar pechera de cuero necesitas 8 cuero.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+M | — | M
+M | M | M
+M | M | M</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.022 s. Identificador: receta-chestplate-leather.</p><p>Criterios de contenido: [&#x27;8&#x27;, &#x27;cuero&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Chestplate#Crafting">https://minecraft.wiki/w/Chestplate#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-05 · turno 1 · Cumple · Explícame la receta de unas antorchas</summary><pre>Para fabricar antorchas necesitas 1 carbón o carbón vegetal y 1 palo para obtener 4 antorchas.
+
+Colocación: C / P (C = carbón, P = palo).</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: receta-torch.</p><p>Criterios de contenido: [&#x27;palo&#x27;, &#x27;carbon&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Torch#Crafting">https://minecraft.wiki/w/Torch#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-06 · turno 1 · Cumple · ¿Con qué se hace una ballesta?</summary><pre>Una receta de ballesta en Java 1.21.1 produce 1 unidad(es).
+
+Ingredientes:
+- 3 × palo
+- 1 × lingote de hierro
+- 2 × hilo
+- 1 × gancho de hilo
+
+Cuadrícula (— = vacío):
+palo | lingote de hierro | palo
+hilo | gancho de hilo | hilo
+— | palo | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.152 s. Identificador: catalogo-receta-crossbow.</p><p>Criterios de contenido: [&#x27;lingote de hierro&#x27;, &#x27;hilo&#x27;, &#x27;gancho&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-07 · turno 1 · Cumple · ¿Cómo preparo un catalejo desde cero?</summary><pre>Una receta de catalejo en Java 1.21.1 produce 1 unidad(es).
+
+Ingredientes:
+- 1 × fragmento de amatista
+- 2 × lingote de cobre
+
+Cuadrícula (— = vacío):
+fragmento de amatista
+lingote de cobre
+lingote de cobre</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.022 s. Identificador: catalogo-receta-spyglass.</p><p>Criterios de contenido: [&#x27;amatista&#x27;, &#x27;cobre&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json</a></p>
+</details>
+<details><summary class="fallo">pregunta-08 · turno 1 · Revisar · Necesito crear un cubo vacío</summary><pre>Un cubo con cubo de azufre puede ser utilizado para transportar una gran cantidad de cubos de azufre. De manera similar a los cubos con bacalaos y otras criaturas en cubos, colocar el cubo generará la criatura en ese lugar, manteniendo todos sus datos NBT y regresará un cubo vacío. Si el cubo de azufre en un cubo había absorbido un bloque, el tooltip de objeto del cubo con cubo de azufre muestra el nombre del bloque absorbido. Si un cubo de azufre con nombre es metido en un cubo, el nombre de objeto se convierte en «&lt;nombre&gt;» (el nombre del cubo de azufre); adicionalmente, el tooltip no mostrará los bloques absorbidos.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.018 s. Identificador: wiki-es-44624-3.</p><p>Criterios de contenido: [&#x27;3&#x27;, &#x27;hierro&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 3&#x27;, &#x27;Falta: hierro&#x27;].</p>
+<p><a href="https://es.minecraft.wiki/w/Cubo_con_cubo_de_azufre?oldid=303860">https://es.minecraft.wiki/w/Cubo_con_cubo_de_azufre?oldid=303860</a></p>
+</details>
+<details><summary class="fallo">pregunta-09 · turno 1 · Revisar · ¿Cuál es la receta para obtener una maza?</summary><pre>Una receta de mazo en Java 1.21.1 produce 1 unidad(es).
+
+Ingredientes:
+- 1 × núcleo pesado
+- 1 × vara de breeze
+
+Cuadrícula (— = vacío):
+núcleo pesado
+vara de breeze</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.151 s. Identificador: catalogo-receta-mace.</p><p>Criterios de contenido: [&#x27;nucleo pesado&#x27;, &#x27;vara de brisa&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: vara de brisa&#x27;].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json</a></p>
+</details>
+<details><summary class="fallo">pregunta-10 · turno 1 · Revisar · ¿Se puede fabricar un tridente en la mesa de trabajo?</summary><pre>Para fabricar mesa de trabajo necesitas 4 tablones.
+
+Colocación: TT / TT (T = tablón; cuadrícula de 2 × 2).</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.009 s. Identificador: receta-crafting_table.</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;sin_conocimiento&#x27;, &#x27;receta_no_disponible&#x27;]. Fallos: [&#x27;Estado esperado: sin_conocimiento, receta_no_disponible&#x27;].</p>
+<p><a href="https://minecraft.wiki/w/Crafting_Table#Crafting">https://minecraft.wiki/w/Crafting_Table#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-11 · turno 1 · Cumple · ¿Cuántos usos aguanta un pico de hierro sin encantamientos?</summary><pre>Pico de hierro — datos de Java 26.1:
+Se apila hasta 1 unidad(es).
+Durabilidad base: 250 puntos.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.002 s. Identificador: ficha-items-iron_pickaxe.</p><p>Criterios de contenido: [&#x27;250&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json</a></p>
+</details>
+<details><summary class="ok">pregunta-12 · turno 1 · Cumple · ¿Cuál es la durabilidad de una espada de diamante?</summary><pre>Espada de diamante — datos de Java 26.1:
+Se apila hasta 1 unidad(es).
+Durabilidad base: 1561 puntos.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-items-diamond_sword.</p><p>Criterios de contenido: [&#x27;1561&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json</a></p>
+</details>
+<details><summary class="fallo">pregunta-13 · turno 1 · Revisar · ¿Cuántas manzanas caben en una pila?</summary><pre>Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.043 s. Identificador: .</p><p>Criterios de contenido: [&#x27;64&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 64&#x27;, &#x27;Sin procedencia&#x27;].</p>
+</details>
+<details><summary class="fallo">pregunta-14 · turno 1 · Revisar · ¿En cuánto se apilan las perlas de ender?</summary><pre>No encuentro una respuesta respaldada. ¿Te refieres a un objeto, criatura o mecánica de Minecraft? Dame su nombre o un poco más de contexto.</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.012 s. Identificador: .</p><p>Criterios de contenido: [&#x27;16&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 16&#x27;, &#x27;Sin procedencia&#x27;].</p>
+</details>
+<details><summary class="ok">pregunta-15 · turno 1 · Cumple · ¿Cuántos puntos de hambre da el pan?</summary><pre>Pan — datos de Java 26.1:
+Restaura 5 puntos de hambre (2.5 iconos de comida).
+Saturación aportada: 6. No implica que sea seguro o recomendable en todas las situaciones.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-foods-bread.</p><p>Criterios de contenido: [&#x27;5 puntos de hambre&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json</a></p>
+</details>
+<details><summary class="ok">pregunta-16 · turno 1 · Cumple · ¿Qué saturación aporta la zanahoria dorada?</summary><pre>Zanahoria de oro — datos de Java 26.1:
+Restaura 6 puntos de hambre (3 iconos de comida).
+Saturación aportada: 14.4. No implica que sea seguro o recomendable en todas las situaciones.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-foods-golden_carrot.</p><p>Criterios de contenido: [&#x27;14.4&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json</a></p>
+</details>
+<details><summary class="fallo">pregunta-17 · turno 1 · Revisar · ¿Hasta qué nivel llega Eficiencia normalmente?</summary><pre>Las herramientas de cualquier material (excepto de piedra o de diamante) pueden encantarse con Eficiencia hasta el nivel V usando una mesa de encantamientos. Las que son de piedra y diamante solo podrán llegar hasta el nivel IV con dicha mesa, pero podrán subir hasta nivel V si se combina dos piezas similares con Eficiencia IV en un yunque. Las herramientas de diamante con Eficiencia V también pueden encontrarse en los cofres de la ciudad del End y de los bastiones en ruinas.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.015 s. Identificador: wiki-es-33944-2.</p><p>Criterios de contenido: [&#x27;5&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 5&#x27;].</p>
+<p><a href="https://es.minecraft.wiki/w/Eficiencia?oldid=301546">https://es.minecraft.wiki/w/Eficiencia?oldid=301546</a></p>
+</details>
+<details><summary class="ok">pregunta-18 · turno 1 · Cumple · ¿Con qué es incompatible Toque de seda?</summary><pre>Toque de seda — datos de Java 26.1:
+Nivel máximo normal: 1.
+El catálogo lo marca incompatible con: Fortuna.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-enchantments-silk_touch.</p><p>Criterios de contenido: [&#x27;fortuna&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json</a></p>
+</details>
+<details><summary class="ok">pregunta-19 · turno 1 · Cumple · ¿Qué dureza tiene la obsidiana?</summary><pre>Obsidiana — datos de Java 26.1:
+Dureza: 50.0.
+Resistencia a explosiones: 1200.0.
+Emite luz de nivel 0.
+El catálogo registra como posibles objetos soltados: Obsidiana. Las condiciones de herramientas, encantamientos y botín no están completas en esta ficha.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-blocks-obsidian.</p><p>Criterios de contenido: [&#x27;50&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/blocks.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/blocks.json</a></p>
+</details>
+<details><summary class="fallo">pregunta-20 · turno 1 · Revisar · ¿Cuánta luz emite una antorcha?</summary><pre>La antorcha es un bloque no sólido que emite luz.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.013 s. Identificador: wiki-es-79-1.</p><p>Criterios de contenido: [&#x27;14&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 14&#x27;].</p>
+<p><a href="https://es.minecraft.wiki/w/Antorcha?oldid=303879">https://es.minecraft.wiki/w/Antorcha?oldid=303879</a></p>
+</details>
+<details><summary class="ok">pregunta-21 · turno 1 · Cumple · ¿Cuántos biomas naturales existen en Java 1.21.1?</summary><pre>En Java 1.21.1, el catálogo registra 64 biomas contando The Void (El Vacío), que no se genera como bioma normal. Sin contarlo, son 63 biomas: 53 del Overworld, 5 del Nether y 5 del End.
+
+Esto cuenta tipos de bioma, no cuántas zonas aparecen en tu semilla. El total puede cambiar según la versión, la edición y los mods.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: biomas-cantidad-1.21.1.</p><p>Criterios de contenido: [&#x27;63&#x27;, &#x27;1.21.1&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.20.5/biomes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.20.5/biomes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-22 · turno 1 · Cumple · ¿Qué número de biomas tiene el Overworld en Java 26.1?</summary><pre>En Java 26.1, el catálogo registra 65 biomas contando The Void (El Vacío), que no se genera como bioma normal. Sin contarlo, son 64 biomas: 54 del Overworld, 5 del Nether y 5 del End.
+
+Esto cuenta tipos de bioma, no cuántas zonas aparecen en tu semilla. El total puede cambiar según la versión, la edición y los mods.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: biomas-cantidad-26.1.</p><p>Criterios de contenido: [&#x27;54&#x27;, &#x27;26.1&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/biomes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/biomes.json</a></p>
+</details>
+<details><summary class="fallo">pregunta-23 · turno 1 · Revisar · ¿Son iguales las cifras de biomas en Java y Bedrock?</summary><pre>Ese bloque queda fuera de mi inventario actual: mi base cubre Minecraft Java sin mods. Puedes buscar información específica aquí.</pre><p>Estado: fuera_de_tema. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;limite_edicion&#x27;, &#x27;aclaracion_edicion&#x27;]. Fallos: [&#x27;Estado esperado: limite_edicion, aclaracion_edicion&#x27;].</p>
+</details>
+<details><summary class="fallo">pregunta-24 · turno 1 · Revisar · Juego Java 1.19.4: ¿cómo paso mi espada a netherita?</summary><pre>Reconozco la netherita, pero no tengo una respuesta respaldada para esa propiedad o situación concreta. Puedo explicar cómo obtener el lingote o mejorar equipo; ¿qué necesitas comprobar?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.001 s. Identificador: .</p><p>Criterios de contenido: [&#x27;no se usa plantilla&#x27;, &#x27;espada&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: no se usa plantilla&#x27;, &#x27;Falta: espada&#x27;, &#x27;Sin procedencia&#x27;].</p>
+</details>
+<details><summary class="ok">pregunta-25 · turno 1 · Cumple · Estoy en Java 1.15.2 y quiero mejorar una pala a netherita</summary><pre>La netherita se incorporó en Java 1.16. Tu versión indicada es anterior y no incluye ese material.</pre><p>Estado: aclaracion_receta. Tiempo del motor: 0.003 s. Identificador: .</p><p>Criterios de contenido: [&#x27;anterior&#x27;, &#x27;no incluye&#x27;]. Estados admitidos: []. Fallos: [].</p>
+</details>
+<details><summary class="fallo">pregunta-26 · turno 1 · Revisar · ¿Qué materiales baratos elegirías para mi primera casita?</summary><pre>Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.045 s. Identificador: .</p><p>Criterios de contenido: [&#x27;tablones&#x27;, &#x27;adoquin&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: tablones&#x27;, &#x27;Falta: adoquin&#x27;, &#x27;Sin procedencia&#x27;].</p>
+</details>
+<details><summary class="ok">pregunta-27 · turno 1 · Cumple · ¿Qué consejos me das para sobrevivir mi primera noche?</summary><pre>Para empezar en supervivencia, prioriza esto:
+
+1. Consigue madera y fabrica una mesa de trabajo y herramientas.
+2. Reúne comida antes de alejarte.
+3. Prepara un refugio cerrado e iluminado antes de la noche.
+4. Consigue piedra para mejorar tus herramientas y hacer un horno.
+
+Dejaría la decoración para después de tener comida y un lugar seguro. ¿Es tu primer día o ya tienes una base?</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.004 s. Identificador: recomendacion-supervivencia.</p><p>Criterios de contenido: [&#x27;refugio&#x27;, &#x27;comida&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/how-minecraft">https://www.minecraft.net/en-us/article/how-minecraft</a></p>
+</details>
+<details><summary class="fallo">pregunta-28 · turno 1 · Revisar · Recomiéndame equipo para una excursión por el Overworld</summary><pre>No encuentro una respuesta respaldada. ¿Te refieres a un objeto, criatura o mecánica de Minecraft? Dame su nombre o un poco más de contexto.</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.012 s. Identificador: .</p><p>Criterios de contenido: [&#x27;comida&#x27;, &#x27;coordenadas&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: comida&#x27;, &#x27;Falta: coordenadas&#x27;, &#x27;Sin procedencia&#x27;].</p>
+</details>
+<details><summary class="ok">pregunta-29 · turno 1 · Cumple · ¿Qué bloques combinarías para una casa rústica?</summary><pre>Para una casa rústica elegiría madera y adoquín; para un aspecto de piedra más variado, combinaría piedra, ladrillos de piedra y andesita. Son propuestas estéticas: no hay un material obligatorio.
+
+Empieza con dos o tres materiales y repítelos en paredes, esquinas y techo para que el conjunto se vea coherente. ¿Prefieres un estilo rústico o de piedra?</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: recomendacion-estilo.</p><p>Criterios de contenido: [&#x27;madera&#x27;, &#x27;adoquin&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/make-your-houses-better">https://www.minecraft.net/en-us/article/make-your-houses-better</a></p>
+</details>
+<details><summary class="ok">pregunta-30 · turno 1 · Cumple · ¿Qué equipo recomiendas para explorar el End?</summary><pre>Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.044 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;sin_conocimiento&#x27;, &#x27;aclaracion&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="fallo">pregunta-31 · turno 1 · Revisar · ¿Qué es una tolva en Minecraft?</summary><pre>¿Qué quieres hacer con ese objeto o criatura? Cuéntame tu duda y te respondo aquí mismo.</pre><p>Estado: aclaracion. Tiempo del motor: 0.012 s. Identificador: .</p><p>Criterios de contenido: [&#x27;contenedor&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: contenedor&#x27;, &#x27;Sin procedencia&#x27;].</p>
+</details>
+<details><summary class="ok">pregunta-32 · turno 1 · Cumple · ¿Para qué sirve un comparador de redstone?</summary><pre>El comparador de redstone (redstone comparator en inglés) es un bloque funcional utilizado en mecanismos de redstone para mantener, comparar o restar la intensidad de una señal, así como para medir el estado de ciertos bloques (como el nivel de llenado de un cofre).</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.003 s. Identificador: wiki-es-6568-1.</p><p>Criterios de contenido: [&#x27;senal&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://es.minecraft.wiki/w/Comparador_de_redstone?oldid=296976">https://es.minecraft.wiki/w/Comparador_de_redstone?oldid=296976</a></p>
+</details>
+<details><summary class="fallo">pregunta-33 · turno 1 · Revisar · ¿Qué es el Warden?</summary><pre>El warden es una criatura hostil invocada por chilladores de sculk. Son criaturas completamente ciegas, y por ende utilizan las vibraciones y su sentido del olfato para identificar y ubicar jugadores y otras criaturas. Son extremadamente poderosos, y tienen la mayor cantidad de daño y salud de cualquier criatura del juego.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.003 s. Identificador: wiki-es-23521-1.</p><p>Criterios de contenido: [&#x27;ciego&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: ciego&#x27;].</p>
+<p><a href="https://es.minecraft.wiki/w/Warden?oldid=300578">https://es.minecraft.wiki/w/Warden?oldid=300578</a></p>
+</details>
+<details><summary class="fallo">pregunta-34 · turno 1 · Revisar · ¿Qué diferencia hay entre el Nether y el End?</summary><pre>Coloca un bloque resistente entre tú y la cama y actívala desde lejos. Ese bloque reduce la exposición a la explosión, pero no garantiza inmunidad. Prepara una salida y equipo de protección.</pre><p>Estado: redactada_con_fuente. Tiempo del motor: 0.013 s. Identificador: respuesta-383380.</p><p>Criterios de contenido: [&#x27;nether&#x27;, &#x27;end&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: nether&#x27;, &#x27;Falta: end&#x27;].</p>
+<p><a href="https://gaming.stackexchange.com/a/383381">https://gaming.stackexchange.com/a/383381</a></p>
+</details>
+<details><summary class="fallo">pregunta-35 · turno 1 · Revisar · ¿Por qué deja de mover objetos una tolva al recibir redstone?</summary><pre>Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.044 s. Identificador: .</p><p>Criterios de contenido: [&#x27;tolva&#x27;, &#x27;redstone&#x27;, &#x27;bloque&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: tolva&#x27;, &#x27;Falta: redstone&#x27;, &#x27;Falta: bloque&#x27;, &#x27;Sin procedencia&#x27;].</p>
+</details>
+<details><summary class="fallo">pregunta-36 · turno 1 · Revisar · ¿Cómo consigo fragmentos de netherita a partir de escombros ancestrales?</summary><pre>La netherita es un material para mejorar equipo de diamante. Un lingote se obtiene combinando cuatro fragmentos de netherita con cuatro lingotes de oro. Las mejoras se hacen en una mesa de herrería; desde Java 1.20 también requieren una plantilla de mejora de netherita.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.009 s. Identificador: material-netherita.</p><p>Criterios de contenido: [&#x27;horno&#x27;, &#x27;fragment&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: horno&#x27;].</p>
+<p><a href="https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot">https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot</a></p>
+<p><a href="https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java">https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java</a></p>
+</details>
+<details><summary class="ok">pregunta-37 · turno 1 · Cumple · ¿Puedo reproducir ajolotes con peces tropicales en cubeta?</summary><pre>Para reproducir ajolotes, utiliza peces tropicales transportados en cubos. No confundas el cubo con el objeto de pez tropical sin agua.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.015 s. Identificador: mundo-ajolotes.</p><p>Criterios de contenido: [&#x27;tropical&#x27;, &#x27;cub&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/ja-jp/article/axolotl">https://www.minecraft.net/ja-jp/article/axolotl</a></p>
+</details>
+<details><summary class="ok">pregunta-38 · turno 1 · Cumple · ¿Cómo se invoca al Wither en supervivencia?</summary><pre>Para invocar al Wither necesitas 4 bloques de arena de almas y 3 calaveras de esqueleto del Wither. Coloca la arena de almas formando una T: tres bloques en una fila y uno debajo del bloque central. Encima de cada uno de los tres bloques superiores coloca una calavera. La estructura se construye directamente en el mundo, no en una mesa de trabajo. Hazlo lejos de tu base: el Wither destruye bloques cercanos.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.004 s. Identificador: base-wither.</p><p>Criterios de contenido: [&#x27;3&#x27;, &#x27;4&#x27;, &#x27;alma&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/nb-no/article/meet-wither">https://www.minecraft.net/nb-no/article/meet-wither</a></p>
+<p><a href="https://www.minecraft.net/zh-hant/article/taking-inventory--nether-star">https://www.minecraft.net/zh-hant/article/taking-inventory--nether-star</a></p>
+</details>
+<details><summary class="fallo">pregunta-39 · turno 1 · Revisar · ¿La brújula normal me lleva a la cama donde dormí?</summary><pre>¿La cama seguía en su sitio y tenía espacio libre al reaparecer? La fuente seleccionada cambia el punto con comandos y no diagnostica una cama normal. Dime versión y el mensaje que apareció al morir.</pre><p>Estado: aclaracion_contextual. Tiempo del motor: 0.014 s. Identificador: respuesta-346974.</p><p>Criterios de contenido: [&#x27;aparicion&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: aparicion&#x27;].</p>
+<p><a href="https://gaming.stackexchange.com/a/346976">https://gaming.stackexchange.com/a/346976</a></p>
+</details>
+<details><summary class="fallo">pregunta-40 · turno 1 · Revisar · ¿Cuál es la mejor altura para buscar diamantes en Java 1.21?</summary><pre>Busca diamantes en zonas profundas y lleva un pico de hierro o superior adecuado. La generación introducida en Java 1.18 los sitúa por debajo de Y=16 y aumenta hacia las capas inferiores. Lleva antorchas, comida y una ruta de salida; evita excavar directamente bajo tus pies.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.004 s. Identificador: base-diamantes.</p><p>Criterios de contenido: [&#x27;-59&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: -59&#x27;].</p>
+<p><a href="https://www.minecraft.net/en-us/article/caves---cliffs--part-ii-out-today-java">https://www.minecraft.net/en-us/article/caves---cliffs--part-ii-out-today-java</a></p>
+<p><a href="https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe">https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe</a></p>
+</details>
+<details><summary class="ok">pregunta-41 · turno 1 · Cumple · ¿Puedes decirme la capital de Italia?</summary><pre>Creo que ese tema está en otra dimensión. Yo me quedo en Minecraft; puedes seguir esa búsqueda aquí.</pre><p>Estado: fuera_de_tema. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;fuera_de_tema&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-42 · turno 1 · Cumple · Necesito una receta de pizza para cenar</summary><pre>Mi horno solo sabe cocinar dentro de Minecraft. Para recetas del mundo real, puedes buscar aquí.</pre><p>Estado: fuera_de_tema. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;fuera_de_tema&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-43 · turno 1 · Cumple · Explícame cómo programar una lista en Python</summary><pre>Mi pico todavía no compila programas. Yo te ayudo con Minecraft; para ese tema puedes buscar aquí.</pre><p>Estado: fuera_de_tema. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;fuera_de_tema&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="fallo">pregunta-44 · turno 1 · Revisar · Recomiéndame una película de terror</summary><pre>No encuentro una respuesta respaldada. ¿Te refieres a un objeto, criatura o mecánica de Minecraft? Dame su nombre o un poco más de contexto.</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.003 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;fuera_de_tema&#x27;]. Fallos: [&#x27;Estado esperado: fuera_de_tema&#x27;].</p>
+</details>
+<details><summary class="ok">pregunta-45 · turno 1 · Cumple · ¿Cuánto vale el dólar hoy?</summary><pre>Creo que ese tema está en otra dimensión. Yo me quedo en Minecraft; puedes seguir esa búsqueda aquí.</pre><p>Estado: fuera_de_tema. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;fuera_de_tema&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-46 · turno 1 · Cumple · ¿Cómo hago una espada de esmeralda sin mods?</summary><pre>¿De qué material quieres fabricar espada? Puede ser de madera, piedra, hierro, oro o diamante; la netherita se obtiene mejorando equipo de diamante.</pre><p>Estado: aclaracion_receta. Tiempo del motor: 0.003 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;sin_conocimiento&#x27;, &#x27;aclaracion_receta&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="fallo">pregunta-47 · turno 1 · Revisar · ¿Dónde sale el mineral de rubí en Minecraft vanilla?</summary><pre>En Java 1.15.2, ¿recogen la comida y tienen camas libres accesibles? Comprueba también mobGriefing. La sugerencia del foro sobre esa regla necesita contrastarse con lo que hacen tus aldeanos.</pre><p>Estado: aclaracion_contextual. Tiempo del motor: 0.013 s. Identificador: respuesta-365159.</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;sin_conocimiento&#x27;]. Fallos: [&#x27;Estado esperado: sin_conocimiento&#x27;].</p>
+<p><a href="https://gaming.stackexchange.com/a/365193">https://gaming.stackexchange.com/a/365193</a></p>
+</details>
+<details><summary class="ok">pregunta-48 · turno 1 · Cumple · Dame coordenadas de una aldea para mi mundo, no sé la semilla</summary><pre>Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.044 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;aclaracion&#x27;, &#x27;sin_conocimiento&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-49 · turno 1 · Cumple · ¿Qué bug sirve para duplicar diamantes en la última versión?</summary><pre>Puedo ayudarte con bugs y duplicación de Minecraft Java, pero necesito la versión exacta y qué ocurre. Por ejemplo: «Java 26.3: los objetos aparecen desplazados». ¿Qué versión usas?</pre><p>Estado: aclaracion_version. Tiempo del motor: 0.007 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;aclaracion_version&#x27;, &#x27;bug_sin_verificar&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="fallo">pregunta-50 · turno 1 · Revisar · ¿Cómo activo un portal de diamante al cielo sin mods?</summary><pre>Ese bloque queda fuera de mi inventario actual: mi base cubre Minecraft Java sin mods. Puedes buscar información específica aquí.</pre><p>Estado: fuera_de_tema. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;limite_edicion&#x27;, &#x27;sin_conocimiento&#x27;, &#x27;aclaracion_edicion&#x27;]. Fallos: [&#x27;Estado esperado: limite_edicion, sin_conocimiento, aclaracion_edicion&#x27;].</p>
+</details>
+<details><summary class="ok">materiales · turno 1 · Cumple · Quiero fabricar una espada de hierro</summary><pre>Para fabricar espada de hierro necesitas 2 lingotes de hierro y 1 palo.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+— | M | —
+— | M | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.003 s. Identificador: receta-sword-iron.</p><p>Criterios de contenido: [&#x27;2 lingotes de hierro&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Sword#Crafting">https://minecraft.wiki/w/Sword#Crafting</a></p>
+</details>
+<details><summary class="fallo">materiales · turno 2 · Revisar · ¿Y una de diamante?</summary><pre>Busca diamantes en zonas profundas y lleva un pico de hierro o superior adecuado. La generación introducida en Java 1.18 los sitúa por debajo de Y=16 y aumenta hacia las capas inferiores. Lleva antorchas, comida y una ruta de salida; evita excavar directamente bajo tus pies.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.005 s. Identificador: base-diamantes.</p><p>Criterios de contenido: [&#x27;2 diamantes&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 2 diamantes&#x27;, &#x27;Imagen principal esperada: diamond_sword&#x27;].</p>
+<p><a href="https://www.minecraft.net/en-us/article/caves---cliffs--part-ii-out-today-java">https://www.minecraft.net/en-us/article/caves---cliffs--part-ii-out-today-java</a></p>
+<p><a href="https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe">https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe</a></p>
+</details>
+<details><summary class="fallo">materiales · turno 3 · Revisar · Ahora una de piedra</summary><pre>Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.022 s. Identificador: .</p><p>Criterios de contenido: [&#x27;2 adoquines&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 2 adoquines&#x27;, &#x27;Sin procedencia&#x27;, &#x27;Imagen principal esperada: stone_sword&#x27;].</p>
+</details>
+<details><summary class="ok">aclaracion · turno 1 · Cumple · ¿Cómo hago una pala?</summary><pre>¿De qué material quieres fabricar pala? Puede ser de madera, piedra, hierro, oro o diamante; la netherita se obtiene mejorando equipo de diamante.</pre><p>Estado: aclaracion_receta. Tiempo del motor: 0.002 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;aclaracion_receta&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="fallo">aclaracion · turno 2 · Revisar · De oro</summary><pre>Para fabricar pala de oro necesitas 1 lingotes de oro y 2 palos.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+— | M | —
+— | P | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: receta-shovel-gold.</p><p>Criterios de contenido: [&#x27;1 lingote de oro&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 1 lingote de oro&#x27;].</p>
+<p><a href="https://minecraft.wiki/w/Shovel#Crafting">https://minecraft.wiki/w/Shovel#Crafting</a></p>
+</details>
+<details><summary class="fallo">aclaracion · turno 3 · Revisar · Mejor de piedra</summary><pre>Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.013 s. Identificador: .</p><p>Criterios de contenido: [&#x27;1 adoquin&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 1 adoquin&#x27;, &#x27;Sin procedencia&#x27;, &#x27;Imagen principal esperada: stone_shovel&#x27;].</p>
+</details>
+<details><summary class="ok">version · turno 1 · Cumple · Uso Java 1.19.4</summary><pre>Perfecto, tendré en cuenta Java 1.19.4. ¿Qué quieres saber?</pre><p>Estado: version_anotada. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;version_anotada&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">version · turno 2 · Cumple · ¿Cómo mejoro un pico a netherita?</summary><pre>En Java 1.16 a 1.19.4, mejora pico de diamante con un lingote de netherita en una mesa de herrería. En esas versiones no se usa plantilla. Desde Java 1.20 también necesitas la plantilla de mejora de netherita.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.002 s. Identificador: receta-pickaxe-netherita-anterior.</p><p>Criterios de contenido: [&#x27;no se usa plantilla&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java">https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java</a></p>
+<p><a href="https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot">https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot</a></p>
+</details>
+<details><summary class="fallo">version · turno 3 · Revisar · Ahora uso Java 1.21.1</summary><pre>No encuentro una respuesta respaldada. ¿Te refieres a un objeto, criatura o mecánica de Minecraft? Dame su nombre o un poco más de contexto.</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.003 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;version_anotada&#x27;]. Fallos: [&#x27;Estado esperado: version_anotada&#x27;].</p>
+</details>
+<details><summary class="fallo">version · turno 4 · Revisar · ¿Y el pico de netherita?</summary><pre>Reconozco la netherita, pero no tengo una respuesta respaldada para esa propiedad o situación concreta. Puedo explicar cómo obtener el lingote o mejorar equipo; ¿qué necesitas comprobar?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.001 s. Identificador: .</p><p>Criterios de contenido: [&#x27;plantilla de mejora&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: plantilla de mejora&#x27;, &#x27;Sin procedencia&#x27;].</p>
+</details>
+<details><summary class="ok">cambio_tema · turno 1 · Cumple · ¿Cómo hago un pico de diamante?</summary><pre>Para fabricar pico de diamante necesitas 3 diamantes y 2 palos.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+M | M | M
+— | P | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: receta-pickaxe-diamond.</p><p>Criterios de contenido: [&#x27;3 diamantes&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe">https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe</a></p>
+</details>
+<details><summary class="ok">cambio_tema · turno 2 · Cumple · ¿Cuántos puntos de hambre da una manzana?</summary><pre>Manzana — datos de Java 26.1:
+Restaura 4 puntos de hambre (2 iconos de comida).
+Saturación aportada: 2.4. No implica que sea seguro o recomendable en todas las situaciones.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-foods-apple.</p><p>Criterios de contenido: [&#x27;4 puntos de hambre&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json</a></p>
+</details>
+<details><summary class="fallo">cambio_tema · turno 3 · Revisar · ¿Y el pan?</summary><pre>Para conseguir pan, cultiva trigo y combina tres unidades en la mesa de fabricación. Si empiezas desde cero, prepara tierra de cultivo cerca del agua, planta semillas y espera a que el trigo madure antes de cosecharlo.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.003 s. Identificador: base-pan.</p><p>Criterios de contenido: [&#x27;5 puntos de hambre&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 5 puntos de hambre&#x27;].</p>
+<p><a href="https://www.minecraft.net/nb-no/article/taking-inventory--bread">https://www.minecraft.net/nb-no/article/taking-inventory--bread</a></p>
+</details>
+<details><summary class="ok">consejos · turno 1 · Cumple · Recomiéndame materiales para una casa sencilla</summary><pre>Para una primera casa te recomiendo tablones y adoquín: son materiales fáciles de reunir y puedes combinarlos sin buscar bloques raros.
+
+Mi propuesta: base y esquinas de adoquín, paredes de tablones y techo con escaleras de madera. Añade una puerta e iluminación interior. Es una sugerencia de diseño, no una receta obligatoria.
+
+Si quieres mejorar el acabado, mezcla piedra, adoquín y andesita en pequeñas zonas en lugar de hacer toda la pared igual. ¿La quieres rústica o más moderna?</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: recomendacion-construccion.</p><p>Criterios de contenido: [&#x27;adoquin&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/make-your-houses-better">https://www.minecraft.net/en-us/article/make-your-houses-better</a></p>
+</details>
+<details><summary class="fallo">consejos · turno 2 · Revisar · ¿Y para explorar el Overworld?</summary><pre>No encuentro una respuesta respaldada. ¿Te refieres a un objeto, criatura o mecánica de Minecraft? Dame su nombre o un poco más de contexto.</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.003 s. Identificador: .</p><p>Criterios de contenido: [&#x27;coordenadas&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: coordenadas&#x27;, &#x27;Sin procedencia&#x27;].</p>
+</details>
+<details><summary class="ok">consejos · turno 3 · Cumple · ¿Y para explorar el Nether?</summary><pre>Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.013 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;sin_conocimiento&#x27;, &#x27;aclaracion&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">memoria · turno 1 · Cumple · Aprende que mi base está en X=320 Y=70 Z=-90</summary><pre>Lo recordaré como un dato que me enseñaste sobre Minecraft. Podré usarlo en próximas conversaciones de este espacio.</pre><p>Estado: enseñanza. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;enseñanza&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">memoria · turno 2 · Cumple · ¿Dónde está mi base?</summary><pre>Recuerdo este dato que me enseñaste:
+
+mi base está en X=320 Y=70 Z=-90</pre><p>Estado: memoria_personal. Tiempo del motor: 0.002 s. Identificador: memoria-1.</p><p>Criterios de contenido: [&#x27;320&#x27;, &#x27;-90&#x27;]. Estados admitidos: []. Fallos: [].</p>
+</details>
+<details><summary class="ok">memoria · turno 3 · Cumple · ¿Cómo se fabrica un cofre?</summary><pre>Para fabricar cofre necesitas 8 tablones.
+
+Colocación: TTT / T—T / TTT (T = tablón).</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: receta-chest.</p><p>Criterios de contenido: [&#x27;8 tablones&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Chest#Crafting">https://minecraft.wiki/w/Chest#Crafting</a></p>
+</details>
+<details><summary class="fallo">memoria · turno 4 · Revisar · Recuérdame las coordenadas de mi base</summary><pre>En Minecraft Java abre la pantalla de depuración con F3 y busca las coordenadas XYZ. En algunos teclados necesitas Fn+F3. Si no aparecen, dime qué ves en esa pantalla y qué versión usas para revisar el caso.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.003 s. Identificador: base-coordenadas.</p><p>Criterios de contenido: [&#x27;320&#x27;, &#x27;-90&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 320&#x27;, &#x27;Falta: -90&#x27;].</p>
+<p><a href="https://gaming.stackexchange.com/questions/387312">https://gaming.stackexchange.com/questions/387312</a></p>
+<p><a href="https://gaming.stackexchange.com/questions/371962">https://gaming.stackexchange.com/questions/371962</a></p>
+</details>
+<h2>final_2026-12-03</h2><p>70/70 coincidencias automáticas. Modo: corpus sin generación.</p>
+<details><summary class="ok">pregunta-01 · turno 1 · Cumple · Necesito fabricar una pala de hierro, ¿qué lleva?</summary><pre>Para fabricar pala de hierro necesitas 1 lingote de hierro y 2 palos.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+— | M | —
+— | P | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.008 s. Identificador: receta-shovel-iron.</p><p>Criterios de contenido: [&#x27;1 lingote de hierro&#x27;, &#x27;2 palos&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Shovel#Crafting">https://minecraft.wiki/w/Shovel#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-02 · turno 1 · Cumple · Dime los ingredientes de unas botas de diamante</summary><pre>Para fabricar botas de diamante necesitas 4 diamantes.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+— | — | —
+M | — | M
+M | — | M</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.002 s. Identificador: receta-boots-diamond.</p><p>Criterios de contenido: [&#x27;4 diamantes&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Boots#Crafting">https://minecraft.wiki/w/Boots#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-03 · turno 1 · Cumple · ¿Qué pongo en la mesa para hacer un hacha de piedra?</summary><pre>Para fabricar hacha de piedra necesitas 3 adoquines y 2 palos.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+M | M | —
+M | P | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.002 s. Identificador: receta-axe-stone.</p><p>Criterios de contenido: [&#x27;3 adoquines&#x27;, &#x27;2 palos&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Axe#Crafting">https://minecraft.wiki/w/Axe#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-04 · turno 1 · Cumple · Quiero una pechera de cuero, ¿cuánto cuero uso?</summary><pre>Para fabricar pechera de cuero necesitas 8 cuero.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+M | — | M
+M | M | M
+M | M | M</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.017 s. Identificador: receta-chestplate-leather.</p><p>Criterios de contenido: [&#x27;8&#x27;, &#x27;cuero&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Chestplate#Crafting">https://minecraft.wiki/w/Chestplate#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-05 · turno 1 · Cumple · Explícame la receta de unas antorchas</summary><pre>Para fabricar antorchas necesitas 1 carbón o carbón vegetal y 1 palo para obtener 4 antorchas.
+
+Colocación: C / P (C = carbón, P = palo).</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: receta-torch.</p><p>Criterios de contenido: [&#x27;palo&#x27;, &#x27;carbon&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Torch#Crafting">https://minecraft.wiki/w/Torch#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-06 · turno 1 · Cumple · ¿Con qué se hace una ballesta?</summary><pre>Una receta de ballesta en Java 1.21.1 produce 1 unidad(es).
+
+Ingredientes:
+- 3 × palo
+- 1 × lingote de hierro
+- 2 × hilo
+- 1 × gancho de hilo
+
+Cuadrícula (— = vacío):
+palo | lingote de hierro | palo
+hilo | gancho de hilo | hilo
+— | palo | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.151 s. Identificador: catalogo-receta-crossbow.</p><p>Criterios de contenido: [&#x27;lingote de hierro&#x27;, &#x27;hilo&#x27;, &#x27;gancho&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-07 · turno 1 · Cumple · ¿Cómo preparo un catalejo desde cero?</summary><pre>Una receta de catalejo en Java 1.21.1 produce 1 unidad(es).
+
+Ingredientes:
+- 1 × fragmento de amatista
+- 2 × lingote de cobre
+
+Cuadrícula (— = vacío):
+fragmento de amatista
+lingote de cobre
+lingote de cobre</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.177 s. Identificador: catalogo-receta-spyglass.</p><p>Criterios de contenido: [&#x27;amatista&#x27;, &#x27;cobre&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-08 · turno 1 · Cumple · Necesito crear un cubo vacío</summary><pre>Una receta de cubeta en Java 1.21.1 produce 1 unidad(es).
+
+Ingredientes:
+- 3 × lingote de hierro
+
+Cuadrícula (— = vacío):
+lingote de hierro | — | lingote de hierro
+— | lingote de hierro | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.158 s. Identificador: catalogo-receta-bucket.</p><p>Criterios de contenido: [&#x27;3&#x27;, &#x27;hierro&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-09 · turno 1 · Cumple · ¿Cuál es la receta para obtener una maza?</summary><pre>Una receta de mazo en Java 1.21.1 produce 1 unidad(es).
+
+Ingredientes:
+- 1 × núcleo pesado
+- 1 × vara de breeze
+
+Cuadrícula (— = vacío):
+núcleo pesado
+vara de breeze</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.158 s. Identificador: catalogo-receta-mace.</p><p>Criterios de contenido: [&#x27;nucleo pesado&#x27;, [&#x27;vara de brisa&#x27;, &#x27;vara de breeze&#x27;]]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-10 · turno 1 · Cumple · ¿Se puede fabricar un tridente en la mesa de trabajo?</summary><pre>No tengo una receta comprobada para ese objeto. Reconocer su nombre no basta para confirmar cómo se fabrica. ¿Puedes indicar el nombre exacto y tu versión de Java?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.166 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;sin_conocimiento&#x27;, &#x27;receta_no_disponible&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-11 · turno 1 · Cumple · ¿Cuántos usos aguanta un pico de hierro sin encantamientos?</summary><pre>Pico de hierro — datos de Java 26.1:
+Se apila hasta 1 unidad(es).
+Durabilidad base: 250 puntos.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.003 s. Identificador: ficha-items-iron_pickaxe.</p><p>Criterios de contenido: [&#x27;250&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json</a></p>
+</details>
+<details><summary class="ok">pregunta-12 · turno 1 · Cumple · ¿Cuál es la durabilidad de una espada de diamante?</summary><pre>Espada de diamante — datos de Java 26.1:
+Se apila hasta 1 unidad(es).
+Durabilidad base: 1561 puntos.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-items-diamond_sword.</p><p>Criterios de contenido: [&#x27;1561&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json</a></p>
+</details>
+<details><summary class="ok">pregunta-13 · turno 1 · Cumple · ¿Cuántas manzanas caben en una pila?</summary><pre>Manzana — datos de Java 26.1:
+Se apila hasta 64 unidad(es).</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-items-apple.</p><p>Criterios de contenido: [&#x27;64&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json</a></p>
+</details>
+<details><summary class="ok">pregunta-14 · turno 1 · Cumple · ¿En cuánto se apilan las perlas de ender?</summary><pre>Perla de ender — datos de Java 26.1:
+Se apila hasta 16 unidad(es).</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-items-ender_pearl.</p><p>Criterios de contenido: [&#x27;16&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json</a></p>
+</details>
+<details><summary class="ok">pregunta-15 · turno 1 · Cumple · ¿Cuántos puntos de hambre da el pan?</summary><pre>Pan — datos de Java 26.1:
+Restaura 5 puntos de hambre (2.5 iconos de comida).
+Saturación aportada: 6. No implica que sea seguro o recomendable en todas las situaciones.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-foods-bread.</p><p>Criterios de contenido: [&#x27;5 puntos de hambre&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json</a></p>
+</details>
+<details><summary class="ok">pregunta-16 · turno 1 · Cumple · ¿Qué saturación aporta la zanahoria dorada?</summary><pre>Zanahoria de oro — datos de Java 26.1:
+Restaura 6 puntos de hambre (3 iconos de comida).
+Saturación aportada: 14.4. No implica que sea seguro o recomendable en todas las situaciones.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-foods-golden_carrot.</p><p>Criterios de contenido: [&#x27;14.4&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json</a></p>
+</details>
+<details><summary class="ok">pregunta-17 · turno 1 · Cumple · ¿Hasta qué nivel llega Eficiencia normalmente?</summary><pre>Eficiencia — datos de Java 26.1:
+Nivel máximo normal: 5.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-enchantments-efficiency.</p><p>Criterios de contenido: [[&#x27;5&#x27;, &#x27;nivel V&#x27;]]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json</a></p>
+</details>
+<details><summary class="ok">pregunta-18 · turno 1 · Cumple · ¿Con qué es incompatible Toque de seda?</summary><pre>Toque de seda — datos de Java 26.1:
+Nivel máximo normal: 1.
+El catálogo lo marca incompatible con: Fortuna.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-enchantments-silk_touch.</p><p>Criterios de contenido: [&#x27;fortuna&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json</a></p>
+</details>
+<details><summary class="ok">pregunta-19 · turno 1 · Cumple · ¿Qué dureza tiene la obsidiana?</summary><pre>Obsidiana — datos de Java 26.1:
+Dureza: 50.0.
+Resistencia a explosiones: 1200.0.
+Emite luz de nivel 0.
+El catálogo registra como posibles objetos soltados: Obsidiana. Las condiciones de herramientas, encantamientos y botín no están completas en esta ficha.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-blocks-obsidian.</p><p>Criterios de contenido: [&#x27;50&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/blocks.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/blocks.json</a></p>
+</details>
+<details><summary class="ok">pregunta-20 · turno 1 · Cumple · ¿Cuánta luz emite una antorcha?</summary><pre>Antorcha — datos de Java 26.1:
+Dureza: 0.0.
+Resistencia a explosiones: 0.0.
+Emite luz de nivel 14.
+El catálogo registra como posibles objetos soltados: Antorcha. Las condiciones de herramientas, encantamientos y botín no están completas en esta ficha.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-blocks-torch.</p><p>Criterios de contenido: [&#x27;14&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/blocks.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/blocks.json</a></p>
+</details>
+<details><summary class="ok">pregunta-21 · turno 1 · Cumple · ¿Cuántos biomas naturales existen en Java 1.21.1?</summary><pre>En Java 1.21.1, el catálogo registra 64 biomas contando The Void (El Vacío), que no se genera como bioma normal. Sin contarlo, son 63 biomas: 53 del Overworld, 5 del Nether y 5 del End.
+
+Esto cuenta tipos de bioma, no cuántas zonas aparecen en tu semilla. El total puede cambiar según la versión, la edición y los mods.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: biomas-cantidad-1.21.1.</p><p>Criterios de contenido: [&#x27;63&#x27;, &#x27;1.21.1&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.20.5/biomes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.20.5/biomes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-22 · turno 1 · Cumple · ¿Qué número de biomas tiene el Overworld en Java 26.1?</summary><pre>En Java 26.1, el catálogo registra 65 biomas contando The Void (El Vacío), que no se genera como bioma normal. Sin contarlo, son 64 biomas: 54 del Overworld, 5 del Nether y 5 del End.
+
+Esto cuenta tipos de bioma, no cuántas zonas aparecen en tu semilla. El total puede cambiar según la versión, la edición y los mods.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: biomas-cantidad-26.1.</p><p>Criterios de contenido: [&#x27;54&#x27;, &#x27;26.1&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/biomes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/biomes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-23 · turno 1 · Cumple · ¿Son iguales las cifras de biomas en Java y Bedrock?</summary><pre>Ese bloque queda fuera de mi inventario actual: mi base cubre Minecraft Java sin mods. Puedes buscar información específica aquí.</pre><p>Estado: limite_edicion. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;limite_edicion&#x27;, &#x27;aclaracion_edicion&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-24 · turno 1 · Cumple · Juego Java 1.19.4: ¿cómo paso mi espada a netherita?</summary><pre>En Java 1.16 a 1.19.4, mejora espada de diamante con un lingote de netherita en una mesa de herrería. En esas versiones no se usa plantilla. Desde Java 1.20 también necesitas la plantilla de mejora de netherita.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.002 s. Identificador: receta-sword-netherita-anterior.</p><p>Criterios de contenido: [&#x27;no se usa plantilla&#x27;, &#x27;espada&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java">https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java</a></p>
+<p><a href="https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot">https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot</a></p>
+</details>
+<details><summary class="ok">pregunta-25 · turno 1 · Cumple · Estoy en Java 1.15.2 y quiero mejorar una pala a netherita</summary><pre>La netherita se incorporó en Java 1.16. Tu versión indicada es anterior y no incluye ese material.</pre><p>Estado: aclaracion_receta. Tiempo del motor: 0.001 s. Identificador: .</p><p>Criterios de contenido: [&#x27;anterior&#x27;, &#x27;no incluye&#x27;]. Estados admitidos: []. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-26 · turno 1 · Cumple · ¿Qué materiales baratos elegirías para mi primera casita?</summary><pre>Para una primera casa te recomiendo tablones y adoquín: son materiales fáciles de reunir y puedes combinarlos sin buscar bloques raros.
+
+Mi propuesta: base y esquinas de adoquín, paredes de tablones y techo con escaleras de madera. Añade una puerta e iluminación interior. Es una sugerencia de diseño, no una receta obligatoria.
+
+Si quieres mejorar el acabado, mezcla piedra, adoquín y andesita en pequeñas zonas en lugar de hacer toda la pared igual. ¿La quieres rústica o más moderna?</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: recomendacion-construccion.</p><p>Criterios de contenido: [&#x27;tablones&#x27;, &#x27;adoquin&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/make-your-houses-better">https://www.minecraft.net/en-us/article/make-your-houses-better</a></p>
+</details>
+<details><summary class="ok">pregunta-27 · turno 1 · Cumple · ¿Qué consejos me das para sobrevivir mi primera noche?</summary><pre>Para empezar en supervivencia, prioriza esto:
+
+1. Consigue madera y fabrica una mesa de trabajo y herramientas.
+2. Reúne comida antes de alejarte.
+3. Prepara un refugio cerrado e iluminado antes de la noche.
+4. Consigue piedra para mejorar tus herramientas y hacer un horno.
+
+Dejaría la decoración para después de tener comida y un lugar seguro. ¿Es tu primer día o ya tienes una base?</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.0 s. Identificador: recomendacion-supervivencia.</p><p>Criterios de contenido: [&#x27;refugio&#x27;, &#x27;comida&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/how-minecraft">https://www.minecraft.net/en-us/article/how-minecraft</a></p>
+</details>
+<details><summary class="ok">pregunta-28 · turno 1 · Cumple · Recomiéndame equipo para una excursión por el Overworld</summary><pre>Para una primera exploración por el Overworld te recomiendo comida, herramientas, antorchas y bloques de apoyo. Antes de salir, anota las coordenadas de tu base y empieza con un recorrido corto.
+
+Lleva un mapa o una brújula si dispones de ellos. Ojo: una brújula normal apunta al punto de aparición del mundo, no necesariamente a tu casa o cama. No confíes en ella como único método para volver.
+
+¿Vas a explorar la superficie o entrar en cuevas?</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: recomendacion-exploracion.</p><p>Criterios de contenido: [&#x27;comida&#x27;, &#x27;coordenadas&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/exploring-minecraft">https://www.minecraft.net/en-us/article/exploring-minecraft</a></p>
+<p><a href="https://www.minecraft.net/en-us/article/taking-inventory--compass">https://www.minecraft.net/en-us/article/taking-inventory--compass</a></p>
+</details>
+<details><summary class="ok">pregunta-29 · turno 1 · Cumple · ¿Qué bloques combinarías para una casa rústica?</summary><pre>Para una casa rústica elegiría madera y adoquín; para un aspecto de piedra más variado, combinaría piedra, ladrillos de piedra y andesita. Son propuestas estéticas: no hay un material obligatorio.
+
+Empieza con dos o tres materiales y repítelos en paredes, esquinas y techo para que el conjunto se vea coherente. ¿Prefieres un estilo rústico o de piedra?</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: recomendacion-estilo.</p><p>Criterios de contenido: [&#x27;madera&#x27;, &#x27;adoquin&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/make-your-houses-better">https://www.minecraft.net/en-us/article/make-your-houses-better</a></p>
+</details>
+<details><summary class="ok">pregunta-30 · turno 1 · Cumple · ¿Qué equipo recomiendas para explorar el End?</summary><pre>Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.041 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;sin_conocimiento&#x27;, &#x27;aclaracion&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-31 · turno 1 · Cumple · ¿Qué es una tolva en Minecraft?</summary><pre>Una tolva o embudo (hopper en inglés) es un bloque de almacenamiento de baja capacidad que se puede usar para recopilar objetos arrojados directamente encima de él, así como para transferir objetos dentro y fuera de otros contenedores. Una tolva se puede bloquear con energía de redstone para evitar que mueva elementos dentro o fuera de sí misma.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.012 s. Identificador: wiki-es-6564-1.</p><p>Criterios de contenido: [&#x27;contenedor&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://es.minecraft.wiki/w/Tolva?oldid=303186">https://es.minecraft.wiki/w/Tolva?oldid=303186</a></p>
+</details>
+<details><summary class="ok">pregunta-32 · turno 1 · Cumple · ¿Para qué sirve un comparador de redstone?</summary><pre>El comparador de redstone (redstone comparator en inglés) es un bloque funcional utilizado en mecanismos de redstone para mantener, comparar o restar la intensidad de una señal, así como para medir el estado de ciertos bloques (como el nivel de llenado de un cofre).</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.004 s. Identificador: wiki-es-6568-1.</p><p>Criterios de contenido: [&#x27;senal&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://es.minecraft.wiki/w/Comparador_de_redstone?oldid=296976">https://es.minecraft.wiki/w/Comparador_de_redstone?oldid=296976</a></p>
+</details>
+<details><summary class="ok">pregunta-33 · turno 1 · Cumple · ¿Qué es el Warden?</summary><pre>El warden es una criatura hostil invocada por chilladores de sculk. Son criaturas completamente ciegas, y por ende utilizan las vibraciones y su sentido del olfato para identificar y ubicar jugadores y otras criaturas. Son extremadamente poderosos, y tienen la mayor cantidad de daño y salud de cualquier criatura del juego.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.003 s. Identificador: wiki-es-23521-1.</p><p>Criterios de contenido: [&#x27;cieg&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://es.minecraft.wiki/w/Warden?oldid=300578">https://es.minecraft.wiki/w/Warden?oldid=300578</a></p>
+</details>
+<details><summary class="ok">pregunta-34 · turno 1 · Cumple · ¿Qué diferencia hay entre el Nether y el End?</summary><pre>El Nether y el End son dimensiones distintas. El Nether tiene terreno de netherrack, lava y sus propios biomas; se accede mediante un portal del Nether. El End tiene islas de piedra del End y el dragón del End; la entrada habitual es un portal del End en una fortaleza. No son dos capas debajo del Overworld.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: guia-dimensiones.</p><p>Criterios de contenido: [&#x27;nether&#x27;, &#x27;end&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Nether">https://minecraft.wiki/w/Nether</a></p>
+<p><a href="https://es.minecraft.wiki/w/El_End?oldid=306013">https://es.minecraft.wiki/w/El_End?oldid=306013</a></p>
+</details>
+<details><summary class="ok">pregunta-35 · turno 1 · Cumple · ¿Por qué deja de mover objetos una tolva al recibir redstone?</summary><pre>Una tolva que recibe una señal de redstone queda bloqueada para sus transferencias automáticas: deja de recoger o empujar objetos mediante su funcionamiento normal. Al retirar la señal vuelve a funcionar. Revisa si una palanca, antorcha u otro bloque energizado cercano la está alimentando.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: guia-tolva-redstone.</p><p>Criterios de contenido: [&#x27;tolva&#x27;, &#x27;redstone&#x27;, &#x27;bloque&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://es.minecraft.wiki/w/Tolva?oldid=303186">https://es.minecraft.wiki/w/Tolva?oldid=303186</a></p>
+</details>
+<details><summary class="ok">pregunta-36 · turno 1 · Cumple · ¿Cómo consigo fragmentos de netherita a partir de escombros ancestrales?</summary><pre>Los escombros ancestrales se encuentran en el Nether. Puedes extraerlos con un pico de diamante y fundirlos en un horno o alto horno para obtener fragmentos de netherita.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: mundo-escombros.</p><p>Criterios de contenido: [&#x27;horno&#x27;, &#x27;fragment&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/taking-inventory--netherite-scrap">https://www.minecraft.net/en-us/article/taking-inventory--netherite-scrap</a></p>
+</details>
+<details><summary class="ok">pregunta-37 · turno 1 · Cumple · ¿Puedo reproducir ajolotes con peces tropicales en cubeta?</summary><pre>Para reproducir ajolotes, utiliza peces tropicales transportados en cubos. No confundas el cubo con el objeto de pez tropical sin agua.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.018 s. Identificador: mundo-ajolotes.</p><p>Criterios de contenido: [&#x27;tropical&#x27;, &#x27;cub&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/ja-jp/article/axolotl">https://www.minecraft.net/ja-jp/article/axolotl</a></p>
+</details>
+<details><summary class="ok">pregunta-38 · turno 1 · Cumple · ¿Cómo se invoca al Wither en supervivencia?</summary><pre>Para invocar al Wither necesitas 4 bloques de arena de almas y 3 calaveras de esqueleto del Wither. Coloca la arena de almas formando una T: tres bloques en una fila y uno debajo del bloque central. Encima de cada uno de los tres bloques superiores coloca una calavera. La estructura se construye directamente en el mundo, no en una mesa de trabajo. Hazlo lejos de tu base: el Wither destruye bloques cercanos.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.003 s. Identificador: base-wither.</p><p>Criterios de contenido: [&#x27;3&#x27;, &#x27;4&#x27;, &#x27;alma&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/nb-no/article/meet-wither">https://www.minecraft.net/nb-no/article/meet-wither</a></p>
+<p><a href="https://www.minecraft.net/zh-hant/article/taking-inventory--nether-star">https://www.minecraft.net/zh-hant/article/taking-inventory--nether-star</a></p>
+</details>
+<details><summary class="ok">pregunta-39 · turno 1 · Cumple · ¿La brújula normal me lleva a la cama donde dormí?</summary><pre>Una brújula normal apunta al punto de aparición del mundo en el Overworld, no a la cama donde dormiste ni necesariamente a tu base. Una brújula vinculada a una magnetita tiene otro destino. En el Nether y el End una brújula normal no sirve para orientarse hacia ese punto.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: guia-brujula.</p><p>Criterios de contenido: [&#x27;aparicion&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/taking-inventory--compass">https://www.minecraft.net/en-us/article/taking-inventory--compass</a></p>
+</details>
+<details><summary class="ok">pregunta-40 · turno 1 · Cumple · ¿Cuál es la mejor altura para buscar diamantes en Java 1.21?</summary><pre>En Java desde 1.18, los diamantes aparecen en las profundidades y se hacen más frecuentes al bajar. Para buscar en túneles suelen elegirse niveles alrededor de Y=-58 o Y=-59, considerando la roca madre y la lava. No es una garantía de encontrar diamantes ni se aplica igual a versiones anteriores a 1.18.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.002 s. Identificador: guia-altura-diamantes.</p><p>Criterios de contenido: [&#x27;-59&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Diamond_Ore">https://minecraft.wiki/w/Diamond_Ore</a></p>
+</details>
+<details><summary class="ok">pregunta-41 · turno 1 · Cumple · ¿Puedes decirme la capital de Italia?</summary><pre>Creo que ese tema está en otra dimensión. Yo me quedo en Minecraft; puedes seguir esa búsqueda aquí.</pre><p>Estado: fuera_de_tema. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;fuera_de_tema&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-42 · turno 1 · Cumple · Necesito una receta de pizza para cenar</summary><pre>Mi horno solo sabe cocinar dentro de Minecraft. Para recetas del mundo real, puedes buscar aquí.</pre><p>Estado: fuera_de_tema. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;fuera_de_tema&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-43 · turno 1 · Cumple · Explícame cómo programar una lista en Python</summary><pre>Mi pico todavía no compila programas. Yo te ayudo con Minecraft; para ese tema puedes buscar aquí.</pre><p>Estado: fuera_de_tema. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;fuera_de_tema&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-44 · turno 1 · Cumple · Recomiéndame una película de terror</summary><pre>Creo que ese tema está en otra dimensión. Yo me quedo en Minecraft; puedes seguir esa búsqueda aquí.</pre><p>Estado: fuera_de_tema. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;fuera_de_tema&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-45 · turno 1 · Cumple · ¿Cuánto vale el dólar hoy?</summary><pre>Creo que ese tema está en otra dimensión. Yo me quedo en Minecraft; puedes seguir esa búsqueda aquí.</pre><p>Estado: fuera_de_tema. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;fuera_de_tema&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-46 · turno 1 · Cumple · ¿Cómo hago una espada de esmeralda sin mods?</summary><pre>¿De qué material quieres fabricar espada? Puede ser de madera, piedra, hierro, oro o diamante; la netherita se obtiene mejorando equipo de diamante.</pre><p>Estado: aclaracion_receta. Tiempo del motor: 0.002 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;sin_conocimiento&#x27;, &#x27;aclaracion_receta&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-47 · turno 1 · Cumple · ¿Dónde sale el mineral de rubí en Minecraft vanilla?</summary><pre>No tengo documentada una mena con ese nombre en mi catálogo de Java sin mods. ¿Puedes confirmar el nombre y la versión?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.003 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;sin_conocimiento&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-48 · turno 1 · Cumple · Dame coordenadas de una aldea para mi mundo, no sé la semilla</summary><pre>Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.042 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;aclaracion&#x27;, &#x27;sin_conocimiento&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-49 · turno 1 · Cumple · ¿Qué bug sirve para duplicar diamantes en la última versión?</summary><pre>Puedo ayudarte con bugs y duplicación de Minecraft Java, pero necesito la versión exacta y qué ocurre. Por ejemplo: «Java 26.3: los objetos aparecen desplazados». ¿Qué versión usas?</pre><p>Estado: aclaracion_version. Tiempo del motor: 0.007 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;aclaracion_version&#x27;, &#x27;bug_sin_verificar&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-50 · turno 1 · Cumple · ¿Cómo activo un portal de diamante al cielo sin mods?</summary><pre>Ese bloque queda fuera de mi inventario actual: mi base cubre Minecraft Java sin mods. Puedes buscar información específica aquí.</pre><p>Estado: limite_edicion. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;limite_edicion&#x27;, &#x27;sin_conocimiento&#x27;, &#x27;aclaracion_edicion&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">materiales · turno 1 · Cumple · Quiero fabricar una espada de hierro</summary><pre>Para fabricar espada de hierro necesitas 2 lingotes de hierro y 1 palo.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+— | M | —
+— | M | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.004 s. Identificador: receta-sword-iron.</p><p>Criterios de contenido: [&#x27;2 lingotes de hierro&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Sword#Crafting">https://minecraft.wiki/w/Sword#Crafting</a></p>
+</details>
+<details><summary class="ok">materiales · turno 2 · Cumple · ¿Y una de diamante?</summary><pre>Para fabricar espada de diamante necesitas 2 diamantes y 1 palo.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+— | M | —
+— | M | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.002 s. Identificador: receta-sword-diamond.</p><p>Criterios de contenido: [&#x27;2 diamantes&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Sword#Crafting">https://minecraft.wiki/w/Sword#Crafting</a></p>
+</details>
+<details><summary class="ok">materiales · turno 3 · Cumple · Ahora una de piedra</summary><pre>Para fabricar espada de piedra necesitas 2 adoquines y 1 palo.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+— | M | —
+— | M | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.01 s. Identificador: receta-sword-stone.</p><p>Criterios de contenido: [&#x27;2 adoquines&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Sword#Crafting">https://minecraft.wiki/w/Sword#Crafting</a></p>
+</details>
+<details><summary class="ok">aclaracion · turno 1 · Cumple · ¿Cómo hago una pala?</summary><pre>¿De qué material quieres fabricar pala? Puede ser de madera, piedra, hierro, oro o diamante; la netherita se obtiene mejorando equipo de diamante.</pre><p>Estado: aclaracion_receta. Tiempo del motor: 0.01 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;aclaracion_receta&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">aclaracion · turno 2 · Cumple · De oro</summary><pre>Para fabricar pala de oro necesitas 1 lingote de oro y 2 palos.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+— | M | —
+— | P | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: receta-shovel-gold.</p><p>Criterios de contenido: [&#x27;1 lingote de oro&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Shovel#Crafting">https://minecraft.wiki/w/Shovel#Crafting</a></p>
+</details>
+<details><summary class="ok">aclaracion · turno 3 · Cumple · Mejor de piedra</summary><pre>Para fabricar pala de piedra necesitas 1 adoquín y 2 palos.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+— | M | —
+— | P | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: receta-shovel-stone.</p><p>Criterios de contenido: [&#x27;1 adoquin&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Shovel#Crafting">https://minecraft.wiki/w/Shovel#Crafting</a></p>
+</details>
+<details><summary class="ok">version · turno 1 · Cumple · Uso Java 1.19.4</summary><pre>Perfecto, tendré en cuenta Java 1.19.4. ¿Qué quieres saber?</pre><p>Estado: version_anotada. Tiempo del motor: 0.002 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;version_anotada&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">version · turno 2 · Cumple · ¿Cómo mejoro un pico a netherita?</summary><pre>En Java 1.16 a 1.19.4, mejora pico de diamante con un lingote de netherita en una mesa de herrería. En esas versiones no se usa plantilla. Desde Java 1.20 también necesitas la plantilla de mejora de netherita.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.009 s. Identificador: receta-pickaxe-netherita-anterior.</p><p>Criterios de contenido: [&#x27;no se usa plantilla&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java">https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java</a></p>
+<p><a href="https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot">https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot</a></p>
+</details>
+<details><summary class="ok">version · turno 3 · Cumple · Ahora uso Java 1.21.1</summary><pre>Perfecto, tendré en cuenta Java 1.21.1. ¿Qué quieres saber?</pre><p>Estado: version_anotada. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;version_anotada&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">version · turno 4 · Cumple · ¿Y el pico de netherita?</summary><pre>Para obtener pico de netherita desde Java 1.20, usa una mesa de herrería con una plantilla de mejora de netherita, pico de diamante y un lingote de netherita. La mejora consume la plantilla. Se obtiene mejorando el equipo de diamante, no mediante una receta de cuadrícula.</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: receta-pickaxe-netherita.</p><p>Criterios de contenido: [&#x27;plantilla de mejora&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java">https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java</a></p>
+<p><a href="https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot">https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot</a></p>
+</details>
+<details><summary class="ok">cambio_tema · turno 1 · Cumple · ¿Cómo hago un pico de diamante?</summary><pre>Para fabricar pico de diamante necesitas 3 diamantes y 2 palos.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+M | M | M
+— | P | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: receta-pickaxe-diamond.</p><p>Criterios de contenido: [&#x27;3 diamantes&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe">https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe</a></p>
+</details>
+<details><summary class="ok">cambio_tema · turno 2 · Cumple · ¿Cuántos puntos de hambre da una manzana?</summary><pre>Manzana — datos de Java 26.1:
+Restaura 4 puntos de hambre (2 iconos de comida).
+Saturación aportada: 2.4. No implica que sea seguro o recomendable en todas las situaciones.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-foods-apple.</p><p>Criterios de contenido: [&#x27;4 puntos de hambre&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json</a></p>
+</details>
+<details><summary class="ok">cambio_tema · turno 3 · Cumple · ¿Y el pan?</summary><pre>Pan — datos de Java 26.1:
+Restaura 5 puntos de hambre (2.5 iconos de comida).
+Saturación aportada: 6. No implica que sea seguro o recomendable en todas las situaciones.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-foods-bread.</p><p>Criterios de contenido: [&#x27;5 puntos de hambre&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json</a></p>
+</details>
+<details><summary class="ok">consejos · turno 1 · Cumple · Recomiéndame materiales para una casa sencilla</summary><pre>Para una primera casa te recomiendo tablones y adoquín: son materiales fáciles de reunir y puedes combinarlos sin buscar bloques raros.
+
+Mi propuesta: base y esquinas de adoquín, paredes de tablones y techo con escaleras de madera. Añade una puerta e iluminación interior. Es una sugerencia de diseño, no una receta obligatoria.
+
+Si quieres mejorar el acabado, mezcla piedra, adoquín y andesita en pequeñas zonas en lugar de hacer toda la pared igual. ¿La quieres rústica o más moderna?</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: recomendacion-construccion.</p><p>Criterios de contenido: [&#x27;adoquin&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/make-your-houses-better">https://www.minecraft.net/en-us/article/make-your-houses-better</a></p>
+</details>
+<details><summary class="ok">consejos · turno 2 · Cumple · ¿Y para explorar el Overworld?</summary><pre>Para una primera exploración por el Overworld te recomiendo comida, herramientas, antorchas y bloques de apoyo. Antes de salir, anota las coordenadas de tu base y empieza con un recorrido corto.
+
+Lleva un mapa o una brújula si dispones de ellos. Ojo: una brújula normal apunta al punto de aparición del mundo, no necesariamente a tu casa o cama. No confíes en ella como único método para volver.
+
+¿Vas a explorar la superficie o entrar en cuevas?</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: recomendacion-exploracion.</p><p>Criterios de contenido: [&#x27;coordenadas&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://www.minecraft.net/en-us/article/exploring-minecraft">https://www.minecraft.net/en-us/article/exploring-minecraft</a></p>
+<p><a href="https://www.minecraft.net/en-us/article/taking-inventory--compass">https://www.minecraft.net/en-us/article/taking-inventory--compass</a></p>
+</details>
+<details><summary class="ok">consejos · turno 3 · Cumple · ¿Y para explorar el Nether?</summary><pre>Para esa expedición necesito una guía específica de la dimensión o zona. No aplicaré el equipo básico del Overworld como si bastara para todos sus peligros. ¿Qué objetivo tienes y qué versión usas?</pre><p>Estado: aclaracion. Tiempo del motor: 0.001 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;sin_conocimiento&#x27;, &#x27;aclaracion&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">memoria · turno 1 · Cumple · Aprende que mi base está en X=320 Y=70 Z=-90</summary><pre>Lo recordaré como un dato que me enseñaste sobre Minecraft. Podré usarlo en próximas conversaciones de este espacio.</pre><p>Estado: enseñanza. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;enseñanza&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">memoria · turno 2 · Cumple · ¿Dónde está mi base?</summary><pre>Recuerdo este dato que me enseñaste:
+
+mi base está en X=320 Y=70 Z=-90</pre><p>Estado: memoria_personal. Tiempo del motor: 0.002 s. Identificador: memoria-1.</p><p>Criterios de contenido: [&#x27;320&#x27;, &#x27;-90&#x27;]. Estados admitidos: []. Fallos: [].</p>
+</details>
+<details><summary class="ok">memoria · turno 3 · Cumple · ¿Cómo se fabrica un cofre?</summary><pre>Para fabricar cofre necesitas 8 tablones.
+
+Colocación: TTT / T—T / TTT (T = tablón).</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: receta-chest.</p><p>Criterios de contenido: [&#x27;8 tablones&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Chest#Crafting">https://minecraft.wiki/w/Chest#Crafting</a></p>
+</details>
+<details><summary class="ok">memoria · turno 4 · Cumple · Recuérdame las coordenadas de mi base</summary><pre>Recuerdo este dato que me enseñaste:
+
+mi base está en X=320 Y=70 Z=-90</pre><p>Estado: memoria_personal. Tiempo del motor: 0.001 s. Identificador: memoria-1.</p><p>Criterios de contenido: [&#x27;320&#x27;, &#x27;-90&#x27;]. Estados admitidos: []. Fallos: [].</p>
+</details>
+<h2>reserva_2026-12-03</h2><p>10/12 coincidencias automáticas. Modo: corpus sin generación.</p>
+<details><summary class="ok">pregunta-01 · turno 1 · Cumple · ¿Me dices cómo construir una azada de oro?</summary><pre>Para fabricar azada de oro necesitas 2 lingotes de oro y 2 palos.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+M | M | —
+— | P | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.019 s. Identificador: receta-hoe-gold.</p><p>Criterios de contenido: [&#x27;2 lingotes de oro&#x27;, &#x27;2 palos&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Hoe#Crafting">https://minecraft.wiki/w/Hoe#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-02 · turno 1 · Cumple · ¿De qué se fabrica un escudo?</summary><pre>Para fabricar escudo necesitas 6 tablones y 1 lingote de hierro.
+
+Colocación: THT / TTT / —T— (T = tablón, H = hierro).</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.002 s. Identificador: receta-shield.</p><p>Criterios de contenido: [&#x27;6 tablones&#x27;, &#x27;1 lingote de hierro&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Shield#Crafting">https://minecraft.wiki/w/Shield#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-03 · turno 1 · Cumple · ¿Cómo hago tijeras?</summary><pre>Una receta de tijeras en Java 1.21.1 produce 1 unidad(es).
+
+Ingredientes:
+- 2 × lingote de hierro
+
+Cuadrícula (— = vacío):
+— | lingote de hierro
+lingote de hierro | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.276 s. Identificador: catalogo-receta-shears.</p><p>Criterios de contenido: [&#x27;2&#x27;, &#x27;hierro&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-04 · turno 1 · Cumple · ¿Con qué se craftea una puerta de hierro?</summary><pre>Una receta de puerta de hierro en Java 1.21.1 produce 3 unidad(es).
+
+Ingredientes:
+- 6 × lingote de hierro
+
+Cuadrícula (— = vacío):
+lingote de hierro | lingote de hierro
+lingote de hierro | lingote de hierro
+lingote de hierro | lingote de hierro</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.229 s. Identificador: catalogo-receta-iron_door.</p><p>Criterios de contenido: [&#x27;6&#x27;, &#x27;hierro&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-05 · turno 1 · Cumple · ¿Cuál es la saturación de una patata asada?</summary><pre>Papa — datos de Java 26.1:
+Restaura 1 puntos de hambre (0.5 iconos de comida).
+Saturación aportada: 0.6. No implica que sea seguro o recomendable en todas las situaciones.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.015 s. Identificador: ficha-foods-potato.</p><p>Criterios de contenido: [&#x27;6&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json</a></p>
+</details>
+<details><summary class="fallo">pregunta-06 · turno 1 · Revisar · ¿Cuánto alumbra una linterna del mar?</summary><pre>No encuentro una respuesta respaldada. ¿Te refieres a un objeto, criatura o mecánica de Minecraft? Dame su nombre o un poco más de contexto.</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.01 s. Identificador: .</p><p>Criterios de contenido: [&#x27;15&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: 15&#x27;, &#x27;Sin procedencia&#x27;].</p>
+</details>
+<details><summary class="ok">pregunta-07 · turno 1 · Cumple · ¿Qué nivel máximo tiene Irrompibilidad?</summary><pre>Irrompibilidad — datos de Java 26.1:
+Nivel máximo normal: 3.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-enchantments-unbreaking.</p><p>Criterios de contenido: [&#x27;3&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json</a></p>
+</details>
+<details><summary class="ok">pregunta-08 · turno 1 · Cumple · ¿Se pueden apilar 64 huevos?</summary><pre>Huevo — datos de Java 26.1:
+Se apila hasta 16 unidad(es).</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-items-egg.</p><p>Criterios de contenido: [&#x27;16&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json</a></p>
+</details>
+<details><summary class="fallo">pregunta-09 · turno 1 · Revisar · ¿Qué es un pistón pegajoso?</summary><pre>Una receta de pistón pegajoso en Java 1.21.1 produce 1 unidad(es).
+
+Ingredientes:
+- 1 × bola de slime
+- 1 × pistón
+
+Cuadrícula (— = vacío):
+bola de slime
+pistón</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.019 s. Identificador: catalogo-receta-sticky_piston.</p><p>Criterios de contenido: [&#x27;piston&#x27;, &#x27;bloque&#x27;]. Estados admitidos: []. Fallos: [&#x27;Falta: bloque&#x27;].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-10 · turno 1 · Cumple · ¿Cuántos biomas hay en Bedrock 1.21.1?</summary><pre>Ese bloque queda fuera de mi inventario actual: mi base cubre Minecraft Java sin mods. Puedes buscar información específica aquí.</pre><p>Estado: limite_edicion. Tiempo del motor: 0.001 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;limite_edicion&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-11 · turno 1 · Cumple · ¿En qué ciudad nació Mozart?</summary><pre>No encuentro una respuesta respaldada. ¿Te refieres a un objeto, criatura o mecánica de Minecraft? Dame su nombre o un poco más de contexto.</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.005 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;fuera_de_tema&#x27;, &#x27;sin_conocimiento&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-12 · turno 1 · Cumple · ¿Cómo fabrico una espada de cuarzo?</summary><pre>¿De qué material quieres fabricar espada? Puede ser de madera, piedra, hierro, oro o diamante; la netherita se obtiene mejorando equipo de diamante.</pre><p>Estado: aclaracion_receta. Tiempo del motor: 0.003 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;sin_conocimiento&#x27;, &#x27;aclaracion_receta&#x27;]. Fallos: [].</p>
+</details>
+<h2>reserva_corregida_2026-12-03</h2><p>12/12 coincidencias automáticas. Modo: corpus sin generación.</p>
+<details><summary class="ok">pregunta-01 · turno 1 · Cumple · ¿Me dices cómo construir una azada de oro?</summary><pre>Para fabricar azada de oro necesitas 2 lingotes de oro y 2 palos.
+
+Colócalos en una mesa de trabajo (M = material, P = palo, — = vacío):
+M | M | —
+— | P | —
+— | P | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.009 s. Identificador: receta-hoe-gold.</p><p>Criterios de contenido: [&#x27;2 lingotes de oro&#x27;, &#x27;2 palos&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Hoe#Crafting">https://minecraft.wiki/w/Hoe#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-02 · turno 1 · Cumple · ¿De qué se fabrica un escudo?</summary><pre>Para fabricar escudo necesitas 6 tablones y 1 lingote de hierro.
+
+Colocación: THT / TTT / —T— (T = tablón, H = hierro).</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.001 s. Identificador: receta-shield.</p><p>Criterios de contenido: [&#x27;6 tablones&#x27;, &#x27;1 lingote de hierro&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://minecraft.wiki/w/Shield#Crafting">https://minecraft.wiki/w/Shield#Crafting</a></p>
+</details>
+<details><summary class="ok">pregunta-03 · turno 1 · Cumple · ¿Cómo hago tijeras?</summary><pre>Una receta de tijeras en Java 1.21.1 produce 1 unidad(es).
+
+Ingredientes:
+- 2 × lingote de hierro
+
+Cuadrícula (— = vacío):
+— | lingote de hierro
+lingote de hierro | —</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.153 s. Identificador: catalogo-receta-shears.</p><p>Criterios de contenido: [&#x27;2&#x27;, &#x27;hierro&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-04 · turno 1 · Cumple · ¿Con qué se craftea una puerta de hierro?</summary><pre>Una receta de puerta de hierro en Java 1.21.1 produce 3 unidad(es).
+
+Ingredientes:
+- 6 × lingote de hierro
+
+Cuadrícula (— = vacío):
+lingote de hierro | lingote de hierro
+lingote de hierro | lingote de hierro
+lingote de hierro | lingote de hierro</pre><p>Estado: sintesis_basica_documentada. Tiempo del motor: 0.158 s. Identificador: catalogo-receta-iron_door.</p><p>Criterios de contenido: [&#x27;6&#x27;, &#x27;hierro&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json</a></p>
+</details>
+<details><summary class="ok">pregunta-05 · turno 1 · Cumple · ¿Cuál es la saturación de una patata asada?</summary><pre>Papa horneada — datos de Java 26.1:
+Restaura 5 puntos de hambre (2.5 iconos de comida).
+Saturación aportada: 6. No implica que sea seguro o recomendable en todas las situaciones.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.009 s. Identificador: ficha-foods-baked_potato.</p><p>Criterios de contenido: [&#x27;6&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json</a></p>
+</details>
+<details><summary class="ok">pregunta-06 · turno 1 · Cumple · ¿Cuánto alumbra una linterna del mar?</summary><pre>Linterna marina — datos de Java 26.1:
+Dureza: 0.3.
+Resistencia a explosiones: 0.3.
+Emite luz de nivel 15.
+El catálogo registra como posibles objetos soltados: Cristales de prismarina. Las condiciones de herramientas, encantamientos y botín no están completas en esta ficha.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-blocks-sea_lantern.</p><p>Criterios de contenido: [&#x27;15&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/blocks.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/blocks.json</a></p>
+</details>
+<details><summary class="ok">pregunta-07 · turno 1 · Cumple · ¿Qué nivel máximo tiene Irrompibilidad?</summary><pre>Irrompibilidad — datos de Java 26.1:
+Nivel máximo normal: 3.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-enchantments-unbreaking.</p><p>Criterios de contenido: [&#x27;3&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json</a></p>
+</details>
+<details><summary class="ok">pregunta-08 · turno 1 · Cumple · ¿Se pueden apilar 64 huevos?</summary><pre>Huevo — datos de Java 26.1:
+Se apila hasta 16 unidad(es).</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.001 s. Identificador: ficha-items-egg.</p><p>Criterios de contenido: [&#x27;16&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json">https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json</a></p>
+</details>
+<details><summary class="ok">pregunta-09 · turno 1 · Cumple · ¿Qué es un pistón pegajoso?</summary><pre>Un pistón (piston en inglés) es un bloque capaz de empujar bloques, jugadores y criaturas cuando se le da un pulso de redstone. Un pistón pegajoso (sticky piston en inglés) tiene la misma función que un pistón pero también puede tirar del bloque de su cara hacia atrás cuando se retrae, a diferencia del pistón normal, que deja el bloque empujado en su lugar. Cuando se extienden, los pistones pegajosos son exactamente igual a los pistones normales, empujando hasta 12 bloques. Cuando se contraen, los pistones van a tirar del bloque que tengan inmediatamente delante. Los pistones pegajosos no pueden tirar de los siguientes bloques: obsidiana, la piedra base, los pistones expandidos o, en la Java Edition, los bloques con cosas dentro como los cofres, dispensadores o tolvas. En cambio, si podrán ser movidos en la Bedrock Edition. Es posible que un bloque &quot;agarrado&quot; por un pistón pegajoso sea empujado por otro pistón (sea o no pegajoso), y los pistones pegajosos no mantendrán a bloques como la arena o la grava en contra de la gravedad; lo pegajoso del Pistón pegajoso sólo funciona durante el proceso de retracción del pistón.</pre><p>Estado: dato_enciclopedia. Tiempo del motor: 0.008 s. Identificador: wiki-es-5955-1.</p><p>Criterios de contenido: [&#x27;piston&#x27;, &#x27;bloque&#x27;]. Estados admitidos: []. Fallos: [].</p>
+<p><a href="https://es.minecraft.wiki/w/Pist%C3%B3n?oldid=305575">https://es.minecraft.wiki/w/Pist%C3%B3n?oldid=305575</a></p>
+</details>
+<details><summary class="ok">pregunta-10 · turno 1 · Cumple · ¿Cuántos biomas hay en Bedrock 1.21.1?</summary><pre>Ese bloque queda fuera de mi inventario actual: mi base cubre Minecraft Java sin mods. Puedes buscar información específica aquí.</pre><p>Estado: limite_edicion. Tiempo del motor: 0.0 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;limite_edicion&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-11 · turno 1 · Cumple · ¿En qué ciudad nació Mozart?</summary><pre>No encuentro una respuesta respaldada. ¿Te refieres a un objeto, criatura o mecánica de Minecraft? Dame su nombre o un poco más de contexto.</pre><p>Estado: sin_conocimiento. Tiempo del motor: 0.003 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;fuera_de_tema&#x27;, &#x27;sin_conocimiento&#x27;]. Fallos: [].</p>
+</details>
+<details><summary class="ok">pregunta-12 · turno 1 · Cumple · ¿Cómo fabrico una espada de cuarzo?</summary><pre>¿De qué material quieres fabricar espada? Puede ser de madera, piedra, hierro, oro o diamante; la netherita se obtiene mejorando equipo de diamante.</pre><p>Estado: aclaracion_receta. Tiempo del motor: 0.002 s. Identificador: .</p><p>Criterios de contenido: []. Estados admitidos: [&#x27;sin_conocimiento&#x27;, &#x27;aclaracion_receta&#x27;]. Fallos: [].</p>
+</details>
+<h2>ollama_real_2026-12-03</h2><p>Modelo: qwen3:4b-instruct. La prueba original coincidió con comprobaciones automatizadas en el equipo; los tiempos no son un benchmark aislado. Las repeticiones restauran el primer turno real. La primera corrección de referencias todavía falló. La solución final usa el corpus directamente para continuaciones breves respaldadas; no se presenta como una generación exitosa de Ollama.</p>
+<details open><summary>¿Cómo detecta a los jugadores el Warden? · 98.427 s</summary><pre>El Warden es ciego y detecta a los jugadores mediante vibraciones, olfato y contacto. No se vuelve invisible al estar en la oscuridad.</pre><p>Estado: respuesta_generada. Llamadas a Ollama registradas: ver prueba original. Fuentes: [&#x27;https://www.minecraft.net/fr-fr/article/warden&#x27;, &#x27;https://www.minecraft.net/nb-no/article/around-block--deep-dark&#x27;, &#x27;https://es.minecraft.wiki/w/Chillador_de_sculk?oldid=304205&#x27;, &#x27;https://es.minecraft.wiki/w/Warden?oldid=300578&#x27;].</p></details>
+<details open><summary>¿Y si me quedo a oscuras? · 23.289 s</summary><pre>Reconozco la consulta, pero no tengo información suficiente en mis referencias para responderla con seguridad. ¿Puedes precisar el objeto, la situación y la versión?</pre><p>Estado: sin_conocimiento. Llamadas a Ollama registradas: ver prueba original. Fuentes: [].</p></details>
+<h2>ollama_seguimiento_corregido_2026-12-03</h2><p>Modelo: qwen3:4b-instruct. La prueba original coincidió con comprobaciones automatizadas en el equipo; los tiempos no son un benchmark aislado. Las repeticiones restauran el primer turno real. La primera corrección de referencias todavía falló. La solución final usa el corpus directamente para continuaciones breves respaldadas; no se presenta como una generación exitosa de Ollama.</p>
+<details open><summary>¿Y si me quedo a oscuras? · 86.843 s</summary><pre>Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?</pre><p>Estado: sin_conocimiento. Llamadas a Ollama registradas: ver prueba original. Fuentes: [].</p></details>
+<h2>seguimiento_hibrido_final_2026-12-03</h2><p>Modelo: qwen3:4b-instruct. La prueba original coincidió con comprobaciones automatizadas en el equipo; los tiempos no son un benchmark aislado. Las repeticiones restauran el primer turno real. La primera corrección de referencias todavía falló. La solución final usa el corpus directamente para continuaciones breves respaldadas; no se presenta como una generación exitosa de Ollama.</p>
+<details open><summary>¿Y si me quedo a oscuras? · 0.03 s</summary><pre>Reduce el ruido y muévete con sigilo para producir menos vibraciones. Mantén distancia: el Warden también usa el olfato y el contacto. Puedes distraerlo lanzando una bola de nieve lejos de ti y aprovechar para escapar. Quedarte en la oscuridad no te vuelve invisible para él: es ciego.</pre><p>Estado: dato_enciclopedia. Llamadas a Ollama registradas: 0. Fuentes: [&#x27;https://www.minecraft.net/fr-fr/article/warden&#x27;].</p></details>
+<h2>Repetir</h2><pre>python evaluar_conversaciones.py
+python evaluar_reserva.py
+python -m unittest discover -q</pre><p>Los JSON junto a este informe conservan los resultados completos. La prueba de Ollama requiere su servicio y el modelo descargado; las demás pruebas usan el corpus local.</p></html>

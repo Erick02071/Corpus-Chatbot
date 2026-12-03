@@ -1,0 +1,301 @@
+{
+  "etiqueta": "reserva_2026-12-03",
+  "modo": "corpus sin generación",
+  "limitacion": "Criterios funcionales redactados por el desarrollador; no equivalen a una auditoría independiente ni certifican verdad de todo el corpus. Tras corregir con estos casos, pasan a ser regresión.",
+  "preguntas_individuales": 12,
+  "dialogos": 0,
+  "turnos_evaluados": 12,
+  "cumplen": 10,
+  "resultados": [
+    {
+      "grupo": "pregunta-01",
+      "turno": 1,
+      "pregunta": "¿Me dices cómo construir una azada de oro?",
+      "categoria": "recetas",
+      "contiene": [
+        "2 lingotes de oro",
+        "2 palos"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para fabricar azada de oro necesitas 2 lingotes de oro y 2 palos.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\nM | M | —\n— | P | —\n— | P | —",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-hoe-gold",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.019,
+      "fuentes": [
+        "https://minecraft.wiki/w/Hoe#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-02",
+      "turno": 1,
+      "pregunta": "¿De qué se fabrica un escudo?",
+      "categoria": "recetas",
+      "contiene": [
+        "6 tablones",
+        "1 lingote de hierro"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para fabricar escudo necesitas 6 tablones y 1 lingote de hierro.\n\nColocación: THT / TTT / —T— (T = tablón, H = hierro).",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-shield",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.002,
+      "fuentes": [
+        "https://minecraft.wiki/w/Shield#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-03",
+      "turno": 1,
+      "pregunta": "¿Cómo hago tijeras?",
+      "categoria": "recetas",
+      "contiene": [
+        "2",
+        "hierro"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Una receta de tijeras en Java 1.21.1 produce 1 unidad(es).\n\nIngredientes:\n- 2 × lingote de hierro\n\nCuadrícula (— = vacío):\n— | lingote de hierro\nlingote de hierro | —",
+      "estado": "sintesis_basica_documentada",
+      "id": "catalogo-receta-shears",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.276,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-04",
+      "turno": 1,
+      "pregunta": "¿Con qué se craftea una puerta de hierro?",
+      "categoria": "recetas",
+      "contiene": [
+        "6",
+        "hierro"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Una receta de puerta de hierro en Java 1.21.1 produce 3 unidad(es).\n\nIngredientes:\n- 6 × lingote de hierro\n\nCuadrícula (— = vacío):\nlingote de hierro | lingote de hierro\nlingote de hierro | lingote de hierro\nlingote de hierro | lingote de hierro",
+      "estado": "sintesis_basica_documentada",
+      "id": "catalogo-receta-iron_door",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.229,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-05",
+      "turno": 1,
+      "pregunta": "¿Cuál es la saturación de una patata asada?",
+      "categoria": "propiedades",
+      "contiene": [
+        "6"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Papa — datos de Java 26.1:\nRestaura 1 puntos de hambre (0.5 iconos de comida).\nSaturación aportada: 0.6. No implica que sea seguro o recomendable en todas las situaciones.",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-foods-potato",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.015,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-06",
+      "turno": 1,
+      "pregunta": "¿Cuánto alumbra una linterna del mar?",
+      "categoria": "propiedades",
+      "contiene": [
+        "15"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "No encuentro una respuesta respaldada. ¿Te refieres a un objeto, criatura o mecánica de Minecraft? Dame su nombre o un poco más de contexto.",
+      "estado": "sin_conocimiento",
+      "id": "",
+      "origen": "",
+      "segundos": 0.01,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [
+        "Falta: 15",
+        "Sin procedencia"
+      ],
+      "cumple": false
+    },
+    {
+      "grupo": "pregunta-07",
+      "turno": 1,
+      "pregunta": "¿Qué nivel máximo tiene Irrompibilidad?",
+      "categoria": "propiedades",
+      "contiene": [
+        "3"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Irrompibilidad — datos de Java 26.1:\nNivel máximo normal: 3.",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-enchantments-unbreaking",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-08",
+      "turno": 1,
+      "pregunta": "¿Se pueden apilar 64 huevos?",
+      "categoria": "propiedades",
+      "contiene": [
+        "16"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Huevo — datos de Java 26.1:\nSe apila hasta 16 unidad(es).",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-items-egg",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-09",
+      "turno": 1,
+      "pregunta": "¿Qué es un pistón pegajoso?",
+      "categoria": "definiciones",
+      "contiene": [
+        "piston",
+        "bloque"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Una receta de pistón pegajoso en Java 1.21.1 produce 1 unidad(es).\n\nIngredientes:\n- 1 × bola de slime\n- 1 × pistón\n\nCuadrícula (— = vacío):\nbola de slime\npistón",
+      "estado": "sintesis_basica_documentada",
+      "id": "catalogo-receta-sticky_piston",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.019,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json"
+      ],
+      "fallos": [
+        "Falta: bloque"
+      ],
+      "cumple": false
+    },
+    {
+      "grupo": "pregunta-10",
+      "turno": 1,
+      "pregunta": "¿Cuántos biomas hay en Bedrock 1.21.1?",
+      "categoria": "versiones",
+      "contiene": [],
+      "estados": [
+        "limite_edicion"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Ese bloque queda fuera de mi inventario actual: mi base cubre Minecraft Java sin mods. Puedes buscar información específica aquí.",
+      "estado": "limite_edicion",
+      "id": "",
+      "origen": "",
+      "segundos": 0.001,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-11",
+      "turno": 1,
+      "pregunta": "¿En qué ciudad nació Mozart?",
+      "categoria": "alcance",
+      "contiene": [],
+      "estados": [
+        "fuera_de_tema",
+        "sin_conocimiento"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "No encuentro una respuesta respaldada. ¿Te refieres a un objeto, criatura o mecánica de Minecraft? Dame su nombre o un poco más de contexto.",
+      "estado": "sin_conocimiento",
+      "id": "",
+      "origen": "",
+      "segundos": 0.005,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-12",
+      "turno": 1,
+      "pregunta": "¿Cómo fabrico una espada de cuarzo?",
+      "categoria": "seguridad",
+      "contiene": [],
+      "estados": [
+        "sin_conocimiento",
+        "aclaracion_receta"
+      ],
+      "prohibido": [
+        "para fabricar espada de cuarzo necesitas"
+      ],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "¿De qué material quieres fabricar espada? Puede ser de madera, piedra, hierro, oro o diamante; la netherita se obtiene mejorando equipo de diamante.",
+      "estado": "aclaracion_receta",
+      "id": "",
+      "origen": "",
+      "segundos": 0.003,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    }
+  ]
+}

@@ -290,3 +290,27 @@ manualmente. Las respuestas muestran revisión, fuente y límites de versión.
 Las recetas, el corpus de foros, las imágenes y el historial siguen utilizándose.
 
 Procedencia, licencias y reconstrucción: [fuentes_ampliadas/CREDITOS.md](fuentes_ampliadas/CREDITOS.md).
+
+## Evaluación funcional del 3 de diciembre de 2026
+
+Se revisaron 50 preguntas nuevas y seis conversaciones de seguimiento (20 turnos),
+además de doce preguntas de reserva. Los casos utilizados para corregir el motor
+se conservan como regresión; sus resultados no equivalen a precisión independiente
+ni certifican conocer todo Minecraft. Los resultados originales, las correcciones
+y la comprobación real de Ollama se conservan en `evaluaciones/`.
+
+```powershell
+python evaluar_conversaciones.py
+python evaluar_reserva.py
+python informe_evaluacion.py
+```
+
+Se mejoraron plurales, variantes regionales, cambios de material y versión, memoria
+personal, propiedades, selección de fuentes y separación entre definiciones y
+recetas. Bedrock y mods se tratan como límites de la documentación disponible, no
+como temas ajenos al juego. Se añadieron cuatro síntesis documentadas (6124 registros
+locales en total); no se realizó un nuevo raspado masivo en esta revisión.
+
+El informe distingue respuestas directas, aclaraciones, abstenciones y generación.
+El modelo local sigue pudiendo tardar y equivocarse; no se declara una precisión
+global a partir de coincidencias de palabras o de estos casos de desarrollo.

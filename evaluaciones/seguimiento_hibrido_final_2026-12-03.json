@@ -1,0 +1,22 @@
+{
+  "modelo": "qwen3:4b-instruct",
+  "preparacion": "Primer turno real restaurado en SQLite temporal. Se comprueba la ruta híbrida con Ollama disponible; el seguimiento puede resolverse directamente sin invocarlo.",
+  "pregunta": "¿Y si me quedo a oscuras?",
+  "segundos": 0.03,
+  "llamadas_ollama": 0,
+  "texto": "Reduce el ruido y muévete con sigilo para producir menos vibraciones. Mantén distancia: el Warden también usa el olfato y el contacto. Puedes distraerlo lanzando una bola de nieve lejos de ti y aprovechar para escapar. Quedarte en la oscuridad no te vuelve invisible para él: es ciego.",
+  "intencion": "sobrevivir_combates",
+  "similitud": 1.0,
+  "fuente": "https://www.minecraft.net/fr-fr/article/warden",
+  "estado": "dato_enciclopedia",
+  "opciones": [],
+  "id_respuesta": "mundo-warden-evitar",
+  "origen": "ampliacion_documentada",
+  "nota": "Estrategias descritas por Mojang en 2024. No garantizan evitar todos los ataques. Seguimiento resuelto directamente con una síntesis documentada del mismo tema.",
+  "fuentes": [
+    "https://www.minecraft.net/fr-fr/article/warden"
+  ],
+  "tema_predicho": "",
+  "enlace_recomendado": "",
+  "atribuciones": []
+}

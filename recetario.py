@@ -65,6 +65,7 @@ class Recetario:
         if not es_receta(texto) or re.search(r'\b(?:color|pint\w*|decor\w*)\b', limpio(texto)):
             return None
         consulta = limpio(texto)
+        consulta = re.sub(r'\ben (?:la|una) mesa (?:de trabajo|de crafteo|de fabricacion)\b', '', consulta)
         prefijo = re.search(r'\b(?:fabric\w*|crafte\w*|craft\w*|hacer|hago|receta(?: de)?)\b', consulta)
         if prefijo:
             consulta = consulta[prefijo.end():]

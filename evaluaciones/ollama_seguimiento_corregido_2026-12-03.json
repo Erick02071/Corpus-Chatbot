@@ -1,0 +1,19 @@
+{
+  "modelo": "qwen3:4b-instruct",
+  "preparacion": "Primer turno real de la prueba anterior restaurado en SQLite temporal; esta ejecución genera solo el seguimiento.",
+  "pregunta": "¿Y si me quedo a oscuras?",
+  "segundos": 86.843,
+  "texto": "Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?",
+  "intencion": "",
+  "similitud": 0.0,
+  "fuente": "",
+  "estado": "sin_conocimiento",
+  "opciones": [],
+  "id_respuesta": "",
+  "origen": "",
+  "nota": "Se conserva el corpus: el modelo clasificó incorrectamente un término del juego como ajeno.",
+  "fuentes": [],
+  "tema_predicho": "consulta_enciclopedia",
+  "enlace_recomendado": "https://minecraft.wiki/?search=%C2%BFY+si+me+quedo+a+oscuras%3F",
+  "atribuciones": []
+}

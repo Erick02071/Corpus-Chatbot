@@ -11,10 +11,10 @@ def recomendacion(texto):
     pide = re.search(r'\b(?:recom\w*|aconsej\w*|consejos?|suger\w*|mejor\w*|conviene|que (?:material(?:es)?|bloques?|llevo|llevar|necesito|uso)|por donde empiezo|como (?:empiezo|empezar|sobrevivir))\b', texto)
     if not pide:
         return None
-    if re.search(r'\b(?:constru\w*|casas?|refugios?|pared\w*|techos?|decor\w*)\b', texto):
+    if re.search(r'\b(?:constru\w*|casas?|casitas?|refugios?|pared\w*|techos?|decor\w*)\b', texto):
         estilo = re.search(r'\b(?:bonit\w*|estilos?|rustic\w*|modern\w*|medieval\w*|decor\w*|paleta\w*)\b', texto)
         return 'recomendacion-estilo' if estilo else 'recomendacion-construccion'
-    if re.search(r'\b(?:explor\w*|expedicion\w*|viaj\w*|aventur\w*)\b', texto):
+    if re.search(r'\b(?:explor\w*|expedicion\w*|excursion\w*|viaj\w*|aventur\w*)\b', texto):
         # No sustituir peticiones especializadas por un equipo genérico del Overworld.
         if re.search(r'\b(?:nether|end|cuevas?|warden|ocean\w*)\b', texto):
             return None

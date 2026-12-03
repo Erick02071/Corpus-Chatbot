@@ -31,9 +31,9 @@ CASOS = [
     ('aldeanos', [], 'aclaracion_general'),
     ('portal', [], 'aclaracion_general'),
     ('', [], 'aclaracion_general'),
-    ('Cómo hago un portal al cielo', [], 'fuera_de_tema'),
-    ('Necesito una granja de hierro en Bedrock', [], 'fuera_de_tema'),
-    ('Quiero mods para conseguir diamantes', [], 'fuera_de_tema'),
+    ('Cómo hago un portal al cielo', [], 'limite_edicion'),
+    ('Necesito una granja de hierro en Bedrock', [], 'limite_edicion'),
+    ('Quiero mods para conseguir diamantes', [], 'limite_edicion'),
     ('Cuál es la capital de Francia', [], 'rechazo'),
     ('Necesito diamantes para un anillo', [], 'fuera_de_tema'),
 ]

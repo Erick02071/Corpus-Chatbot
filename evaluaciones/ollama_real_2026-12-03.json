@@ -1,0 +1,59 @@
+{
+  "modelo": "qwen3:4b-instruct",
+  "resultados": [
+    {
+      "pregunta": "¿Cómo detecta a los jugadores el Warden?",
+      "segundos": 98.427,
+      "texto": "El Warden es ciego y detecta a los jugadores mediante vibraciones, olfato y contacto. No se vuelve invisible al estar en la oscuridad.",
+      "intencion": "",
+      "similitud": 0.0,
+      "fuente": "",
+      "estado": "respuesta_generada",
+      "opciones": [],
+      "id_respuesta": "",
+      "origen": "modelo_local",
+      "nota": "Respuesta redactada en tu equipo con referencias del corpus.",
+      "fuentes": [
+        "https://www.minecraft.net/fr-fr/article/warden",
+        "https://www.minecraft.net/nb-no/article/around-block--deep-dark",
+        "https://es.minecraft.wiki/w/Chillador_de_sculk?oldid=304205",
+        "https://es.minecraft.wiki/w/Warden?oldid=300578"
+      ],
+      "tema_predicho": "",
+      "enlace_recomendado": "",
+      "atribuciones": [
+        {
+          "autor": "Colaboradores de Minecraft Wiki en español",
+          "url_autor": "https://es.minecraft.wiki/w/Chillador_de_sculk?action=history",
+          "url": "https://es.minecraft.wiki/w/Chillador_de_sculk",
+          "licencia": "CC BY-NC-SA 3.0",
+          "sitio": "Minecraft Wiki"
+        },
+        {
+          "autor": "Colaboradores de Minecraft Wiki en español",
+          "url_autor": "https://es.minecraft.wiki/w/Warden?action=history",
+          "url": "https://es.minecraft.wiki/w/Warden",
+          "licencia": "CC BY-NC-SA 3.0",
+          "sitio": "Minecraft Wiki"
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Y si me quedo a oscuras?",
+      "segundos": 23.289,
+      "texto": "Reconozco la consulta, pero no tengo información suficiente en mis referencias para responderla con seguridad. ¿Puedes precisar el objeto, la situación y la versión?",
+      "intencion": "",
+      "similitud": 0.0,
+      "fuente": "",
+      "estado": "sin_conocimiento",
+      "opciones": [],
+      "id_respuesta": "",
+      "origen": "",
+      "nota": "La respuesta generada se descartó porque no aportó referencias válidas.",
+      "fuentes": [],
+      "tema_predicho": "",
+      "enlace_recomendado": "",
+      "atribuciones": []
+    }
+  ]
+}

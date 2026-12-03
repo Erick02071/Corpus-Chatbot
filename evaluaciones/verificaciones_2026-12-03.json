@@ -1,0 +1,36 @@
+{
+  "bateria_general": {
+    "comando": "python -m unittest discover -q",
+    "pruebas": 64,
+    "resultado": "OK",
+    "nota": "Ejecutada antes del último ajuste de resolución directa de seguimientos."
+  },
+  "repeticion_afectada": {
+    "comando": "python -m unittest test_ia_local test_juego test_enciclopedia test_evaluacion -q",
+    "pruebas": 22,
+    "resultado": "OK",
+    "nota": "Repetida después del ajuste final."
+  },
+  "persistencia_navegador": {
+    "comando": "node test_espacio.js",
+    "comprobaciones": 5,
+    "resultado": "OK"
+  },
+  "casos_principales": {
+    "turnos": 70,
+    "cumplen": 70
+  },
+  "reserva_tras_correcciones": {
+    "turnos": 12,
+    "cumplen": 12
+  },
+  "regresion_previa": {
+    "casos": 30,
+    "cumplen": 30
+  },
+  "limites": [
+    "Los casos usados para ajustar no son evaluación independiente.",
+    "La generación real de Ollama sigue siendo lenta y puede fallar.",
+    "La última comprobación del seguimiento usa corpus directo: cero llamadas al modelo."
+  ]
+}

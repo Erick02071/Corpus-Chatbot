@@ -1,0 +1,47 @@
+[
+  {
+    "id": "guia-dimensiones",
+    "consulta": "Diferencias entre Nether y End",
+    "claves": "nether end dimensiones diferencias comparar",
+    "respuesta": "El Nether y el End son dimensiones distintas. El Nether tiene terreno de netherrack, lava y sus propios biomas; se accede mediante un portal del Nether. El End tiene islas de piedra del End y el dragón del End; la entrada habitual es un portal del End en una fortaleza. No son dos capas debajo del Overworld.",
+    "fuentes": [
+      "https://minecraft.wiki/w/Nether",
+      "https://es.minecraft.wiki/w/El_End?oldid=306013"
+    ],
+    "version": "Síntesis de mecánicas documentadas de Minecraft Java; comprobar edición y versión. Las recomendaciones de minería se refieren a Java 1.18 en adelante.",
+    "intencion": "informacion_general"
+  },
+  {
+    "id": "guia-brujula",
+    "consulta": "A dónde apunta una brújula normal",
+    "claves": "brujula normal cama aparicion spawn orientacion",
+    "respuesta": "Una brújula normal apunta al punto de aparición del mundo en el Overworld, no a la cama donde dormiste ni necesariamente a tu base. Una brújula vinculada a una magnetita tiene otro destino. En el Nether y el End una brújula normal no sirve para orientarse hacia ese punto.",
+    "fuentes": [
+      "https://www.minecraft.net/en-us/article/taking-inventory--compass"
+    ],
+    "version": "Síntesis de mecánicas documentadas de Minecraft Java; comprobar edición y versión. Las recomendaciones de minería se refieren a Java 1.18 en adelante.",
+    "intencion": "informacion_general"
+  },
+  {
+    "id": "guia-altura-diamantes",
+    "consulta": "Altura para buscar diamantes desde Java 1.18",
+    "claves": "diamante altura capa nivel profundidad generacion",
+    "respuesta": "En Java desde 1.18, los diamantes aparecen en las profundidades y se hacen más frecuentes al bajar. Para buscar en túneles suelen elegirse niveles alrededor de Y=-58 o Y=-59, considerando la roca madre y la lava. No es una garantía de encontrar diamantes ni se aplica igual a versiones anteriores a 1.18.",
+    "fuentes": [
+      "https://minecraft.wiki/w/Diamond_Ore"
+    ],
+    "version": "Síntesis de mecánicas documentadas de Minecraft Java; comprobar edición y versión. Las recomendaciones de minería se refieren a Java 1.18 en adelante.",
+    "intencion": "informacion_general"
+  },
+  {
+    "id": "guia-tolva-redstone",
+    "consulta": "Cómo bloquea la redstone una tolva",
+    "claves": "tolva redstone bloqueo deja mover objetos señal energia",
+    "respuesta": "Una tolva que recibe una señal de redstone queda bloqueada para sus transferencias automáticas: deja de recoger o empujar objetos mediante su funcionamiento normal. Al retirar la señal vuelve a funcionar. Revisa si una palanca, antorcha u otro bloque energizado cercano la está alimentando.",
+    "fuentes": [
+      "https://es.minecraft.wiki/w/Tolva?oldid=303186"
+    ],
+    "version": "Síntesis de mecánicas documentadas de Minecraft Java; comprobar edición y versión. Las recomendaciones de minería se refieren a Java 1.18 en adelante.",
+    "intencion": "informacion_general"
+  }
+]

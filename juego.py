@@ -38,6 +38,8 @@ ALIAS = {
     'elytra': ['elitros', 'elytra', 'elitras'], 'lapis_lazuli': ['lapislazuli', 'lapis lazuli'],
     'emerald': ['esmeralda', 'esmeraldas'], 'quartz': ['cuarzo'],
     'coal': ['carbon'], 'charcoal': ['carbon vegetal'], 'redstone': ['redstone'],
+    'baked_potato': ['patata asada', 'papa asada', 'patata horneada', 'papa cocida'],
+    'sea_lantern': ['linterna del mar', 'linterna marina', 'lampara del mar'],
     'obsidian': ['obsidiana'], 'crying_obsidian': ['obsidiana llorosa'],
     'deepslate': ['pizarra profunda', 'deepslate'], 'tuff': ['toba', 'tuff'],
     'calcite': ['calcita'], 'basalt': ['basalto'], 'blackstone': ['piedra negra'],
@@ -129,6 +131,8 @@ class Vocabulario:
             for n in range(min(self.max_palabras, len(palabras) - i), 0, -1):
                 termino = ' '.join(palabras[i:i + n])
                 alternativas = [termino]
+                if n > 1 and palabras[i].endswith('s'):
+                    alternativas.append(' '.join([palabras[i][:-1], *palabras[i+1:i+n]]))
                 if n == 1 and termino.endswith('s'):
                     alternativas.extend([termino[:-1], termino[:-2] if termino.endswith('es') else termino])
                 ids = next((self.terminos[t] for t in alternativas if t in self.terminos), None)
@@ -138,7 +142,7 @@ class Vocabulario:
                     break
             else:
                 i += 1
-        return encontrados
+        return encontrados - {'wiki:Minecraft'}
 
 
 MATERIALES = {'wood': ('madera', 'tablones'), 'stone': ('piedra', 'adoquines'),
@@ -172,7 +176,11 @@ RECETAS_ADICIONALES = {
 
 def es_receta(texto):
     texto = limpio(texto)
-    if re.search(r'\b(?:crafte\w*|craft\w*|fabric\w*|recetas?|elabor\w*)\b', texto):
+    if re.match(r'^(?:que hace|para que sirve|que es|que son|como funciona)\b', texto):
+        return False
+    if re.search(r'\b(?:crafte\w*|craft\w*|fabric\w*|recetas?|ingredientes?|elabor\w*)\b', texto):
+        return True
+    if re.search(r'\b(?:crear|preparar|preparo|creo|mejorar|mejoro|paso|pasar)\b', texto) and not re.search(r'\b(?:pocion|cultivo|granja)\b', texto):
         return True
     if 'nether' in texto and re.search(r'\bmejor\w*\b', texto):
         return True
@@ -183,6 +191,7 @@ def es_receta(texto):
 
 def es_fragmento_material(texto):
     texto = limpio(texto)
+    texto = re.sub(r'^(?:(?:y|ahora|mejor)\s+)?(?:(?:un|una|uno)\s+)?', '', texto)
     if len(texto.split()) > 8 or texto.startswith(('de que', 'de donde')):
         return False
     formas = [limpio(x) for m in MATERIALES for x in ALIAS[m]]
@@ -210,6 +219,8 @@ def conocimientos():
             etiqueta, ingrediente = MATERIALES[material]
             cantidad = ''.join(patron).count('M')
             palos = ''.join(patron).count('P')
+            if cantidad == 1:
+                ingrediente = {'lingotes de hierro':'lingote de hierro', 'lingotes de oro':'lingote de oro', 'adoquines':'adoquín', 'diamantes':'diamante', 'tablones':'tablón'}.get(ingrediente, ingrediente)
             texto = f'Para fabricar {nombre} de {etiqueta} necesitas {cantidad} {ingrediente}'
             texto += f" y {palos} {'palo' if palos == 1 else 'palos'}." if palos else '.'
             texto += '\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\n'
@@ -245,6 +256,7 @@ def resolver_receta(texto, version='', vocabulario=None):
         return None
     if re.search(r'\b(?:color|rojo|azul|pint\w*|decor\w*)\b', limpio(texto)):
         return None
+    texto = re.sub(r'\ben (?:la|una) mesa (?:de trabajo|de crafteo|de fabricacion)\b', '', limpio(texto))
     objeto, material = objeto_material(texto)
     if not objeto:
         reconocidos = (vocabulario or Vocabulario()).reconocer(texto)

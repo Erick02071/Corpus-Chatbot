@@ -45,32 +45,48 @@ class Enciclopedia:
                 candidatos.append((cobertura, -len(registro['respuesta']), registro['id']))
         return max(candidatos)[2] if candidatos else None
 
-    def resolver(self, consulta, version, vocabulario):
+    def resolver(self, consulta, version, vocabulario, contexto=''):
         texto = texto_simple(consulta)
         if re.search(r'\bbiomas?\b', texto) and re.search(r'\b(?:cuantos?|cantidad|numero|total)\b', texto):
             # El resultado siempre especifica su versión: nunca se presenta como universal.
             elegida = version if version in {'1.21.1', '1.21.11', '26.1'} else '26.1'
             return 'biomas-cantidad-' + elegida
+        if contexto and re.match(r'^[¿? ]*(?:y|ahora|mejor)\s+(?:(?:el|la|un|una|los|las)\s+)?[\w ]+[? ]*$', texto) and not re.search(r'\b(?:que|como|donde|para|por)\b', texto):
+            texto = texto_simple(contexto)
         tipo = None
-        if re.search(r'\b(?:durabilidad|apila\w*|stack|cuantos usos|cuanto dura)\b', texto):
+        if re.search(r'\b(?:durabilidad|apila\w*|stack|pila|cuantos usos|cuanto dura)\b', texto):
             tipo = 'items'
         elif re.search(r'\b(?:saturacion|hambre|alimenta\w*|puntos de comida)\b', texto):
             tipo = 'foods'
-        elif re.search(r'\b(?:nivel maximo|maximo nivel|incompatib\w*)\b', texto):
+        elif re.search(r'\b(?:nivel maximo|maximo nivel|hasta que nivel|incompatib\w*)\b', texto):
             tipo = 'enchantments'
-        elif re.search(r'\b(?:dureza|resistencia a explosiones|nivel de luz|cuanta luz|que suelta)\b', texto):
+        elif re.search(r'\b(?:dureza|resistencia a explosiones|nivel de luz|cuanta luz|alumbra\w*|que suelta)\b', texto):
             tipo = 'blocks'
         elif re.search(r'\b(?:temperatura|precipitacion)\b', texto):
             tipo = 'biomes'
         elif re.search(r'\b(?:altura|anchura|ancho|tamano)\b', texto):
             tipo = 'entities'
         if tipo:
-            candidatos = ['ficha-' + tipo + '-' + i for i in vocabulario.reconocer(consulta)]
+            entidades = vocabulario.reconocer(consulta)
+            # "Luz" también nombra un bloque técnico; en una pregunta de iluminación
+            # es la propiedad y no desplaza al objeto explícito (antorcha, farol...).
+            if tipo == 'blocks' and not re.search(r'\bbloque de luz\b', texto_simple(consulta)):
+                entidades = entidades - {'light'}
+            candidatos = ['ficha-' + tipo + '-' + i for i in entidades]
             candidatos = [c for c in candidatos if c in self.ids]
+            candidatos = [c for c in candidatos if not (c.startswith('ficha-blocks-wall_') and c.replace('ficha-blocks-wall_', 'ficha-blocks-', 1) in candidatos)]
             if len(candidatos) == 1:
                 return candidatos[0]
         # Definiciones claras reciben la introducción del artículo, no una receta vecina.
+        texto = re.sub(r'\s+en minecraft\b', '', texto_simple(consulta))
         definicion = re.fullmatch(r'\s*[¿?¡!]*\s*(?:que es|que son|explicame|para que sirve)\s+(?:(?:el|la|los|las|un|una)\s+)?(.+?)[?.!]*\s*', texto)
         if definicion:
-            return self.introducciones.get(definicion[1].strip(' ?!.'))
+            termino = definicion[1].strip(' ?!.')
+            exacta = self.introducciones.get(termino)
+            if exacta:
+                return exacta
+            patron = r'\b(?:un|una|el|la)\s+' + re.escape(termino) + r'(?:\s*\([^)]*\))?\s+(?:es|tiene|sirve|permite)\b'
+            for registro, _ in self.fragmentos:
+                if registro['consulta'].endswith('— Introducción') and re.search(patron, texto_simple(registro['respuesta'])):
+                    return registro['id']
         return None

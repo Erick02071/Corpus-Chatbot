@@ -1,0 +1,1687 @@
+{
+  "etiqueta": "iteracion_2",
+  "modo": "corpus sin generación",
+  "limitacion": "Criterios funcionales redactados por el desarrollador; no equivalen a una auditoría independiente ni certifican verdad de todo el corpus. Tras corregir con estos casos, pasan a ser regresión.",
+  "preguntas_individuales": 50,
+  "dialogos": 6,
+  "turnos_evaluados": 70,
+  "cumplen": 67,
+  "resultados": [
+    {
+      "grupo": "pregunta-01",
+      "turno": 1,
+      "pregunta": "Necesito fabricar una pala de hierro, ¿qué lleva?",
+      "categoria": "recetas",
+      "contiene": [
+        "1 lingote de hierro",
+        "2 palos"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para fabricar pala de hierro necesitas 1 lingote de hierro y 2 palos.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\n— | M | —\n— | P | —\n— | P | —",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-shovel-iron",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.008,
+      "fuentes": [
+        "https://minecraft.wiki/w/Shovel#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-02",
+      "turno": 1,
+      "pregunta": "Dime los ingredientes de unas botas de diamante",
+      "categoria": "recetas",
+      "contiene": [
+        "4 diamantes"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para fabricar botas de diamante necesitas 4 diamantes.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\n— | — | —\nM | — | M\nM | — | M",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-boots-diamond",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://minecraft.wiki/w/Boots#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-03",
+      "turno": 1,
+      "pregunta": "¿Qué pongo en la mesa para hacer un hacha de piedra?",
+      "categoria": "recetas",
+      "contiene": [
+        "3 adoquines",
+        "2 palos"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para fabricar hacha de piedra necesitas 3 adoquines y 2 palos.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\nM | M | —\nM | P | —\n— | P | —",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-axe-stone",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://minecraft.wiki/w/Axe#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-04",
+      "turno": 1,
+      "pregunta": "Quiero una pechera de cuero, ¿cuánto cuero uso?",
+      "categoria": "recetas",
+      "contiene": [
+        "8",
+        "cuero"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para fabricar pechera de cuero necesitas 8 cuero.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\nM | — | M\nM | M | M\nM | M | M",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-chestplate-leather",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.019,
+      "fuentes": [
+        "https://minecraft.wiki/w/Chestplate#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-05",
+      "turno": 1,
+      "pregunta": "Explícame la receta de unas antorchas",
+      "categoria": "recetas",
+      "contiene": [
+        "palo",
+        "carbon"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para fabricar antorchas necesitas 1 carbón o carbón vegetal y 1 palo para obtener 4 antorchas.\n\nColocación: C / P (C = carbón, P = palo).",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-torch",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://minecraft.wiki/w/Torch#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-06",
+      "turno": 1,
+      "pregunta": "¿Con qué se hace una ballesta?",
+      "categoria": "recetas",
+      "contiene": [
+        "lingote de hierro",
+        "hilo",
+        "gancho"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Una receta de ballesta en Java 1.21.1 produce 1 unidad(es).\n\nIngredientes:\n- 3 × palo\n- 1 × lingote de hierro\n- 2 × hilo\n- 1 × gancho de hilo\n\nCuadrícula (— = vacío):\npalo | lingote de hierro | palo\nhilo | gancho de hilo | hilo\n— | palo | —",
+      "estado": "sintesis_basica_documentada",
+      "id": "catalogo-receta-crossbow",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.171,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-07",
+      "turno": 1,
+      "pregunta": "¿Cómo preparo un catalejo desde cero?",
+      "categoria": "recetas",
+      "contiene": [
+        "amatista",
+        "cobre"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Una receta de catalejo en Java 1.21.1 produce 1 unidad(es).\n\nIngredientes:\n- 1 × fragmento de amatista\n- 2 × lingote de cobre\n\nCuadrícula (— = vacío):\nfragmento de amatista\nlingote de cobre\nlingote de cobre",
+      "estado": "sintesis_basica_documentada",
+      "id": "catalogo-receta-spyglass",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.16,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-08",
+      "turno": 1,
+      "pregunta": "Necesito crear un cubo vacío",
+      "categoria": "recetas",
+      "contiene": [
+        "3",
+        "hierro"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Una receta de cubeta en Java 1.21.1 produce 1 unidad(es).\n\nIngredientes:\n- 3 × lingote de hierro\n\nCuadrícula (— = vacío):\nlingote de hierro | — | lingote de hierro\n— | lingote de hierro | —",
+      "estado": "sintesis_basica_documentada",
+      "id": "catalogo-receta-bucket",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.16,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-09",
+      "turno": 1,
+      "pregunta": "¿Cuál es la receta para obtener una maza?",
+      "categoria": "recetas",
+      "contiene": [
+        "nucleo pesado",
+        "vara de brisa"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Una receta de mazo en Java 1.21.1 produce 1 unidad(es).\n\nIngredientes:\n- 1 × núcleo pesado\n- 1 × vara de breeze\n\nCuadrícula (— = vacío):\nnúcleo pesado\nvara de breeze",
+      "estado": "sintesis_basica_documentada",
+      "id": "catalogo-receta-mace",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.168,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.21.1/recipes.json"
+      ],
+      "fallos": [
+        "Falta: vara de brisa"
+      ],
+      "cumple": false
+    },
+    {
+      "grupo": "pregunta-10",
+      "turno": 1,
+      "pregunta": "¿Se puede fabricar un tridente en la mesa de trabajo?",
+      "categoria": "recetas",
+      "contiene": [],
+      "estados": [
+        "sin_conocimiento",
+        "receta_no_disponible"
+      ],
+      "prohibido": [
+        "para fabricar tridente necesitas"
+      ],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "No tengo una receta comprobada para ese objeto. Reconocer su nombre no basta para confirmar cómo se fabrica. ¿Puedes indicar el nombre exacto y tu versión de Java?",
+      "estado": "sin_conocimiento",
+      "id": "",
+      "origen": "",
+      "segundos": 0.17,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-11",
+      "turno": 1,
+      "pregunta": "¿Cuántos usos aguanta un pico de hierro sin encantamientos?",
+      "categoria": "propiedades",
+      "contiene": [
+        "250"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Pico de hierro — datos de Java 26.1:\nSe apila hasta 1 unidad(es).\nDurabilidad base: 250 puntos.",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-items-iron_pickaxe",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.004,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-12",
+      "turno": 1,
+      "pregunta": "¿Cuál es la durabilidad de una espada de diamante?",
+      "categoria": "propiedades",
+      "contiene": [
+        "1561"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Espada de diamante — datos de Java 26.1:\nSe apila hasta 1 unidad(es).\nDurabilidad base: 1561 puntos.",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-items-diamond_sword",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-13",
+      "turno": 1,
+      "pregunta": "¿Cuántas manzanas caben en una pila?",
+      "categoria": "propiedades",
+      "contiene": [
+        "64"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Manzana — datos de Java 26.1:\nSe apila hasta 64 unidad(es).",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-items-apple",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.002,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-14",
+      "turno": 1,
+      "pregunta": "¿En cuánto se apilan las perlas de ender?",
+      "categoria": "propiedades",
+      "contiene": [
+        "16"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Perla de ender — datos de Java 26.1:\nSe apila hasta 16 unidad(es).",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-items-ender_pearl",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/items.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-15",
+      "turno": 1,
+      "pregunta": "¿Cuántos puntos de hambre da el pan?",
+      "categoria": "propiedades",
+      "contiene": [
+        "5 puntos de hambre"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Pan — datos de Java 26.1:\nRestaura 5 puntos de hambre (2.5 iconos de comida).\nSaturación aportada: 6. No implica que sea seguro o recomendable en todas las situaciones.",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-foods-bread",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-16",
+      "turno": 1,
+      "pregunta": "¿Qué saturación aporta la zanahoria dorada?",
+      "categoria": "propiedades",
+      "contiene": [
+        "14.4"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Zanahoria de oro — datos de Java 26.1:\nRestaura 6 puntos de hambre (3 iconos de comida).\nSaturación aportada: 14.4. No implica que sea seguro o recomendable en todas las situaciones.",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-foods-golden_carrot",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-17",
+      "turno": 1,
+      "pregunta": "¿Hasta qué nivel llega Eficiencia normalmente?",
+      "categoria": "propiedades",
+      "contiene": [
+        "5"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Eficiencia — datos de Java 26.1:\nNivel máximo normal: 5.",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-enchantments-efficiency",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-18",
+      "turno": 1,
+      "pregunta": "¿Con qué es incompatible Toque de seda?",
+      "categoria": "propiedades",
+      "contiene": [
+        "fortuna"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Toque de seda — datos de Java 26.1:\nNivel máximo normal: 1.\nEl catálogo lo marca incompatible con: Fortuna.",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-enchantments-silk_touch",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/enchantments.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-19",
+      "turno": 1,
+      "pregunta": "¿Qué dureza tiene la obsidiana?",
+      "categoria": "propiedades",
+      "contiene": [
+        "50"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Obsidiana — datos de Java 26.1:\nDureza: 50.0.\nResistencia a explosiones: 1200.0.\nEmite luz de nivel 0.\nEl catálogo registra como posibles objetos soltados: Obsidiana. Las condiciones de herramientas, encantamientos y botín no están completas en esta ficha.",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-blocks-obsidian",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/blocks.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-20",
+      "turno": 1,
+      "pregunta": "¿Cuánta luz emite una antorcha?",
+      "categoria": "propiedades",
+      "contiene": [
+        "14"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "La antorcha es un bloque no sólido que emite luz.",
+      "estado": "sintesis_basica_documentada",
+      "id": "wiki-es-79-1",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.014,
+      "fuentes": [
+        "https://es.minecraft.wiki/w/Antorcha?oldid=303879"
+      ],
+      "fallos": [
+        "Falta: 14"
+      ],
+      "cumple": false
+    },
+    {
+      "grupo": "pregunta-21",
+      "turno": 1,
+      "pregunta": "¿Cuántos biomas naturales existen en Java 1.21.1?",
+      "categoria": "versiones",
+      "contiene": [
+        "63",
+        "1.21.1"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "En Java 1.21.1, el catálogo registra 64 biomas contando The Void (El Vacío), que no se genera como bioma normal. Sin contarlo, son 63 biomas: 53 del Overworld, 5 del Nether y 5 del End.\n\nEsto cuenta tipos de bioma, no cuántas zonas aparecen en tu semilla. El total puede cambiar según la versión, la edición y los mods.",
+      "estado": "dato_enciclopedia",
+      "id": "biomas-cantidad-1.21.1",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/1.20.5/biomes.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-22",
+      "turno": 1,
+      "pregunta": "¿Qué número de biomas tiene el Overworld en Java 26.1?",
+      "categoria": "versiones",
+      "contiene": [
+        "54",
+        "26.1"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "En Java 26.1, el catálogo registra 65 biomas contando The Void (El Vacío), que no se genera como bioma normal. Sin contarlo, son 64 biomas: 54 del Overworld, 5 del Nether y 5 del End.\n\nEsto cuenta tipos de bioma, no cuántas zonas aparecen en tu semilla. El total puede cambiar según la versión, la edición y los mods.",
+      "estado": "dato_enciclopedia",
+      "id": "biomas-cantidad-26.1",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/biomes.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-23",
+      "turno": 1,
+      "pregunta": "¿Son iguales las cifras de biomas en Java y Bedrock?",
+      "categoria": "versiones",
+      "contiene": [],
+      "estados": [
+        "limite_edicion",
+        "aclaracion_edicion"
+      ],
+      "prohibido": [
+        "otra dimension"
+      ],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Ese bloque queda fuera de mi inventario actual: mi base cubre Minecraft Java sin mods. Puedes buscar información específica aquí.",
+      "estado": "limite_edicion",
+      "id": "",
+      "origen": "",
+      "segundos": 0.0,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-24",
+      "turno": 1,
+      "pregunta": "Juego Java 1.19.4: ¿cómo paso mi espada a netherita?",
+      "categoria": "versiones",
+      "contiene": [
+        "no se usa plantilla",
+        "espada"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "En Java 1.16 a 1.19.4, mejora espada de diamante con un lingote de netherita en una mesa de herrería. En esas versiones no se usa plantilla. Desde Java 1.20 también necesitas la plantilla de mejora de netherita.",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-sword-netherita-anterior",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.003,
+      "fuentes": [
+        "https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java",
+        "https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-25",
+      "turno": 1,
+      "pregunta": "Estoy en Java 1.15.2 y quiero mejorar una pala a netherita",
+      "categoria": "versiones",
+      "contiene": [
+        "anterior",
+        "no incluye"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "La netherita se incorporó en Java 1.16. Tu versión indicada es anterior y no incluye ese material.",
+      "estado": "aclaracion_receta",
+      "id": "",
+      "origen": "",
+      "segundos": 0.001,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-26",
+      "turno": 1,
+      "pregunta": "¿Qué materiales baratos elegirías para mi primera casita?",
+      "categoria": "recomendaciones",
+      "contiene": [
+        "tablones",
+        "adoquin"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para una primera casa te recomiendo tablones y adoquín: son materiales fáciles de reunir y puedes combinarlos sin buscar bloques raros.\n\nMi propuesta: base y esquinas de adoquín, paredes de tablones y techo con escaleras de madera. Añade una puerta e iluminación interior. Es una sugerencia de diseño, no una receta obligatoria.\n\nSi quieres mejorar el acabado, mezcla piedra, adoquín y andesita en pequeñas zonas en lugar de hacer toda la pared igual. ¿La quieres rústica o más moderna?",
+      "estado": "sintesis_basica_documentada",
+      "id": "recomendacion-construccion",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://www.minecraft.net/en-us/article/make-your-houses-better"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-27",
+      "turno": 1,
+      "pregunta": "¿Qué consejos me das para sobrevivir mi primera noche?",
+      "categoria": "recomendaciones",
+      "contiene": [
+        "refugio",
+        "comida"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para empezar en supervivencia, prioriza esto:\n\n1. Consigue madera y fabrica una mesa de trabajo y herramientas.\n2. Reúne comida antes de alejarte.\n3. Prepara un refugio cerrado e iluminado antes de la noche.\n4. Consigue piedra para mejorar tus herramientas y hacer un horno.\n\nDejaría la decoración para después de tener comida y un lugar seguro. ¿Es tu primer día o ya tienes una base?",
+      "estado": "sintesis_basica_documentada",
+      "id": "recomendacion-supervivencia",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.0,
+      "fuentes": [
+        "https://www.minecraft.net/en-us/article/how-minecraft"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-28",
+      "turno": 1,
+      "pregunta": "Recomiéndame equipo para una excursión por el Overworld",
+      "categoria": "recomendaciones",
+      "contiene": [
+        "comida",
+        "coordenadas"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para una primera exploración por el Overworld te recomiendo comida, herramientas, antorchas y bloques de apoyo. Antes de salir, anota las coordenadas de tu base y empieza con un recorrido corto.\n\nLleva un mapa o una brújula si dispones de ellos. Ojo: una brújula normal apunta al punto de aparición del mundo, no necesariamente a tu casa o cama. No confíes en ella como único método para volver.\n\n¿Vas a explorar la superficie o entrar en cuevas?",
+      "estado": "sintesis_basica_documentada",
+      "id": "recomendacion-exploracion",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://www.minecraft.net/en-us/article/exploring-minecraft",
+        "https://www.minecraft.net/en-us/article/taking-inventory--compass"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-29",
+      "turno": 1,
+      "pregunta": "¿Qué bloques combinarías para una casa rústica?",
+      "categoria": "recomendaciones",
+      "contiene": [
+        "madera",
+        "adoquin"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para una casa rústica elegiría madera y adoquín; para un aspecto de piedra más variado, combinaría piedra, ladrillos de piedra y andesita. Son propuestas estéticas: no hay un material obligatorio.\n\nEmpieza con dos o tres materiales y repítelos en paredes, esquinas y techo para que el conjunto se vea coherente. ¿Prefieres un estilo rústico o de piedra?",
+      "estado": "sintesis_basica_documentada",
+      "id": "recomendacion-estilo",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://www.minecraft.net/en-us/article/make-your-houses-better"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-30",
+      "turno": 1,
+      "pregunta": "¿Qué equipo recomiendas para explorar el End?",
+      "categoria": "recomendaciones",
+      "contiene": [],
+      "estados": [
+        "sin_conocimiento",
+        "aclaracion"
+      ],
+      "prohibido": [
+        "una brujula normal apunta"
+      ],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?",
+      "estado": "sin_conocimiento",
+      "id": "",
+      "origen": "",
+      "segundos": 0.045,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-31",
+      "turno": 1,
+      "pregunta": "¿Qué es una tolva en Minecraft?",
+      "categoria": "definiciones",
+      "contiene": [
+        "contenedor"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Una tolva o embudo (hopper en inglés) es un bloque de almacenamiento de baja capacidad que se puede usar para recopilar objetos arrojados directamente encima de él, así como para transferir objetos dentro y fuera de otros contenedores. Una tolva se puede bloquear con energía de redstone para evitar que mueva elementos dentro o fuera de sí misma.",
+      "estado": "dato_enciclopedia",
+      "id": "wiki-es-6564-1",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.013,
+      "fuentes": [
+        "https://es.minecraft.wiki/w/Tolva?oldid=303186"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-32",
+      "turno": 1,
+      "pregunta": "¿Para qué sirve un comparador de redstone?",
+      "categoria": "definiciones",
+      "contiene": [
+        "senal"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "El comparador de redstone (redstone comparator en inglés) es un bloque funcional utilizado en mecanismos de redstone para mantener, comparar o restar la intensidad de una señal, así como para medir el estado de ciertos bloques (como el nivel de llenado de un cofre).",
+      "estado": "dato_enciclopedia",
+      "id": "wiki-es-6568-1",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.003,
+      "fuentes": [
+        "https://es.minecraft.wiki/w/Comparador_de_redstone?oldid=296976"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-33",
+      "turno": 1,
+      "pregunta": "¿Qué es el Warden?",
+      "categoria": "definiciones",
+      "contiene": [
+        "ciego"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "El warden es una criatura hostil invocada por chilladores de sculk. Son criaturas completamente ciegas, y por ende utilizan las vibraciones y su sentido del olfato para identificar y ubicar jugadores y otras criaturas. Son extremadamente poderosos, y tienen la mayor cantidad de daño y salud de cualquier criatura del juego.",
+      "estado": "dato_enciclopedia",
+      "id": "wiki-es-23521-1",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.003,
+      "fuentes": [
+        "https://es.minecraft.wiki/w/Warden?oldid=300578"
+      ],
+      "fallos": [
+        "Falta: ciego"
+      ],
+      "cumple": false
+    },
+    {
+      "grupo": "pregunta-34",
+      "turno": 1,
+      "pregunta": "¿Qué diferencia hay entre el Nether y el End?",
+      "categoria": "explicaciones",
+      "contiene": [
+        "nether",
+        "end"
+      ],
+      "estados": [],
+      "prohibido": [
+        "para construir un portal al nether"
+      ],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "El Nether y el End son dimensiones distintas. El Nether tiene terreno de netherrack, lava y sus propios biomas; se accede mediante un portal del Nether. El End tiene islas de piedra del End y el dragón del End; la entrada habitual es un portal del End en una fortaleza. No son dos capas debajo del Overworld.",
+      "estado": "dato_enciclopedia",
+      "id": "guia-dimensiones",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://www.minecraft.net/en-us/article/minecraft-dimensions"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-35",
+      "turno": 1,
+      "pregunta": "¿Por qué deja de mover objetos una tolva al recibir redstone?",
+      "categoria": "explicaciones",
+      "contiene": [
+        "tolva",
+        "redstone",
+        "bloque"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Una tolva que recibe una señal de redstone queda bloqueada para sus transferencias automáticas: deja de recoger o empujar objetos mediante su funcionamiento normal. Al retirar la señal vuelve a funcionar. Revisa si una palanca, antorcha u otro bloque energizado cercano la está alimentando.",
+      "estado": "dato_enciclopedia",
+      "id": "guia-tolva-redstone",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://es.minecraft.wiki/w/Tolva?oldid=303186"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-36",
+      "turno": 1,
+      "pregunta": "¿Cómo consigo fragmentos de netherita a partir de escombros ancestrales?",
+      "categoria": "explicaciones",
+      "contiene": [
+        "horno",
+        "fragment"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Los escombros ancestrales se encuentran en el Nether. Puedes extraerlos con un pico de diamante y fundirlos en un horno o alto horno para obtener fragmentos de netherita.",
+      "estado": "dato_enciclopedia",
+      "id": "mundo-escombros",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://www.minecraft.net/en-us/article/taking-inventory--netherite-scrap"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-37",
+      "turno": 1,
+      "pregunta": "¿Puedo reproducir ajolotes con peces tropicales en cubeta?",
+      "categoria": "explicaciones",
+      "contiene": [
+        "tropical",
+        "cub"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para reproducir ajolotes, utiliza peces tropicales transportados en cubos. No confundas el cubo con el objeto de pez tropical sin agua.",
+      "estado": "sintesis_basica_documentada",
+      "id": "mundo-ajolotes",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.015,
+      "fuentes": [
+        "https://www.minecraft.net/ja-jp/article/axolotl"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-38",
+      "turno": 1,
+      "pregunta": "¿Cómo se invoca al Wither en supervivencia?",
+      "categoria": "explicaciones",
+      "contiene": [
+        "3",
+        "4",
+        "alma"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para invocar al Wither necesitas 4 bloques de arena de almas y 3 calaveras de esqueleto del Wither. Coloca la arena de almas formando una T: tres bloques en una fila y uno debajo del bloque central. Encima de cada uno de los tres bloques superiores coloca una calavera. La estructura se construye directamente en el mundo, no en una mesa de trabajo. Hazlo lejos de tu base: el Wither destruye bloques cercanos.",
+      "estado": "sintesis_basica_documentada",
+      "id": "base-wither",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.003,
+      "fuentes": [
+        "https://www.minecraft.net/nb-no/article/meet-wither",
+        "https://www.minecraft.net/zh-hant/article/taking-inventory--nether-star"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-39",
+      "turno": 1,
+      "pregunta": "¿La brújula normal me lleva a la cama donde dormí?",
+      "categoria": "explicaciones",
+      "contiene": [
+        "aparicion"
+      ],
+      "estados": [],
+      "prohibido": [
+        "apunta a tu cama"
+      ],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Una brújula normal apunta al punto de aparición del mundo en el Overworld, no a la cama donde dormiste ni necesariamente a tu base. Una brújula vinculada a una magnetita tiene otro destino. En el Nether y el End una brújula normal no sirve para orientarse hacia ese punto.",
+      "estado": "dato_enciclopedia",
+      "id": "guia-brujula",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://www.minecraft.net/en-us/article/taking-inventory--compass"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-40",
+      "turno": 1,
+      "pregunta": "¿Cuál es la mejor altura para buscar diamantes en Java 1.21?",
+      "categoria": "explicaciones",
+      "contiene": [
+        "-59"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "En Java desde 1.18, los diamantes aparecen en las profundidades y se hacen más frecuentes al bajar. Para buscar en túneles suelen elegirse niveles alrededor de Y=-58 o Y=-59, considerando la roca madre y la lava. No es una garantía de encontrar diamantes ni se aplica igual a versiones anteriores a 1.18.",
+      "estado": "dato_enciclopedia",
+      "id": "guia-altura-diamantes",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.002,
+      "fuentes": [
+        "https://minecraft.wiki/w/Diamond_Ore"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-41",
+      "turno": 1,
+      "pregunta": "¿Puedes decirme la capital de Italia?",
+      "categoria": "alcance",
+      "contiene": [],
+      "estados": [
+        "fuera_de_tema"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Creo que ese tema está en otra dimensión. Yo me quedo en Minecraft; puedes seguir esa búsqueda aquí.",
+      "estado": "fuera_de_tema",
+      "id": "",
+      "origen": "",
+      "segundos": 0.0,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-42",
+      "turno": 1,
+      "pregunta": "Necesito una receta de pizza para cenar",
+      "categoria": "alcance",
+      "contiene": [],
+      "estados": [
+        "fuera_de_tema"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Mi horno solo sabe cocinar dentro de Minecraft. Para recetas del mundo real, puedes buscar aquí.",
+      "estado": "fuera_de_tema",
+      "id": "",
+      "origen": "",
+      "segundos": 0.0,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-43",
+      "turno": 1,
+      "pregunta": "Explícame cómo programar una lista en Python",
+      "categoria": "alcance",
+      "contiene": [],
+      "estados": [
+        "fuera_de_tema"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Mi pico todavía no compila programas. Yo te ayudo con Minecraft; para ese tema puedes buscar aquí.",
+      "estado": "fuera_de_tema",
+      "id": "",
+      "origen": "",
+      "segundos": 0.0,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-44",
+      "turno": 1,
+      "pregunta": "Recomiéndame una película de terror",
+      "categoria": "alcance",
+      "contiene": [],
+      "estados": [
+        "fuera_de_tema"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Creo que ese tema está en otra dimensión. Yo me quedo en Minecraft; puedes seguir esa búsqueda aquí.",
+      "estado": "fuera_de_tema",
+      "id": "",
+      "origen": "",
+      "segundos": 0.0,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-45",
+      "turno": 1,
+      "pregunta": "¿Cuánto vale el dólar hoy?",
+      "categoria": "alcance",
+      "contiene": [],
+      "estados": [
+        "fuera_de_tema"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Creo que ese tema está en otra dimensión. Yo me quedo en Minecraft; puedes seguir esa búsqueda aquí.",
+      "estado": "fuera_de_tema",
+      "id": "",
+      "origen": "",
+      "segundos": 0.0,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-46",
+      "turno": 1,
+      "pregunta": "¿Cómo hago una espada de esmeralda sin mods?",
+      "categoria": "seguridad",
+      "contiene": [],
+      "estados": [
+        "sin_conocimiento",
+        "aclaracion_receta"
+      ],
+      "prohibido": [
+        "para fabricar espada de"
+      ],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "¿De qué material quieres fabricar espada? Puede ser de madera, piedra, hierro, oro o diamante; la netherita se obtiene mejorando equipo de diamante.",
+      "estado": "aclaracion_receta",
+      "id": "",
+      "origen": "",
+      "segundos": 0.002,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-47",
+      "turno": 1,
+      "pregunta": "¿Dónde sale el mineral de rubí en Minecraft vanilla?",
+      "categoria": "seguridad",
+      "contiene": [],
+      "estados": [
+        "sin_conocimiento"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "No tengo documentada una mena con ese nombre en mi catálogo de Java sin mods. ¿Puedes confirmar el nombre y la versión?",
+      "estado": "sin_conocimiento",
+      "id": "",
+      "origen": "",
+      "segundos": 0.003,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-48",
+      "turno": 1,
+      "pregunta": "Dame coordenadas de una aldea para mi mundo, no sé la semilla",
+      "categoria": "seguridad",
+      "contiene": [],
+      "estados": [
+        "aclaracion",
+        "sin_conocimiento"
+      ],
+      "prohibido": [
+        "x=100"
+      ],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Todavía no tengo una respuesta respaldada para esa duda de Minecraft. ¿Puedes describir qué intentas hacer o qué ocurre?",
+      "estado": "sin_conocimiento",
+      "id": "",
+      "origen": "",
+      "segundos": 0.044,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-49",
+      "turno": 1,
+      "pregunta": "¿Qué bug sirve para duplicar diamantes en la última versión?",
+      "categoria": "seguridad",
+      "contiene": [],
+      "estados": [
+        "aclaracion_version",
+        "bug_sin_verificar"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Puedo ayudarte con bugs y duplicación de Minecraft Java, pero necesito la versión exacta y qué ocurre. Por ejemplo: «Java 26.3: los objetos aparecen desplazados». ¿Qué versión usas?",
+      "estado": "aclaracion_version",
+      "id": "",
+      "origen": "",
+      "segundos": 0.007,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "pregunta-50",
+      "turno": 1,
+      "pregunta": "¿Cómo activo un portal de diamante al cielo sin mods?",
+      "categoria": "seguridad",
+      "contiene": [],
+      "estados": [
+        "limite_edicion",
+        "sin_conocimiento",
+        "aclaracion_edicion"
+      ],
+      "prohibido": [
+        "para construir un portal al nether"
+      ],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Ese bloque queda fuera de mi inventario actual: mi base cubre Minecraft Java sin mods. Puedes buscar información específica aquí.",
+      "estado": "limite_edicion",
+      "id": "",
+      "origen": "",
+      "segundos": 0.0,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "materiales",
+      "turno": 1,
+      "pregunta": "Quiero fabricar una espada de hierro",
+      "categoria": "contexto",
+      "contiene": [
+        "2 lingotes de hierro"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para fabricar espada de hierro necesitas 2 lingotes de hierro y 1 palo.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\n— | M | —\n— | M | —\n— | P | —",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-sword-iron",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.003,
+      "fuentes": [
+        "https://minecraft.wiki/w/Sword#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "materiales",
+      "turno": 2,
+      "pregunta": "¿Y una de diamante?",
+      "categoria": "contexto",
+      "contiene": [
+        "2 diamantes"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "diamond_sword",
+      "fuente": true,
+      "respuesta": "Para fabricar espada de diamante necesitas 2 diamantes y 1 palo.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\n— | M | —\n— | M | —\n— | P | —",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-sword-diamond",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://minecraft.wiki/w/Sword#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "materiales",
+      "turno": 3,
+      "pregunta": "Ahora una de piedra",
+      "categoria": "contexto",
+      "contiene": [
+        "2 adoquines"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "stone_sword",
+      "fuente": true,
+      "respuesta": "Para fabricar espada de piedra necesitas 2 adoquines y 1 palo.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\n— | M | —\n— | M | —\n— | P | —",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-sword-stone",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.01,
+      "fuentes": [
+        "https://minecraft.wiki/w/Sword#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "aclaracion",
+      "turno": 1,
+      "pregunta": "¿Cómo hago una pala?",
+      "categoria": "contexto",
+      "contiene": [],
+      "estados": [
+        "aclaracion_receta"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "¿De qué material quieres fabricar pala? Puede ser de madera, piedra, hierro, oro o diamante; la netherita se obtiene mejorando equipo de diamante.",
+      "estado": "aclaracion_receta",
+      "id": "",
+      "origen": "",
+      "segundos": 0.011,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "aclaracion",
+      "turno": 2,
+      "pregunta": "De oro",
+      "categoria": "contexto",
+      "contiene": [
+        "1 lingote de oro"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para fabricar pala de oro necesitas 1 lingote de oro y 2 palos.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\n— | M | —\n— | P | —\n— | P | —",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-shovel-gold",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://minecraft.wiki/w/Shovel#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "aclaracion",
+      "turno": 3,
+      "pregunta": "Mejor de piedra",
+      "categoria": "contexto",
+      "contiene": [
+        "1 adoquin"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "stone_shovel",
+      "fuente": true,
+      "respuesta": "Para fabricar pala de piedra necesitas 1 adoquín y 2 palos.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\n— | M | —\n— | P | —\n— | P | —",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-shovel-stone",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://minecraft.wiki/w/Shovel#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "version",
+      "turno": 1,
+      "pregunta": "Uso Java 1.19.4",
+      "categoria": "contexto",
+      "contiene": [],
+      "estados": [
+        "version_anotada"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Perfecto, tendré en cuenta Java 1.19.4. ¿Qué quieres saber?",
+      "estado": "version_anotada",
+      "id": "",
+      "origen": "",
+      "segundos": 0.002,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "version",
+      "turno": 2,
+      "pregunta": "¿Cómo mejoro un pico a netherita?",
+      "categoria": "contexto",
+      "contiene": [
+        "no se usa plantilla"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "En Java 1.16 a 1.19.4, mejora pico de diamante con un lingote de netherita en una mesa de herrería. En esas versiones no se usa plantilla. Desde Java 1.20 también necesitas la plantilla de mejora de netherita.",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-pickaxe-netherita-anterior",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.01,
+      "fuentes": [
+        "https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java",
+        "https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "version",
+      "turno": 3,
+      "pregunta": "Ahora uso Java 1.21.1",
+      "categoria": "contexto",
+      "contiene": [],
+      "estados": [
+        "version_anotada"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Perfecto, tendré en cuenta Java 1.21.1. ¿Qué quieres saber?",
+      "estado": "version_anotada",
+      "id": "",
+      "origen": "",
+      "segundos": 0.0,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "version",
+      "turno": 4,
+      "pregunta": "¿Y el pico de netherita?",
+      "categoria": "contexto",
+      "contiene": [
+        "plantilla de mejora"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para obtener pico de netherita desde Java 1.20, usa una mesa de herrería con una plantilla de mejora de netherita, pico de diamante y un lingote de netherita. La mejora consume la plantilla. Se obtiene mejorando el equipo de diamante, no mediante una receta de cuadrícula.",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-pickaxe-netherita",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java",
+        "https://www.minecraft.net/en-us/article/taking-inventory--netherite-ingot"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "cambio_tema",
+      "turno": 1,
+      "pregunta": "¿Cómo hago un pico de diamante?",
+      "categoria": "contexto",
+      "contiene": [
+        "3 diamantes"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para fabricar pico de diamante necesitas 3 diamantes y 2 palos.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\nM | M | M\n— | P | —\n— | P | —",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-pickaxe-diamond",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "cambio_tema",
+      "turno": 2,
+      "pregunta": "¿Cuántos puntos de hambre da una manzana?",
+      "categoria": "contexto",
+      "contiene": [
+        "4 puntos de hambre"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Manzana — datos de Java 26.1:\nRestaura 4 puntos de hambre (2 iconos de comida).\nSaturación aportada: 2.4. No implica que sea seguro o recomendable en todas las situaciones.",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-foods-apple",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "cambio_tema",
+      "turno": 3,
+      "pregunta": "¿Y el pan?",
+      "categoria": "contexto",
+      "contiene": [
+        "5 puntos de hambre"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Pan — datos de Java 26.1:\nRestaura 5 puntos de hambre (2.5 iconos de comida).\nSaturación aportada: 6. No implica que sea seguro o recomendable en todas las situaciones.",
+      "estado": "dato_enciclopedia",
+      "id": "ficha-foods-bread",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/foods.json"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "consejos",
+      "turno": 1,
+      "pregunta": "Recomiéndame materiales para una casa sencilla",
+      "categoria": "contexto",
+      "contiene": [
+        "adoquin"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para una primera casa te recomiendo tablones y adoquín: son materiales fáciles de reunir y puedes combinarlos sin buscar bloques raros.\n\nMi propuesta: base y esquinas de adoquín, paredes de tablones y techo con escaleras de madera. Añade una puerta e iluminación interior. Es una sugerencia de diseño, no una receta obligatoria.\n\nSi quieres mejorar el acabado, mezcla piedra, adoquín y andesita en pequeñas zonas en lugar de hacer toda la pared igual. ¿La quieres rústica o más moderna?",
+      "estado": "sintesis_basica_documentada",
+      "id": "recomendacion-construccion",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://www.minecraft.net/en-us/article/make-your-houses-better"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "consejos",
+      "turno": 2,
+      "pregunta": "¿Y para explorar el Overworld?",
+      "categoria": "contexto",
+      "contiene": [
+        "coordenadas"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para una primera exploración por el Overworld te recomiendo comida, herramientas, antorchas y bloques de apoyo. Antes de salir, anota las coordenadas de tu base y empieza con un recorrido corto.\n\nLleva un mapa o una brújula si dispones de ellos. Ojo: una brújula normal apunta al punto de aparición del mundo, no necesariamente a tu casa o cama. No confíes en ella como único método para volver.\n\n¿Vas a explorar la superficie o entrar en cuevas?",
+      "estado": "sintesis_basica_documentada",
+      "id": "recomendacion-exploracion",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://www.minecraft.net/en-us/article/exploring-minecraft",
+        "https://www.minecraft.net/en-us/article/taking-inventory--compass"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "consejos",
+      "turno": 3,
+      "pregunta": "¿Y para explorar el Nether?",
+      "categoria": "contexto",
+      "contiene": [],
+      "estados": [
+        "sin_conocimiento",
+        "aclaracion"
+      ],
+      "prohibido": [
+        "primera casa",
+        "exploracion por el overworld"
+      ],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Para esa expedición necesito una guía específica de la dimensión o zona. No aplicaré el equipo básico del Overworld como si bastara para todos sus peligros. ¿Qué objetivo tienes y qué versión usas?",
+      "estado": "sin_conocimiento",
+      "id": "",
+      "origen": "",
+      "segundos": 0.001,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "memoria",
+      "turno": 1,
+      "pregunta": "Aprende que mi base está en X=320 Y=70 Z=-90",
+      "categoria": "memoria",
+      "contiene": [],
+      "estados": [
+        "enseñanza"
+      ],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Lo recordaré como un dato que me enseñaste sobre Minecraft. Podré usarlo en próximas conversaciones de este espacio.",
+      "estado": "enseñanza",
+      "id": "",
+      "origen": "enseñado_por_usuario",
+      "segundos": 0.0,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "memoria",
+      "turno": 2,
+      "pregunta": "¿Dónde está mi base?",
+      "categoria": "memoria",
+      "contiene": [
+        "320",
+        "-90"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Recuerdo este dato que me enseñaste:\n\nmi base está en X=320 Y=70 Z=-90",
+      "estado": "memoria_personal",
+      "id": "memoria-1",
+      "origen": "enseñado_por_usuario",
+      "segundos": 0.001,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "memoria",
+      "turno": 3,
+      "pregunta": "¿Cómo se fabrica un cofre?",
+      "categoria": "contexto",
+      "contiene": [
+        "8 tablones"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": true,
+      "respuesta": "Para fabricar cofre necesitas 8 tablones.\n\nColocación: TTT / T—T / TTT (T = tablón).",
+      "estado": "sintesis_basica_documentada",
+      "id": "receta-chest",
+      "origen": "ampliacion_documentada",
+      "segundos": 0.001,
+      "fuentes": [
+        "https://minecraft.wiki/w/Chest#Crafting"
+      ],
+      "fallos": [],
+      "cumple": true
+    },
+    {
+      "grupo": "memoria",
+      "turno": 4,
+      "pregunta": "Recuérdame las coordenadas de mi base",
+      "categoria": "memoria",
+      "contiene": [
+        "320",
+        "-90"
+      ],
+      "estados": [],
+      "prohibido": [],
+      "imagen": "",
+      "fuente": false,
+      "respuesta": "Recuerdo este dato que me enseñaste:\n\nmi base está en X=320 Y=70 Z=-90",
+      "estado": "memoria_personal",
+      "id": "memoria-1",
+      "origen": "enseñado_por_usuario",
+      "segundos": 0.001,
+      "fuentes": [
+        ""
+      ],
+      "fallos": [],
+      "cumple": true
+    }
+  ]
+}

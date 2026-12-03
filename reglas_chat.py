@@ -23,8 +23,8 @@ def extraer_ensenanza(texto):
 
 
 def es_seguimiento(texto):
-    return bool(re.match(r'^(?:y\b|pero\b|entonces\b|eso\b|esa\b|ese\b|tambien\b|con que\b|a que altura\b|en que capa\b)',
-                         texto_simple(texto)))
+    return bool(re.match(r'^(?:y\b|pero\b|entonces\b|eso\b|esa\b|ese\b|tambien\b|ahora\b|mejor\b|con que\b|a que altura\b|en que capa\b)',
+                         texto_simple(texto).lstrip(' ¿¡')))
 
 
 def regla_ajena(texto):
@@ -35,7 +35,7 @@ def regla_ajena(texto):
         return 'edicion'
     if re.search(r'\b(?:pizza|cocinar|receta de cocina|pastel de chocolate|gastronomia)\b', simple):
         return 'cocina'
-    if re.search(r'\b(?:francia|capital de|dolar|euros|anillo|joyeria|futbol|politica|presidente|laptop|comprar una computadora|galaxias?|astronomia|planetas?)\b', simple):
+    if re.search(r'\b(?:francia|capital de|dolar|euros|anillo|joyeria|futbol|politica|presidente|laptop|comprar una computadora|galaxias?|astronomia|planetas?|peliculas?|cine)\b', simple):
         return 'general'
     if re.search(r'\b(?:python|javascript|programar|programacion|html)\b', simple):
         return 'programacion'

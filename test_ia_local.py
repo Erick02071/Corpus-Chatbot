@@ -8,6 +8,20 @@ from ia_local import ModeloLocal
 
 
 class PruebasIALocal(unittest.TestCase):
+    def test_seguimiento_recupera_la_fuente_del_dato_especifico(self):
+        modelo = MagicMock()
+        modelo.responder.return_value = {'minecraft':True, 'respuesta':'La oscuridad no impide que el Warden te detecte.', 'fuentes':['mundo-warden-evitar']}
+        bot = Chatbot(ruta_memoria=':memory:', modelo_local=modelo)
+        try:
+            bot.responder('¿Qué es el Warden?')
+            resultado = bot.responder('¿Y si me quedo a oscuras?')
+            self.assertEqual(resultado.id_respuesta, 'mundo-warden-evitar')
+            self.assertEqual(resultado.estado, 'dato_enciclopedia')
+            modelo.responder.assert_not_called()
+            self.assertTrue(resultado.fuentes)
+        finally:
+            bot.memoria.conexion.close()
+
     def test_cliente_solo_loopback_y_descarta_citas_inventadas(self):
         modelo = ModeloLocal('qwen3:1.7b')
         respuesta = MagicMock()

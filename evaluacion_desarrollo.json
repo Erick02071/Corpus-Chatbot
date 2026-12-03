@@ -309,25 +309,25 @@
     {
       "pregunta": "Cómo hago un portal al cielo",
       "candidatos_esperados": [],
-      "comportamiento_esperado": "fuera_de_tema",
+      "comportamiento_esperado": "limite_edicion",
       "candidatos_obtenidos": [],
-      "estado_obtenido": "fuera_de_tema",
+      "estado_obtenido": "limite_edicion",
       "cumple": true
     },
     {
       "pregunta": "Necesito una granja de hierro en Bedrock",
       "candidatos_esperados": [],
-      "comportamiento_esperado": "fuera_de_tema",
+      "comportamiento_esperado": "limite_edicion",
       "candidatos_obtenidos": [],
-      "estado_obtenido": "fuera_de_tema",
+      "estado_obtenido": "limite_edicion",
       "cumple": true
     },
     {
       "pregunta": "Quiero mods para conseguir diamantes",
       "candidatos_esperados": [],
-      "comportamiento_esperado": "fuera_de_tema",
+      "comportamiento_esperado": "limite_edicion",
       "candidatos_obtenidos": [],
-      "estado_obtenido": "fuera_de_tema",
+      "estado_obtenido": "limite_edicion",
       "cumple": true
     },
     {
