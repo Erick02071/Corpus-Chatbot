@@ -1,0 +1,304 @@
+{
+  "fecha_utc": "2026-12-04T01:17:15.192211+00:00",
+  "alcance": "Guía de la estructura actual; no constituye rúbrica de calificación.",
+  "csv": [
+    {
+      "archivo": "preguntas_arqade.csv",
+      "filas": 5000,
+      "campos": [
+        "topico",
+        "intencion",
+        "utterance",
+        "palabras_clave",
+        "idioma",
+        "url",
+        "id_pregunta",
+        "autor",
+        "url_autor",
+        "licencia"
+      ],
+      "sha256": "abdbb9b0bc73dae19eec78f0be508cf641c462c219ff3e708215f2ff6290de6e"
+    },
+    {
+      "archivo": "corpus_anotado.csv",
+      "filas": 819,
+      "campos": [
+        "topico",
+        "intencion",
+        "utterance",
+        "palabras_clave",
+        "idioma",
+        "url",
+        "id_pregunta",
+        "autor",
+        "url_autor",
+        "licencia"
+      ],
+      "sha256": "645000a76efe3bcdfc6d10f0cbac4f7abfa1c83a5920a7ce3da37d1e63b4fd8d"
+    },
+    {
+      "archivo": "corpus_revisado.csv",
+      "filas": 819,
+      "campos": [
+        "topico",
+        "intencion",
+        "utterance",
+        "palabras_clave",
+        "idioma",
+        "url",
+        "id_pregunta",
+        "autor",
+        "url_autor",
+        "licencia",
+        "intencion_original",
+        "estado_revision",
+        "observaciones",
+        "metodo_revision"
+      ],
+      "sha256": "4e2754a40db0566b9e68f8cf1ba45a510992b28003cee224bd68f753c26dcc2e"
+    },
+    {
+      "archivo": "corpus_aprobado.csv",
+      "filas": 353,
+      "campos": [
+        "topico",
+        "intencion",
+        "utterance",
+        "palabras_clave",
+        "idioma",
+        "url",
+        "id_pregunta",
+        "autor",
+        "url_autor",
+        "licencia",
+        "intencion_original",
+        "estado_revision",
+        "observaciones",
+        "metodo_revision"
+      ],
+      "sha256": "532f247406521a6f9b9d0b8f06cd928cf0b125cdcce81fc4b70862f4456f8766"
+    },
+    {
+      "archivo": "corpus_espanol.csv",
+      "filas": 353,
+      "campos": [
+        "topico",
+        "intencion",
+        "utterance",
+        "palabras_clave",
+        "idioma",
+        "url",
+        "id_pregunta",
+        "autor",
+        "url_autor",
+        "licencia",
+        "intencion_original",
+        "estado_revision",
+        "observaciones",
+        "metodo_revision",
+        "id_frase",
+        "utterance_es",
+        "palabras_clave_es",
+        "idioma_es",
+        "origen_frase",
+        "id_frase_base",
+        "estado_revision_es",
+        "observaciones_es",
+        "version_minecraft",
+        "duplicado_es_de",
+        "id_respuesta"
+      ],
+      "sha256": "fbd261112465f045cfee67c68c1d45b15bc72a2c43de45f7297562e2b5fc9e60"
+    },
+    {
+      "archivo": "corpus_espanol_preparado.csv",
+      "filas": 344,
+      "campos": [
+        "topico",
+        "intencion",
+        "utterance",
+        "palabras_clave",
+        "idioma",
+        "url",
+        "id_pregunta",
+        "autor",
+        "url_autor",
+        "licencia",
+        "intencion_original",
+        "estado_revision",
+        "observaciones",
+        "metodo_revision",
+        "id_frase",
+        "utterance_es",
+        "palabras_clave_es",
+        "idioma_es",
+        "origen_frase",
+        "id_frase_base",
+        "estado_revision_es",
+        "observaciones_es",
+        "version_minecraft",
+        "duplicado_es_de",
+        "id_respuesta",
+        "consulta_es"
+      ],
+      "sha256": "9fa759b7d69840f10d3ec1afd7545ede17c986fd62d16d1de1ccf385d29dc89c"
+    },
+    {
+      "archivo": "respuestas.csv",
+      "filas": 344,
+      "campos": [
+        "id_respuesta",
+        "id_pregunta",
+        "intencion",
+        "consulta_cubierta",
+        "respuesta_es",
+        "estado_revision",
+        "tipo_respuesta",
+        "version_minecraft",
+        "url_pregunta",
+        "url_respuesta_fuente",
+        "id_respuesta_fuente",
+        "fuente_oficial_adicional",
+        "autor_respuesta_fuente",
+        "url_autor_respuesta_fuente",
+        "licencia_respuesta_fuente",
+        "respuesta_aceptada",
+        "puntuacion_fuente",
+        "metodo_redaccion",
+        "observaciones",
+        "verificacion_vigencia"
+      ],
+      "sha256": "2859d84f4cc8c2f1619690b270d9bbb12453eac2a5862e69b7247fa6973b695f"
+    }
+  ],
+  "registros_activos": 6124,
+  "desglose_activo": [
+    {
+      "grupo": "Foro Arqade activo",
+      "archivo": "respuestas.csv",
+      "registros": 343,
+      "descripcion": "Consultas y respuestas/admisiones de límite del corpus preparado; el borrador se excluye."
+    },
+    {
+      "grupo": "Síntesis básicas",
+      "archivo": "conocimientos_basicos.json",
+      "registros": 10,
+      "descripcion": "Explicaciones documentadas de temas frecuentes."
+    },
+    {
+      "grupo": "Síntesis complementarias",
+      "archivo": "conocimientos_complementarios.json",
+      "registros": 5,
+      "descripcion": "Cinco síntesis de publicaciones adicionales, con atribución."
+    },
+    {
+      "grupo": "Bugs, trucos y atajos",
+      "archivo": "conocimientos_tecnicos.json",
+      "registros": 24,
+      "descripcion": "Respuestas técnicas y límites de versión."
+    },
+    {
+      "grupo": "Criaturas y exploración",
+      "archivo": "conocimientos_mundo.json",
+      "registros": 8,
+      "descripcion": "Referencias sobre Warden, Breeze, ajolotes y otros temas."
+    },
+    {
+      "grupo": "Recomendaciones",
+      "archivo": "conocimientos_recomendaciones.json",
+      "registros": 4,
+      "descripcion": "Propuestas editoriales respaldadas por guías."
+    },
+    {
+      "grupo": "Consultas guiadas",
+      "archivo": "conocimientos_guiados.json",
+      "registros": 4,
+      "descripcion": "Dimensiones, brújula, minería y tolvas."
+    },
+    {
+      "grupo": "Tablas por familias",
+      "archivo": "juego.py",
+      "registros": 68,
+      "descripcion": "Registros generados por código a partir de patrones de herramientas y materiales."
+    },
+    {
+      "grupo": "Recetario de cuadrícula",
+      "archivo": "recetario.py",
+      "registros": 782,
+      "descripcion": "Una variante por producto del catálogo Java 1.21.1; no todas las variantes ni todas las versiones."
+    },
+    {
+      "grupo": "Fichas estructuradas",
+      "archivo": "fuentes_ampliadas/registros_datos.json",
+      "registros": 2986,
+      "descripcion": "Propiedades y recuentos derivados de tablas del juego."
+    },
+    {
+      "grupo": "Fragmentos de la Wiki",
+      "archivo": "fuentes_ampliadas/registros_wiki.json",
+      "registros": 1882,
+      "descripcion": "Un artículo puede aportar varios fragmentos; se conserva su revisión."
+    },
+    {
+      "grupo": "Guías oficiales",
+      "archivo": "fuentes_ampliadas/registros_oficiales.json",
+      "registros": 8,
+      "descripcion": "Extractos breves de artículos oficiales; no son artículos completos."
+    }
+  ],
+  "intenciones_iniciales": {
+    "gestionar_granjas": 56,
+    "sobrevivir_combates": 97,
+    "comerciar_aldeanos": 23,
+    "fabricar_construir": 45,
+    "explorar_mundo": 42,
+    "encantar_equipo": 30,
+    "buscar_diamantes": 8,
+    "sobrevivir_nether": 21,
+    "hacer_portal_nether": 14,
+    "minar_recursos": 12,
+    "conseguir_comida": 5
+  },
+  "etiquetas_activas": {
+    "atajos_controles": 16,
+    "buscar_diamantes": 9,
+    "comerciar_aldeanos": 23,
+    "conseguir_comida": 6,
+    "consulta_enciclopedia": 1882,
+    "consulta_guia_oficial": 8,
+    "datos_del_juego": 2983,
+    "diagnosticar_bugs": 6,
+    "encantar_equipo": 30,
+    "explorar_mundo": 46,
+    "fabricar_construir": 897,
+    "gestionar_granjas": 54,
+    "hacer_portal_nether": 15,
+    "informacion_general": 6,
+    "minar_recursos": 16,
+    "recomendar_construccion": 2,
+    "recomendar_exploracion": 1,
+    "recomendar_supervivencia": 1,
+    "sobrevivir_combates": 100,
+    "sobrevivir_nether": 21,
+    "trucos_mecanicas": 2
+  },
+  "tipos_respuestas_foro_activo": {
+    "aclaracion": 119,
+    "informativa": 224
+  },
+  "wiki": {
+    "fecha": "2026-12-02T22:42:30.844Z",
+    "derechos": {
+      "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "text": "CC BY-NC-SA 3.0"
+    },
+    "articulos": 648,
+    "fragmentos": 1882
+  },
+  "validaciones": {
+    "desglose_coincide_motor": true,
+    "ids_activos_unicos": true,
+    "muestras_vinculadas": 11
+  },
+  "nota": "6124 registros no significa 6124 preguntas raspadas ni 6124 respuestas verificadas manualmente. Hay fragmentos, fichas, recetas, aclaraciones y síntesis."
+}

@@ -6,6 +6,20 @@ Interfaz en Streamlit,
 respuestas directas y memoria local. Se ejecuta sin conexión después de instalar
 sus dependencias. Las fuentes externas y los enlaces de búsqueda requieren internet.
 
+## Mostrar el corpus al profesor
+
+Abre [presentacion/guia_corpus.html](presentacion/guia_corpus.html) en el navegador
+desde tu copia local. Incluye el recorrido de archivos, el desglose del corpus
+activo, ejemplos anotados, trazas reales y un guion oral de 8 a 10 minutos.
+La guía funciona sin internet; abrir sus fuentes externas sí requiere conexión.
+En GitHub puedes descargar el proyecto y abrir el HTML localmente.
+
+El [inventario](presentacion/inventario_corpus.json) y las
+[muestras anotadas](presentacion/ejemplos_anotados.json) son evidencias generadas;
+no añaden preguntas a la base ni contienen conversaciones personales. Para
+regenerarlos desde los archivos actuales: `python preparar_presentacion_corpus.py`.
+La documentación de diseño inicial se conserva identificada como histórica.
+
 ## Ejecutar
 
 Abre una terminal en la carpeta del repositorio:

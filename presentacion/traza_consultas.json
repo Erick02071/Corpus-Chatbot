@@ -1,0 +1,41 @@
+[
+  {
+    "pregunta": "¿Cómo hago un pico de diamante?",
+    "consulta_con_contexto": "¿Cómo hago un pico de diamante?",
+    "id_respuesta_elegido": "receta-pickaxe-diamond",
+    "estado": "sintesis_basica_documentada",
+    "intencion": "fabricar_construir",
+    "respuesta": "Para fabricar pico de diamante necesitas 3 diamantes y 2 palos.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\nM | M | M\n— | P | —\n— | P | —",
+    "fuentes": [
+      "https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe"
+    ],
+    "generacion_ollama": false,
+    "memoria": "SQLite temporal :memory:"
+  },
+  {
+    "pregunta": "¿Y uno de piedra?",
+    "consulta_con_contexto": "¿Cómo hago un pico de diamante? ¿Y uno de piedra?",
+    "id_respuesta_elegido": "receta-pickaxe-stone",
+    "estado": "sintesis_basica_documentada",
+    "intencion": "fabricar_construir",
+    "respuesta": "Para fabricar pico de piedra necesitas 3 adoquines y 2 palos.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\nM | M | M\n— | P | —\n— | P | —",
+    "fuentes": [
+      "https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe"
+    ],
+    "generacion_ollama": false,
+    "memoria": "SQLite temporal :memory:"
+  },
+  {
+    "pregunta": "¿Cuántos biomas hay en Java 26.1?",
+    "consulta_con_contexto": "¿Cuántos biomas hay en Java 26.1?",
+    "id_respuesta_elegido": "biomas-cantidad-26.1",
+    "estado": "dato_enciclopedia",
+    "intencion": "explorar_mundo",
+    "respuesta": "En Java 26.1, el catálogo registra 65 biomas contando The Void (El Vacío), que no se genera como bioma normal. Sin contarlo, son 64 biomas: 54 del Overworld, 5 del Nether y 5 del End.\n\nEsto cuenta tipos de bioma, no cuántas zonas aparecen en tu semilla. El total puede cambiar según la versión, la edición y los mods.",
+    "fuentes": [
+      "https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/biomes.json"
+    ],
+    "generacion_ollama": false,
+    "memoria": "SQLite temporal :memory:"
+  }
+]

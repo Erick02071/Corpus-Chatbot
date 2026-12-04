@@ -1,5 +1,7 @@
 # Arquitectura del corpus del chatbot de Minecraft
 
+> **Documento de diseño inicial conservado como antecedente.** Los apartados que hablan de campos previstos, respuestas pendientes o alcance inicial describen una etapa anterior. Para mostrar el estado actual utiliza [la guía de exposición](presentacion/guia_corpus.html) y el [inventario calculado](presentacion/inventario_corpus.json). No interpretes los recuentos históricos de este documento como el total de la base activa.
+
 ## 1. Propósito y alcance
 
 El chatbot ayudará a jugadores principiantes a consultar dudas de supervivencia en

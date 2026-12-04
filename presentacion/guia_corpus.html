@@ -1,0 +1,403 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía de exposición del corpus de Minecraft</title>
+<style>body{font:16px/1.65 system-ui,sans-serif;color:#24362a;background:#f8faf6;max-width:1080px;margin:35px auto;padding:0 24px}h1{font-size:2.2rem;line-height:1.15}h2{margin-top:2.5rem}h3{margin-top:1.7rem}a{color:#285b3a;overflow-wrap:anywhere}nav{display:flex;flex-wrap:wrap;gap:15px;border-block:1px solid #d7dfd1;padding:16px 0}table{border-collapse:collapse;width:100%;background:white}td,th{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #d7dfd1}th{background:#e8efdf}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf2e8;padding:16px;border-radius:8px;font:14px/1.55 ui-monospace,monospace}code{overflow-wrap:anywhere}details{border:1px solid #d7dfd1;border-radius:8px;padding:12px 16px;margin:12px 0;background:white}summary{cursor:pointer;font-weight:600}.dato{font-size:1.7rem;font-weight:700}.tarjetas{display:flex;flex-wrap:wrap;gap:20px}.tarjetas>div{flex:1;min-width:150px;background:white;padding:16px;border:1px solid #d7dfd1;border-radius:8px}.nota{border-left:4px solid #819d60;padding-left:14px}.pasos{display:flex;gap:8px;flex-wrap:wrap;padding:0;list-style:none}.pasos li{padding:10px;background:#e8efdf;border-radius:6px}.guion{background:white;padding:20px;border:1px solid #d7dfd1;border-radius:8px}button,input,select{font:inherit;padding:8px;border:1px solid #a4b699;border-radius:5px}button{cursor:pointer;background:#e8efdf}label{display:inline-block;margin:8px 12px 8px 0}@media(max-width:650px){body{padding:0 14px}table{font-size:13px}td,th{padding:7px}h1{font-size:1.7rem}}@media print{body{background:white;max-width:none;margin:0}nav,button,input,select{display:none}details{break-inside:avoid}h2,h3{break-after:avoid}a{color:black}}</style>
+<h1>Cómo mostrar la estructura del corpus</h1><p>Compañero Minecraft. Guía de exposición basada en los archivos reales del proyecto, revisada el 3 de diciembre de 2026.</p>
+<nav><a href="#recorrido">Qué abrir</a><a href="#datos">Qué datos hay</a><a href="#campos">Campos</a><a href="#muestras">Ejemplos reales</a><a href="#flujo">Una pregunta por dentro</a><a href="#memoria">Memoria</a><a href="#guion">Guion oral</a><a href="#preguntas">Preguntas del profesor</a></nav>
+<p class="nota">La investigación con cuatro firmas y la revisión del proyecto son evidencias distintas. Esta guía explica el proyecto; no asigna puntos ni inventa criterios de una rúbrica que todavía no se ha proporcionado.</p>
+<div class="tarjetas"><div><div class="dato">5,000</div>Títulos originales de Arqade</div><div><div class="dato">6,124</div>Registros activos heterogéneos</div><div><div class="dato">648</div>Artículos de Wiki recopilados</div></div>
+<h2 id="recorrido">1. Qué abrir y en qué orden</h2>
+<p>Desde la carpeta <code>GithubCorpusChatbot</code>, abre la aplicación y esta guía. En VS Code también puedes usar <code>code .</code> desde la terminal. Los enlaces siguientes apuntan a los archivos locales del repositorio; los CSV pueden descargarse o abrirse en el editor.</p>
+<table><tr><th>Orden</th><th>Archivo o carpeta</th><th>Qué explicar</th></tr>
+<tr><td>1</td><td><a href="../app.py">app.py</a></td><td>Muestra primero una receta, un cambio de material y una respuesta con fuente. Es la interfaz, no el corpus.</td></tr>
+<tr><td>2</td><td><a href="../preguntas_arqade.csv">preguntas_arqade.csv</a></td><td>Enseña un título original en inglés con tópico, ID, autor, URL y licencia. Son títulos, no 5000 respuestas completas.</td></tr>
+<tr><td>3</td><td><a href="../corpus_anotado.csv">corpus_anotado.csv</a></td><td>Muestra la intención preliminar y las palabras clave. La anotación automática necesitó revisión.</td></tr>
+<tr><td>4</td><td><a href="../corpus_aprobado.csv">corpus_aprobado.csv</a></td><td>Explica la selección por alcance y las decisiones de revisión.</td></tr>
+<tr><td>5</td><td><a href="../corpus_espanol_preparado.csv">corpus_espanol_preparado.csv</a></td><td>Muestra utterance_es, consulta_es, palabras_clave_es e id_respuesta.</td></tr>
+<tr><td>6</td><td><a href="../respuestas.csv">respuestas.csv</a></td><td>Busca el mismo id_respuesta: consulta cubierta, respuesta, tipo, versión y fuentes.</td></tr>
+<tr><td>7</td><td><a href="../fuentes_ampliadas">fuentes_ampliadas</a></td><td>Explica que la Wiki y las fichas amplían el conocimiento; no todas las entradas vienen del foro.</td></tr>
+<tr><td>8</td><td><a href="../conocimientos_recomendaciones.json">conocimientos_recomendaciones.json</a></td><td>Muestra una síntesis de recomendaciones y su procedencia.</td></tr>
+<tr><td>9</td><td><a href="../chatbot.py">chatbot.py</a></td><td>Señala la carga de archivos, reglas, recuperación TF-IDF, árbol de tópico y decisión de usar IA.</td></tr>
+<tr><td>10</td><td><a href="../memoria.py">memoria.py</a></td><td>Muestra el esquema de SQLite, sin abrir conversaciones privadas.</td></tr>
+<tr><td>11</td><td><a href="../evaluaciones/informe_2026-12-03.html">evaluaciones/informe_2026-12-03.html</a></td><td>Presenta ejemplos de fallos detectados, correcciones y límites de la evaluación.</td></tr>
+</table><p>No necesitas abrir todos los archivos durante la explicación. Para un recorrido breve utiliza los pasos 1, 2, 5, 6, 7, 9 y 10.</p>
+<h2 id="datos">2. Del raspado inicial al corpus que utiliza el motor</h2>
+<p>La siguiente secuencia corresponde al corpus inicial de Arqade. Las ampliaciones posteriores entran por otra ruta.</p>
+<table><tr><th>Etapa</th><th>Archivo</th><th>Filas</th><th>Interpretación</th></tr>
+<tr><td>Colección original de títulos únicos.</td><td><a href="../preguntas_arqade.csv">preguntas_arqade.csv</a></td><td>5000</td><td>Histórico de preparación</td></tr>
+<tr><td>Selección y etiquetas automáticas preliminares.</td><td><a href="../corpus_anotado.csv">corpus_anotado.csv</a></td><td>819</td><td>Histórico de preparación</td></tr>
+<tr><td>Los mismos candidatos, con decisiones de revisión.</td><td><a href="../corpus_revisado.csv">corpus_revisado.csv</a></td><td>819</td><td>Histórico de preparación</td></tr>
+<tr><td>Títulos admitidos por alcance.</td><td><a href="../corpus_aprobado.csv">corpus_aprobado.csv</a></td><td>353</td><td>Histórico de preparación</td></tr>
+<tr><td>Traducciones y anotaciones en español.</td><td><a href="../corpus_espanol.csv">corpus_espanol.csv</a></td><td>353</td><td>Histórico de preparación</td></tr>
+<tr><td>Consultas conservadas después de revisar contexto.</td><td><a href="../corpus_espanol_preparado.csv">corpus_espanol_preparado.csv</a></td><td>344</td><td>Leído por el motor actual</td></tr>
+<tr><td>Respuestas y aclaraciones preparadas; una está en borrador y no se activa.</td><td><a href="../respuestas.csv">respuestas.csv</a></td><td>344</td><td>Leído por el motor actual</td></tr>
+</table><p>819 candidatos no significan 819 respuestas aprobadas. De los 353 títulos aprobados se conservaron 344 consultas tras revisar el contexto. En <code>respuestas.csv</code> hay 344 filas, pero el motor excluye un borrador y utiliza 343.</p>
+<p>Los scripts de preparación son <code>recolectar.py</code>, <code>revisar_corpus.py</code>, <code>revisar_contexto.py</code>, <code>preparar_espanol.py</code> y <code>preparar_respuestas.py</code>. Son evidencias del proceso; no hay que ejecutarlos durante la exposición ni sobrescribir datos para mostrarla.</p>
+<h3>Desglose de la base activa</h3><table><tr><th>Grupo</th><th>Registros</th><th>Origen en el proyecto</th><th>Qué contiene</th></tr>
+<tr><td>Foro Arqade activo</td><td>343</td><td><a href="../respuestas.csv">respuestas.csv</a></td><td>Consultas y respuestas/admisiones de límite del corpus preparado; el borrador se excluye.</td></tr>
+<tr><td>Síntesis básicas</td><td>10</td><td><a href="../conocimientos_basicos.json">conocimientos_basicos.json</a></td><td>Explicaciones documentadas de temas frecuentes.</td></tr>
+<tr><td>Síntesis complementarias</td><td>5</td><td><a href="../conocimientos_complementarios.json">conocimientos_complementarios.json</a></td><td>Cinco síntesis de publicaciones adicionales, con atribución.</td></tr>
+<tr><td>Bugs, trucos y atajos</td><td>24</td><td><a href="../conocimientos_tecnicos.json">conocimientos_tecnicos.json</a></td><td>Respuestas técnicas y límites de versión.</td></tr>
+<tr><td>Criaturas y exploración</td><td>8</td><td><a href="../conocimientos_mundo.json">conocimientos_mundo.json</a></td><td>Referencias sobre Warden, Breeze, ajolotes y otros temas.</td></tr>
+<tr><td>Recomendaciones</td><td>4</td><td><a href="../conocimientos_recomendaciones.json">conocimientos_recomendaciones.json</a></td><td>Propuestas editoriales respaldadas por guías.</td></tr>
+<tr><td>Consultas guiadas</td><td>4</td><td><a href="../conocimientos_guiados.json">conocimientos_guiados.json</a></td><td>Dimensiones, brújula, minería y tolvas.</td></tr>
+<tr><td>Tablas por familias</td><td>68</td><td><a href="../juego.py">juego.py</a></td><td>Registros generados por código a partir de patrones de herramientas y materiales.</td></tr>
+<tr><td>Recetario de cuadrícula</td><td>782</td><td><a href="../recetario.py">recetario.py</a></td><td>Una variante por producto del catálogo Java 1.21.1; no todas las variantes ni todas las versiones.</td></tr>
+<tr><td>Fichas estructuradas</td><td>2986</td><td><a href="../fuentes_ampliadas/registros_datos.json">fuentes_ampliadas/registros_datos.json</a></td><td>Propiedades y recuentos derivados de tablas del juego.</td></tr>
+<tr><td>Fragmentos de la Wiki</td><td>1882</td><td><a href="../fuentes_ampliadas/registros_wiki.json">fuentes_ampliadas/registros_wiki.json</a></td><td>Un artículo puede aportar varios fragmentos; se conserva su revisión.</td></tr>
+<tr><td>Guías oficiales</td><td>8</td><td><a href="../fuentes_ampliadas/registros_oficiales.json">fuentes_ampliadas/registros_oficiales.json</a></td><td>Extractos breves de artículos oficiales; no son artículos completos.</td></tr>
+</table><p><strong>Total comprobado contra el motor: 6124.</strong> No son 6124 frases raspadas independientes ni respuestas verificadas una por una. También hay fichas, fragmentos, recetas generadas por tablas y aclaraciones.</p>
+<p>En las 343 filas activas del foro hay 224 respuestas informativas y 119 aclaraciones. Una aclaración sirve para gestionar la conversación, pero no debe presentarse como una respuesta factual completa.</p>
+<h3>Qué está recopilado y qué está activado</h3><p><code>fuentes_complementarias/arqade_aceptadas.json</code> conserva publicaciones adicionales; su mera descarga no las activa todas. Las cinco síntesis complementarias sí están incorporadas. La Wiki aporta fragmentos de artículos, y las tablas de PrismarineJS aportan propiedades y recetas: no son mensajes de un foro.</p>
+<p>Los originales de la ampliación permanecen en <code>data/wiki_es/</code>, <code>data/guias_oficiales/</code> y <code>data/idiomas_fuente/</code>. Esas carpetas no se publican en Git. Los fragmentos y fichas preparados sí están en <code>fuentes_ampliadas/</code>.</p>
+<h2 id="campos">3. Tópico, intención, utterance y palabras clave</h2>
+<table><tr><th>Concepto</th><th>Dónde aparece</th><th>Cómo explicarlo</th></tr>
+<tr><td>Tópico</td><td><code>topico</code></td><td>El área general: Minecraft Java, inicialmente supervivencia.</td></tr>
+<tr><td>Intención</td><td><code>intencion</code></td><td>Lo que busca el usuario: fabricar, explorar, obtener recursos o resolver un problema.</td></tr>
+<tr><td>Utterance</td><td><code>utterance</code> y <code>utterance_es</code></td><td>La frase concreta del usuario. La primera conserva el título original; la segunda, su traducción.</td></tr>
+<tr><td>Consulta preparada</td><td><code>consulta_es</code> / <code>consulta_cubierta</code></td><td>La formulación preparada y la pregunta que cubre una respuesta.</td></tr>
+<tr><td>Palabras clave</td><td><code>palabras_clave_es</code></td><td>Ayudan a buscar y anotar; no deciden por sí solas el significado.</td></tr>
+<tr><td>Entidades</td><td>Vocabulario de <code>juego.py</code> y catálogos de nombres</td><td>Objetos, materiales o criaturas, como pico y piedra. No se afirma que el CSV histórico tenga una columna «entidades» si no existe.</td></tr>
+<tr><td>Relación consulta-respuesta</td><td><code>id_respuesta</code></td><td>Une la consulta preparada con la fila de respuesta; no se unen por la posición de la fila.</td></tr>
+<tr><td>Procedencia</td><td>URL, autor, licencia, versión y revisión</td><td>Permite comprobar de dónde salió el contenido y a qué condiciones se refiere. Autor de pregunta y autor de respuesta no son lo mismo.</td></tr>
+</table><p>Al cargar los datos, el motor convierte distintos formatos a campos comunes, como <code>consulta_cubierta</code>, <code>claves</code>, <code>respuesta_es</code>, <code>intencion</code>, <code>origen</code> y fuentes. No todos los JSON tienen las mismas columnas del CSV original.</p>
+<h3>Intenciones iniciales y etiquetas actuales</h3><p>El corpus aprobado inicial contiene 11 intenciones. Las ampliaciones incorporan etiquetas adicionales, por ejemplo datos del juego y consultas de enciclopedia; no se afirma que la base actual tenga únicamente las 11 iniciales.</p>
+<details><summary>Ver etiquetas activas y cantidades</summary><table><tr><th>Etiqueta</th><th>Registros</th></tr>
+<tr><td><code>atajos_controles</code></td><td>16</td></tr>
+<tr><td><code>buscar_diamantes</code></td><td>9</td></tr>
+<tr><td><code>comerciar_aldeanos</code></td><td>23</td></tr>
+<tr><td><code>conseguir_comida</code></td><td>6</td></tr>
+<tr><td><code>consulta_enciclopedia</code></td><td>1882</td></tr>
+<tr><td><code>consulta_guia_oficial</code></td><td>8</td></tr>
+<tr><td><code>datos_del_juego</code></td><td>2983</td></tr>
+<tr><td><code>diagnosticar_bugs</code></td><td>6</td></tr>
+<tr><td><code>encantar_equipo</code></td><td>30</td></tr>
+<tr><td><code>explorar_mundo</code></td><td>46</td></tr>
+<tr><td><code>fabricar_construir</code></td><td>897</td></tr>
+<tr><td><code>gestionar_granjas</code></td><td>54</td></tr>
+<tr><td><code>hacer_portal_nether</code></td><td>15</td></tr>
+<tr><td><code>informacion_general</code></td><td>6</td></tr>
+<tr><td><code>minar_recursos</code></td><td>16</td></tr>
+<tr><td><code>recomendar_construccion</code></td><td>2</td></tr>
+<tr><td><code>recomendar_exploracion</code></td><td>1</td></tr>
+<tr><td><code>recomendar_supervivencia</code></td><td>1</td></tr>
+<tr><td><code>sobrevivir_combates</code></td><td>100</td></tr>
+<tr><td><code>sobrevivir_nether</code></td><td>21</td></tr>
+<tr><td><code>trucos_mecanicas</code></td><td>2</td></tr>
+</table></details><h2 id="muestras">4. Ejemplos reales anotados y enlazados</h2><p>Son copias de filas del proyecto para facilitar la exposición; no se añaden al corpus ni al recuento.</p>
+<label>Buscar <input id="busqueda" placeholder="pico, aldeano, portal…"></label><label>Intención <select id="intencion"><option value="">Todas</option>
+<option>buscar_diamantes</option>
+<option>comerciar_aldeanos</option>
+<option>conseguir_comida</option>
+<option>encantar_equipo</option>
+<option>explorar_mundo</option>
+<option>fabricar_construir</option>
+<option>gestionar_granjas</option>
+<option>hacer_portal_nether</option>
+<option>minar_recursos</option>
+<option>sobrevivir_combates</option>
+<option>sobrevivir_nether</option>
+</select></label><p id="cantidad"></p><div id="muestras-datos">
+<details class="muestra" data-intencion="gestionar_granjas"><summary>¿Cómo reproduzco aldeanos en Minecraft? — gestionar_granjas</summary><pre>{
+  &quot;tipo&quot;: &quot;muestra del foro; copia para exposición, no registro nuevo&quot;,
+  &quot;id_pregunta&quot;: &quot;418934&quot;,
+  &quot;intencion&quot;: &quot;gestionar_granjas&quot;,
+  &quot;topico&quot;: &quot;Minecraft Java Edition / Supervivencia&quot;,
+  &quot;utterance_original&quot;: &quot;How do I multiply/breed villagers in Minecraft?&quot;,
+  &quot;utterance_es&quot;: &quot;¿Cómo reproduzco aldeanos en Minecraft?&quot;,
+  &quot;consulta_es&quot;: &quot;¿Cómo reproduzco aldeanos en Minecraft?&quot;,
+  &quot;palabras_clave_es&quot;: &quot;aldeanos | reproducción&quot;,
+  &quot;id_frase&quot;: &quot;arqade-418934-es&quot;,
+  &quot;id_respuesta&quot;: &quot;respuesta-418934&quot;,
+  &quot;respuesta_es&quot;: &quot;¿Qué versión de Java usas? Dime también cuántas camas libres tienen los aldeanos y qué comida les das para comprobar los requisitos de reproducción.&quot;,
+  &quot;estado_revision&quot;: &quot;aclaracion_contextual&quot;,
+  &quot;version_minecraft&quot;: &quot;&quot;,
+  &quot;url_pregunta&quot;: &quot;https://gaming.stackexchange.com/questions/418934/how-do-i-multiply-breed-villagers-in-minecraft&quot;,
+  &quot;autor_pregunta&quot;: &quot;talkaverr&quot;,
+  &quot;licencia_pregunta&quot;: &quot;CC BY-SA 4.0&quot;,
+  &quot;url_respuesta_fuente&quot;: &quot;&quot;,
+  &quot;autor_respuesta_fuente&quot;: &quot;&quot;,
+  &quot;licencia_respuesta_fuente&quot;: &quot;&quot;
+}</pre><p><a href="https://gaming.stackexchange.com/questions/418934/how-do-i-multiply-breed-villagers-in-minecraft">Publicación original (requiere internet)</a></p></details>
+<details class="muestra" data-intencion="sobrevivir_combates"><summary>¿Aparecen brujas y evocadores en las incursiones de Minecraft? — sobrevivir_combates</summary><pre>{
+  &quot;tipo&quot;: &quot;muestra del foro; copia para exposición, no registro nuevo&quot;,
+  &quot;id_pregunta&quot;: &quot;412714&quot;,
+  &quot;intencion&quot;: &quot;sobrevivir_combates&quot;,
+  &quot;topico&quot;: &quot;Minecraft Java Edition / Supervivencia&quot;,
+  &quot;utterance_original&quot;: &quot;Do witches and evokers spawn in raids in Minecraft?&quot;,
+  &quot;utterance_es&quot;: &quot;¿Aparecen brujas y evocadores en las incursiones de Minecraft?&quot;,
+  &quot;consulta_es&quot;: &quot;¿Aparecen brujas y evocadores en las incursiones de Minecraft?&quot;,
+  &quot;palabras_clave_es&quot;: &quot;brujas | evocadores | incursiones&quot;,
+  &quot;id_frase&quot;: &quot;arqade-412714-es&quot;,
+  &quot;id_respuesta&quot;: &quot;respuesta-412714&quot;,
+  &quot;respuesta_es&quot;: &quot;Sí. Las incursiones pueden incluir brujas y evocadores además de saqueadores y otras criaturas. Su presencia depende de las oleadas y de la dificultad.&quot;,
+  &quot;estado_revision&quot;: &quot;redactada_con_fuente&quot;,
+  &quot;version_minecraft&quot;: &quot;&quot;,
+  &quot;url_pregunta&quot;: &quot;https://gaming.stackexchange.com/questions/412714/do-witches-and-evokers-spawn-in-raids-in-minecraft&quot;,
+  &quot;autor_pregunta&quot;: &quot;Kevin Krumwiede&quot;,
+  &quot;licencia_pregunta&quot;: &quot;CC BY-SA 4.0&quot;,
+  &quot;url_respuesta_fuente&quot;: &quot;https://gaming.stackexchange.com/a/412715&quot;,
+  &quot;autor_respuesta_fuente&quot;: &quot;Themoonisacheese&quot;,
+  &quot;licencia_respuesta_fuente&quot;: &quot;CC BY-SA 4.0&quot;
+}</pre><p><a href="https://gaming.stackexchange.com/questions/412714/do-witches-and-evokers-spawn-in-raids-in-minecraft">Publicación original (requiere internet)</a></p></details>
+<details class="muestra" data-intencion="comerciar_aldeanos"><summary>¿Por qué algunos aldeanos dejan de reponer sus ofertas aunque pueden acceder a su mesa de trabajo? — comerciar_aldeanos</summary><pre>{
+  &quot;tipo&quot;: &quot;muestra del foro; copia para exposición, no registro nuevo&quot;,
+  &quot;id_pregunta&quot;: &quot;412690&quot;,
+  &quot;intencion&quot;: &quot;comerciar_aldeanos&quot;,
+  &quot;topico&quot;: &quot;Minecraft Java Edition / Supervivencia&quot;,
+  &quot;utterance_original&quot;: &quot;Why do some villagers permanently stop restocking even when their workstation is accessible?&quot;,
+  &quot;utterance_es&quot;: &quot;¿Por qué algunos aldeanos dejan de reponer sus ofertas aunque pueden acceder a su mesa de trabajo?&quot;,
+  &quot;consulta_es&quot;: &quot;¿Por qué algunos aldeanos dejan de reponer sus ofertas aunque pueden acceder a su mesa de trabajo?&quot;,
+  &quot;palabras_clave_es&quot;: &quot;aldeanos | ofertas | reposición | mesa de trabajo&quot;,
+  &quot;id_frase&quot;: &quot;arqade-412690-es&quot;,
+  &quot;id_respuesta&quot;: &quot;respuesta-412690&quot;,
+  &quot;respuesta_es&quot;: &quot;¿Qué versión usas y qué oferta dejó de reponerse? Comprueba además si el aldeano puede trabajar en su propio bloque durante el horario de trabajo. Poder acercarse al bloque no confirma que lo tenga asignado.&quot;,
+  &quot;estado_revision&quot;: &quot;aclaracion_contextual&quot;,
+  &quot;version_minecraft&quot;: &quot;&quot;,
+  &quot;url_pregunta&quot;: &quot;https://gaming.stackexchange.com/questions/412690/why-do-some-villagers-permanently-stop-restocking-even-when-their-workstation-is&quot;,
+  &quot;autor_pregunta&quot;: &quot;explosivebazooka&quot;,
+  &quot;licencia_pregunta&quot;: &quot;CC BY-SA 4.0&quot;,
+  &quot;url_respuesta_fuente&quot;: &quot;&quot;,
+  &quot;autor_respuesta_fuente&quot;: &quot;&quot;,
+  &quot;licencia_respuesta_fuente&quot;: &quot;&quot;
+}</pre><p><a href="https://gaming.stackexchange.com/questions/412690/why-do-some-villagers-permanently-stop-restocking-even-when-their-workstation-is">Publicación original (requiere internet)</a></p></details>
+<details class="muestra" data-intencion="fabricar_construir"><summary>¿Por qué los rayos a veces ignoran los pararrayos y golpean bloques cercanos? — fabricar_construir</summary><pre>{
+  &quot;tipo&quot;: &quot;muestra del foro; copia para exposición, no registro nuevo&quot;,
+  &quot;id_pregunta&quot;: &quot;412689&quot;,
+  &quot;intencion&quot;: &quot;fabricar_construir&quot;,
+  &quot;topico&quot;: &quot;Minecraft Java Edition / Supervivencia&quot;,
+  &quot;utterance_original&quot;: &quot;Why do lightning strikes sometimes bypass lightning rods and hit nearby blocks instead?&quot;,
+  &quot;utterance_es&quot;: &quot;¿Por qué los rayos a veces ignoran los pararrayos y golpean bloques cercanos?&quot;,
+  &quot;consulta_es&quot;: &quot;¿Por qué los rayos a veces ignoran los pararrayos y golpean bloques cercanos?&quot;,
+  &quot;palabras_clave_es&quot;: &quot;rayos | pararrayos | bloques&quot;,
+  &quot;id_frase&quot;: &quot;arqade-412689-es&quot;,
+  &quot;id_respuesta&quot;: &quot;respuesta-412689&quot;,
+  &quot;respuesta_es&quot;: &quot;Dime la versión y la distancia entre los pararrayos y el lugar donde cae el rayo. Necesito distinguir un impacto directo del daño cercano causado por el mismo rayo antes de atribuirlo a un fallo.&quot;,
+  &quot;estado_revision&quot;: &quot;aclaracion_contextual&quot;,
+  &quot;version_minecraft&quot;: &quot;&quot;,
+  &quot;url_pregunta&quot;: &quot;https://gaming.stackexchange.com/questions/412689/why-do-lightning-strikes-sometimes-bypass-lightning-rods-and-hit-nearby-blocks-i&quot;,
+  &quot;autor_pregunta&quot;: &quot;explosivebazooka&quot;,
+  &quot;licencia_pregunta&quot;: &quot;CC BY-SA 4.0&quot;,
+  &quot;url_respuesta_fuente&quot;: &quot;https://gaming.stackexchange.com/a/412721&quot;,
+  &quot;autor_respuesta_fuente&quot;: &quot;Marco Geertsma&quot;,
+  &quot;licencia_respuesta_fuente&quot;: &quot;CC BY-SA 4.0&quot;
+}</pre><p><a href="https://gaming.stackexchange.com/questions/412689/why-do-lightning-strikes-sometimes-bypass-lightning-rods-and-hit-nearby-blocks-i">Publicación original (requiere internet)</a></p></details>
+<details class="muestra" data-intencion="explorar_mundo"><summary>¿El huevo del dragón del End es el único objeto que se puede conseguir una sola vez por mundo? — explorar_mundo</summary><pre>{
+  &quot;tipo&quot;: &quot;muestra del foro; copia para exposición, no registro nuevo&quot;,
+  &quot;id_pregunta&quot;: &quot;412554&quot;,
+  &quot;intencion&quot;: &quot;explorar_mundo&quot;,
+  &quot;topico&quot;: &quot;Minecraft Java Edition / Supervivencia&quot;,
+  &quot;utterance_original&quot;: &quot;Is Ender Dragon Egg the only item that can be gathered once per world?&quot;,
+  &quot;utterance_es&quot;: &quot;¿El huevo del dragón del End es el único objeto que se puede conseguir una sola vez por mundo?&quot;,
+  &quot;consulta_es&quot;: &quot;¿El huevo del dragón del End es el único objeto que se puede conseguir una sola vez por mundo?&quot;,
+  &quot;palabras_clave_es&quot;: &quot;huevo | dragón del End | objetos únicos&quot;,
+  &quot;id_frase&quot;: &quot;arqade-412554-es&quot;,
+  &quot;id_respuesta&quot;: &quot;respuesta-412554&quot;,
+  &quot;respuesta_es&quot;: &quot;En Java, la fuente identifica el huevo del dragón como un objeto que solo se genera una vez por mundo mediante el funcionamiento normal del juego. Volver a invocar al dragón no produce otro huevo.&quot;,
+  &quot;estado_revision&quot;: &quot;redactada_con_fuente&quot;,
+  &quot;version_minecraft&quot;: &quot;&quot;,
+  &quot;url_pregunta&quot;: &quot;https://gaming.stackexchange.com/questions/412554/is-ender-dragon-egg-the-only-item-that-can-be-gathered-once-per-world&quot;,
+  &quot;autor_pregunta&quot;: &quot;JOrE&quot;,
+  &quot;licencia_pregunta&quot;: &quot;CC BY-SA 4.0&quot;,
+  &quot;url_respuesta_fuente&quot;: &quot;https://gaming.stackexchange.com/a/412562&quot;,
+  &quot;autor_respuesta_fuente&quot;: &quot;explosivebazooka&quot;,
+  &quot;licencia_respuesta_fuente&quot;: &quot;CC BY-SA 4.0&quot;
+}</pre><p><a href="https://gaming.stackexchange.com/questions/412554/is-ender-dragon-egg-the-only-item-that-can-be-gathered-once-per-world">Publicación original (requiere internet)</a></p></details>
+<details class="muestra" data-intencion="encantar_equipo"><summary>¿Irrompibilidad cambia la experiencia necesaria para reparar por completo el equipo con Reparación? — encantar_equipo</summary><pre>{
+  &quot;tipo&quot;: &quot;muestra del foro; copia para exposición, no registro nuevo&quot;,
+  &quot;id_pregunta&quot;: &quot;409094&quot;,
+  &quot;intencion&quot;: &quot;encantar_equipo&quot;,
+  &quot;topico&quot;: &quot;Minecraft Java Edition / Supervivencia&quot;,
+  &quot;utterance_original&quot;: &quot;Does the Unbreaking Enchantment affect how much exp is needed to fully repair equipment with the mending enchantment?&quot;,
+  &quot;utterance_es&quot;: &quot;¿Irrompibilidad cambia la experiencia necesaria para reparar por completo el equipo con Reparación?&quot;,
+  &quot;consulta_es&quot;: &quot;¿Irrompibilidad cambia la experiencia necesaria para reparar por completo el equipo con Reparación?&quot;,
+  &quot;palabras_clave_es&quot;: &quot;Irrompibilidad | Reparación | experiencia&quot;,
+  &quot;id_frase&quot;: &quot;arqade-409094-es&quot;,
+  &quot;id_respuesta&quot;: &quot;respuesta-409094&quot;,
+  &quot;respuesta_es&quot;: &quot;Irrompibilidad reduce las ocasiones en que el objeto pierde durabilidad. No cambia la experiencia que Reparación necesita para restaurar una misma cantidad de durabilidad ya perdida.&quot;,
+  &quot;estado_revision&quot;: &quot;redactada_con_fuente&quot;,
+  &quot;version_minecraft&quot;: &quot;&quot;,
+  &quot;url_pregunta&quot;: &quot;https://gaming.stackexchange.com/questions/409094/does-the-unbreaking-enchantment-affect-how-much-exp-is-needed-to-fully-repair-eq&quot;,
+  &quot;autor_pregunta&quot;: &quot;Sidney&quot;,
+  &quot;licencia_pregunta&quot;: &quot;CC BY-SA 4.0&quot;,
+  &quot;url_respuesta_fuente&quot;: &quot;https://gaming.stackexchange.com/a/409099&quot;,
+  &quot;autor_respuesta_fuente&quot;: &quot;Akioweh&quot;,
+  &quot;licencia_respuesta_fuente&quot;: &quot;CC BY-SA 4.0&quot;
+}</pre><p><a href="https://gaming.stackexchange.com/questions/409094/does-the-unbreaking-enchantment-affect-how-much-exp-is-needed-to-fully-repair-eq">Publicación original (requiere internet)</a></p></details>
+<details class="muestra" data-intencion="buscar_diamantes"><summary>¿Dejó de funcionar el método de las manchas de arcilla y grava para encontrar diamantes en Minecraft 1.20? — buscar_diamantes</summary><pre>{
+  &quot;tipo&quot;: &quot;muestra del foro; copia para exposición, no registro nuevo&quot;,
+  &quot;id_pregunta&quot;: &quot;405491&quot;,
+  &quot;intencion&quot;: &quot;buscar_diamantes&quot;,
+  &quot;topico&quot;: &quot;Minecraft Java Edition / Supervivencia&quot;,
+  &quot;utterance_original&quot;: &quot;Is the clay and gravel patch method to find diamonds patched in 1.20 minecraft?&quot;,
+  &quot;utterance_es&quot;: &quot;¿Dejó de funcionar el método de las manchas de arcilla y grava para encontrar diamantes en Minecraft 1.20?&quot;,
+  &quot;consulta_es&quot;: &quot;¿Dejó de funcionar el método de las manchas de arcilla y grava para encontrar diamantes en Minecraft 1.20?&quot;,
+  &quot;palabras_clave_es&quot;: &quot;diamantes | arcilla | grava | 1.20&quot;,
+  &quot;id_frase&quot;: &quot;arqade-405491-es&quot;,
+  &quot;id_respuesta&quot;: &quot;respuesta-405491&quot;,
+  &quot;respuesta_es&quot;: &quot;No cuentes con ese truco como garantía. Dime la versión exacta y si buscas una estrategia de minería normal, porque las correlaciones entre arcilla y minerales cambian con la generación del mundo.&quot;,
+  &quot;estado_revision&quot;: &quot;aclaracion_contextual&quot;,
+  &quot;version_minecraft&quot;: &quot;1.20&quot;,
+  &quot;url_pregunta&quot;: &quot;https://gaming.stackexchange.com/questions/405491/is-the-clay-and-gravel-patch-method-to-find-diamonds-patched-in-1-20-minecraft&quot;,
+  &quot;autor_pregunta&quot;: &quot;Bo1nkers1&quot;,
+  &quot;licencia_pregunta&quot;: &quot;CC BY-SA 4.0&quot;,
+  &quot;url_respuesta_fuente&quot;: &quot;https://gaming.stackexchange.com/a/405494&quot;,
+  &quot;autor_respuesta_fuente&quot;: &quot;pinckerman&quot;,
+  &quot;licencia_respuesta_fuente&quot;: &quot;CC BY-SA 4.0&quot;
+}</pre><p><a href="https://gaming.stackexchange.com/questions/405491/is-the-clay-and-gravel-patch-method-to-find-diamonds-patched-in-1-20-minecraft">Publicación original (requiere internet)</a></p></details>
+<details class="muestra" data-intencion="sobrevivir_nether"><summary>¿Cómo encuentro bastiones? — sobrevivir_nether</summary><pre>{
+  &quot;tipo&quot;: &quot;muestra del foro; copia para exposición, no registro nuevo&quot;,
+  &quot;id_pregunta&quot;: &quot;397522&quot;,
+  &quot;intencion&quot;: &quot;sobrevivir_nether&quot;,
+  &quot;topico&quot;: &quot;Minecraft Java Edition / Supervivencia&quot;,
+  &quot;utterance_original&quot;: &quot;How do I find bastions?&quot;,
+  &quot;utterance_es&quot;: &quot;¿Cómo encuentro bastiones?&quot;,
+  &quot;consulta_es&quot;: &quot;¿Cómo encuentro bastiones?&quot;,
+  &quot;palabras_clave_es&quot;: &quot;bastiones | localización | Nether&quot;,
+  &quot;id_frase&quot;: &quot;arqade-397522-es&quot;,
+  &quot;id_respuesta&quot;: &quot;respuesta-397522&quot;,
+  &quot;respuesta_es&quot;: &quot;Busca bastiones explorando el Nether. Como alternativa, un localizador de semillas puede mostrar sus posiciones si eliges bien la edición y la versión. La fuente señala que no se generan en deltas de basalto.&quot;,
+  &quot;estado_revision&quot;: &quot;redactada_con_fuente&quot;,
+  &quot;version_minecraft&quot;: &quot;&quot;,
+  &quot;url_pregunta&quot;: &quot;https://gaming.stackexchange.com/questions/397522/how-do-i-find-bastions&quot;,
+  &quot;autor_pregunta&quot;: &quot;DialFrost&quot;,
+  &quot;licencia_pregunta&quot;: &quot;CC BY-SA 4.0&quot;,
+  &quot;url_respuesta_fuente&quot;: &quot;https://gaming.stackexchange.com/a/397525&quot;,
+  &quot;autor_respuesta_fuente&quot;: &quot;Timmy Jim&quot;,
+  &quot;licencia_respuesta_fuente&quot;: &quot;CC BY-SA 4.0&quot;
+}</pre><p><a href="https://gaming.stackexchange.com/questions/397522/how-do-i-find-bastions">Publicación original (requiere internet)</a></p></details>
+<details class="muestra" data-intencion="hacer_portal_nether"><summary>Los portales del techo del Nether no se enlazan. — hacer_portal_nether</summary><pre>{
+  &quot;tipo&quot;: &quot;muestra del foro; copia para exposición, no registro nuevo&quot;,
+  &quot;id_pregunta&quot;: &quot;395407&quot;,
+  &quot;intencion&quot;: &quot;hacer_portal_nether&quot;,
+  &quot;topico&quot;: &quot;Minecraft Java Edition / Supervivencia&quot;,
+  &quot;utterance_original&quot;: &quot;Minecraft Nether ceiling - portals not linking&quot;,
+  &quot;utterance_es&quot;: &quot;Los portales del techo del Nether no se enlazan.&quot;,
+  &quot;consulta_es&quot;: &quot;Los portales del techo del Nether no se enlazan.&quot;,
+  &quot;palabras_clave_es&quot;: &quot;portales | techo del Nether | enlace&quot;,
+  &quot;id_frase&quot;: &quot;arqade-395407-es&quot;,
+  &quot;id_respuesta&quot;: &quot;respuesta-395407&quot;,
+  &quot;respuesta_es&quot;: &quot;Dime la versión y las coordenadas completas de los dos portales. La conversión de ocho a uno se aplica a X y Z, mientras que la altura también puede influir al elegir entre portales cercanos.&quot;,
+  &quot;estado_revision&quot;: &quot;aclaracion_contextual&quot;,
+  &quot;version_minecraft&quot;: &quot;&quot;,
+  &quot;url_pregunta&quot;: &quot;https://gaming.stackexchange.com/questions/395407/minecraft-nether-ceiling-portals-not-linking&quot;,
+  &quot;autor_pregunta&quot;: &quot;Eutopia_&quot;,
+  &quot;licencia_pregunta&quot;: &quot;CC BY-SA 4.0&quot;,
+  &quot;url_respuesta_fuente&quot;: &quot;https://gaming.stackexchange.com/a/395428&quot;,
+  &quot;autor_respuesta_fuente&quot;: &quot;xTerrene&quot;,
+  &quot;licencia_respuesta_fuente&quot;: &quot;CC BY-SA 4.0&quot;
+}</pre><p><a href="https://gaming.stackexchange.com/questions/395407/minecraft-nether-ceiling-portals-not-linking">Publicación original (requiere internet)</a></p></details>
+<details class="muestra" data-intencion="minar_recursos"><summary>¿Cómo consigo que los bloques de champiñón se suelten al minarlos? — minar_recursos</summary><pre>{
+  &quot;tipo&quot;: &quot;muestra del foro; copia para exposición, no registro nuevo&quot;,
+  &quot;id_pregunta&quot;: &quot;378619&quot;,
+  &quot;intencion&quot;: &quot;minar_recursos&quot;,
+  &quot;topico&quot;: &quot;Minecraft Java Edition / Supervivencia&quot;,
+  &quot;utterance_original&quot;: &quot;How do I get mushroom blocks to drop when mined?&quot;,
+  &quot;utterance_es&quot;: &quot;¿Cómo consigo que los bloques de champiñón se suelten al minarlos?&quot;,
+  &quot;consulta_es&quot;: &quot;¿Cómo consigo que los bloques de champiñón se suelten al minarlos?&quot;,
+  &quot;palabras_clave_es&quot;: &quot;bloques de champiñón | minería | obtención&quot;,
+  &quot;id_frase&quot;: &quot;arqade-378619-es&quot;,
+  &quot;id_respuesta&quot;: &quot;respuesta-378619&quot;,
+  &quot;respuesta_es&quot;: &quot;Para recoger el bloque de champiñón necesitas una herramienta con Toque de Seda. Romperlo sin ese encantamiento puede soltar champiñones, en vez del bloque que quieres conservar.&quot;,
+  &quot;estado_revision&quot;: &quot;redactada_con_fuente&quot;,
+  &quot;version_minecraft&quot;: &quot;&quot;,
+  &quot;url_pregunta&quot;: &quot;https://gaming.stackexchange.com/questions/378619/how-do-i-get-mushroom-blocks-to-drop-when-mined&quot;,
+  &quot;autor_pregunta&quot;: &quot;youshallnotpass&quot;,
+  &quot;licencia_pregunta&quot;: &quot;CC BY-SA 4.0&quot;,
+  &quot;url_respuesta_fuente&quot;: &quot;https://gaming.stackexchange.com/a/378620&quot;,
+  &quot;autor_respuesta_fuente&quot;: &quot;Penguin&quot;,
+  &quot;licencia_respuesta_fuente&quot;: &quot;CC BY-SA 4.0&quot;
+}</pre><p><a href="https://gaming.stackexchange.com/questions/378619/how-do-i-get-mushroom-blocks-to-drop-when-mined">Publicación original (requiere internet)</a></p></details>
+<details class="muestra" data-intencion="conseguir_comida"><summary>¿Para qué sirven las patatas venenosas en Minecraft? — conseguir_comida</summary><pre>{
+  &quot;tipo&quot;: &quot;muestra del foro; copia para exposición, no registro nuevo&quot;,
+  &quot;id_pregunta&quot;: &quot;375623&quot;,
+  &quot;intencion&quot;: &quot;conseguir_comida&quot;,
+  &quot;topico&quot;: &quot;Minecraft Java Edition / Supervivencia&quot;,
+  &quot;utterance_original&quot;: &quot;Is there any use to poisonous potatoes in Minecraft?&quot;,
+  &quot;utterance_es&quot;: &quot;¿Para qué sirven las patatas venenosas en Minecraft?&quot;,
+  &quot;consulta_es&quot;: &quot;¿Para qué sirven las patatas venenosas en Minecraft?&quot;,
+  &quot;palabras_clave_es&quot;: &quot;patatas venenosas | comida | usos&quot;,
+  &quot;id_frase&quot;: &quot;arqade-375623-es&quot;,
+  &quot;id_respuesta&quot;: &quot;respuesta-375623&quot;,
+  &quot;respuesta_es&quot;: &quot;Las patatas venenosas se pueden comer, pero pueden aplicar Veneno. La fuente menciona leche para quitar el efecto. Para una provisión habitual, conviene reservar alimentos que no tengan ese riesgo.&quot;,
+  &quot;estado_revision&quot;: &quot;redactada_con_fuente&quot;,
+  &quot;version_minecraft&quot;: &quot;&quot;,
+  &quot;url_pregunta&quot;: &quot;https://gaming.stackexchange.com/questions/375623/is-there-any-use-to-poisonous-potatoes-in-minecraft&quot;,
+  &quot;autor_pregunta&quot;: &quot;DREADLORD XD&quot;,
+  &quot;licencia_pregunta&quot;: &quot;CC BY-SA 4.0&quot;,
+  &quot;url_respuesta_fuente&quot;: &quot;https://gaming.stackexchange.com/a/375626&quot;,
+  &quot;autor_respuesta_fuente&quot;: &quot;user258450&quot;,
+  &quot;licencia_respuesta_fuente&quot;: &quot;CC BY-SA 4.0&quot;
+}</pre><p><a href="https://gaming.stackexchange.com/questions/375623/is-there-any-use-to-poisonous-potatoes-in-minecraft">Publicación original (requiere internet)</a></p></details>
+</div><script>function filtrar(){const q=document.getElementById('busqueda').value.toLocaleLowerCase();const i=document.getElementById('intencion').value;let n=0;document.querySelectorAll('.muestra').forEach(d=>{d.hidden=!!((i&&d.dataset.intencion!==i)||(q&&!d.textContent.toLocaleLowerCase().includes(q)));if(!d.hidden)n++});document.getElementById('cantidad').textContent=n+' ejemplos visibles'}document.getElementById('busqueda').addEventListener('input',filtrar);document.getElementById('intencion').addEventListener('change',filtrar);filtrar();</script>
+<h2 id="flujo">5. Seguir una pregunta hasta su respuesta</h2><ol class="pasos"><li>Mensaje</li><li>Normalización y contexto</li><li>Reglas y memoria</li><li>Datos o recuperación</li><li>Respuesta directa o IA local</li><li>Fuentes e imágenes</li><li>Guardar turno</li></ol>
+<p>TF-IDF compara palabras y caracteres. El árbol propone una etiqueta para desempatar candidatos relacionados; no redacta la explicación ni garantiza que sea verdadera. Ollama puede redactar con referencias locales cuando se necesita; no responde todas las consultas y no sustituye el corpus.</p>
+<p>Estas trazas se ejecutaron con el motor real, sin modelo generativo y con SQLite temporal para no modificar tu historial. Sirven para explicar el flujo, no como evaluación independiente.</p>
+<details><summary>¿Cómo hago un pico de diamante?</summary><pre>{
+  &quot;pregunta&quot;: &quot;¿Cómo hago un pico de diamante?&quot;,
+  &quot;consulta_con_contexto&quot;: &quot;¿Cómo hago un pico de diamante?&quot;,
+  &quot;id_respuesta_elegido&quot;: &quot;receta-pickaxe-diamond&quot;,
+  &quot;estado&quot;: &quot;sintesis_basica_documentada&quot;,
+  &quot;intencion&quot;: &quot;fabricar_construir&quot;,
+  &quot;respuesta&quot;: &quot;Para fabricar pico de diamante necesitas 3 diamantes y 2 palos.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\nM | M | M\n— | P | —\n— | P | —&quot;,
+  &quot;fuentes&quot;: [
+    &quot;https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe&quot;
+  ],
+  &quot;generacion_ollama&quot;: false,
+  &quot;memoria&quot;: &quot;SQLite temporal :memory:&quot;
+}</pre></details>
+<details><summary>¿Y uno de piedra?</summary><pre>{
+  &quot;pregunta&quot;: &quot;¿Y uno de piedra?&quot;,
+  &quot;consulta_con_contexto&quot;: &quot;¿Cómo hago un pico de diamante? ¿Y uno de piedra?&quot;,
+  &quot;id_respuesta_elegido&quot;: &quot;receta-pickaxe-stone&quot;,
+  &quot;estado&quot;: &quot;sintesis_basica_documentada&quot;,
+  &quot;intencion&quot;: &quot;fabricar_construir&quot;,
+  &quot;respuesta&quot;: &quot;Para fabricar pico de piedra necesitas 3 adoquines y 2 palos.\n\nColócalos en una mesa de trabajo (M = material, P = palo, — = vacío):\nM | M | M\n— | P | —\n— | P | —&quot;,
+  &quot;fuentes&quot;: [
+    &quot;https://www.minecraft.net/es-mx/article/taking-inventory-pickaxe&quot;
+  ],
+  &quot;generacion_ollama&quot;: false,
+  &quot;memoria&quot;: &quot;SQLite temporal :memory:&quot;
+}</pre></details>
+<details><summary>¿Cuántos biomas hay en Java 26.1?</summary><pre>{
+  &quot;pregunta&quot;: &quot;¿Cuántos biomas hay en Java 26.1?&quot;,
+  &quot;consulta_con_contexto&quot;: &quot;¿Cuántos biomas hay en Java 26.1?&quot;,
+  &quot;id_respuesta_elegido&quot;: &quot;biomas-cantidad-26.1&quot;,
+  &quot;estado&quot;: &quot;dato_enciclopedia&quot;,
+  &quot;intencion&quot;: &quot;explorar_mundo&quot;,
+  &quot;respuesta&quot;: &quot;En Java 26.1, el catálogo registra 65 biomas contando The Void (El Vacío), que no se genera como bioma normal. Sin contarlo, son 64 biomas: 54 del Overworld, 5 del Nether y 5 del End.\n\nEsto cuenta tipos de bioma, no cuántas zonas aparecen en tu semilla. El total puede cambiar según la versión, la edición y los mods.&quot;,
+  &quot;fuentes&quot;: [
+    &quot;https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/biomes.json&quot;
+  ],
+  &quot;generacion_ollama&quot;: false,
+  &quot;memoria&quot;: &quot;SQLite temporal :memory:&quot;
+}</pre></details>
+<p>Las recetas de los dos primeros ejemplos se generan desde tablas de <code>juego.py</code>; no son frases extraídas del foro. El cambio a piedra conserva la intención y sustituye el material. El ejemplo de biomas procede de fichas calculadas y expresa su versión.</p>
+<h3>Relación con la materia</h3><p>Las funciones de normalización permiten transformar texto; <code>map</code> y <code>filter</code> se usan para transformar y seleccionar registros; los predicados combinan condiciones; y la recursividad permite resolver varias preguntas explícitas por separado. <code>temas_aplicados.md</code> localiza ejemplos. Es una aplicación híbrida en Python: no se presenta como un motor Prolog ni como un programa puramente funcional.</p><h2 id="memoria">6. Corpus, historial y aprendizaje personal</h2><table><tr><th>Parte</th><th>Ubicación</th><th>Qué hace</th></tr>
+<tr><td>Conocimiento documental</td><td>CSV, JSON y tablas de código</td><td>Información compartida que consulta el motor.</td></tr>
+<tr><td>Historial y contexto</td><td>Tablas SQLite <code>chats</code> y <code>turnos</code></td><td>Conserva las conversaciones y permite retomarlas.</td></tr>
+<tr><td>Datos enseñados</td><td>Tabla <code>conocimientos</code></td><td>Recuerda datos de la partida marcados como enseñados por el usuario.</td></tr>
+<tr><td>Retroalimentación</td><td>Tabla <code>expresiones</code></td><td>Asocia una forma útil de preguntar con una respuesta disponible.</td></tr></table>
+<p>El archivo real es <code>data/memoria.sqlite3</code>. Está excluido de Git. Para exponer la estructura basta mostrar <code>memoria.py</code> o una demostración temporal: no necesitas publicar conversaciones. El enlace del espacio identifica una memoria del navegador; no equivale a una cuenta con contraseña.</p>
+<p><strong>Preguntar no reentrena automáticamente el modelo.</strong> Más historial no significa más hechos verificados. El árbol se ajusta al cargar el corpus; las memorias personales se consultan aparte.</p>
+<h2>7. Fuentes, versiones y licencias</h2><ul>
+<li>Arqade: URL, ID y licencia de cada publicación; no todas las publicaciones tienen la misma licencia.</li>
+<li>Wiki en español: revisión concreta y atribución colectiva. La API declaró CC BY-NC-SA 3.0; consulta los créditos.</li>
+<li>PrismarineJS: datos estructurados, con versión de juego. Los nombres y recursos de Mojang conservan sus derechos propios.</li>
+<li>Guías oficiales: extractos breves, no artículos completos ni permisos de reutilización ilimitados.</li>
+<li>Chunkbase: enlace de consulta con semilla y plataforma; el chatbot no calcula ni verifica por sí mismo todas las coordenadas de una semilla.</li></ul>
+<p>Créditos para mostrar: <a href="../fuentes_ampliadas/CREDITOS.md">fuentes_ampliadas/CREDITOS.md</a>, <a href="../fuentes_complementarias/README.md">fuentes_complementarias/README.md</a>, <a href="../catalogo_juego/CREDITOS.md">catalogo_juego/CREDITOS.md</a>, <a href="../assets/minecraft/CREDITOS.md">assets/minecraft/CREDITOS.md</a>.</p>
+<h2 id="guion">8. Guion oral de 8 a 10 minutos</h2><div class="guion">
+<h3>Inicio y demostración (2 minutos)</h3><p>«Mi proyecto es un chatbot de Minecraft. Se puede escribir libremente y responde con información de un corpus local. Primero voy a mostrar una receta y luego cambiar el material para comprobar que mantiene el contexto. Las fuentes aparecen debajo de la respuesta.»</p>
+<h3>Origen y selección (2 minutos)</h3><p>«La primera colección tenía 5000 títulos de preguntas de Arqade. No eran 5000 respuestas. De ahí se seleccionaron 819 candidatos para anotar y se aprobaron 353 por alcance. Después de revisar contexto quedaron 344 consultas preparadas; una respuesta sigue en borrador, por lo que se activan 343 registros del foro.»</p>
+<h3>Campos y relación (2 minutos)</h3><p>«Aquí está la frase original, su traducción, la intención y las palabras clave. El campo id_respuesta conecta esta consulta con su respuesta. También se guardan la fuente, la versión y la licencia. Las palabras clave ayudan a buscar, pero no bastan para entender toda la pregunta.»</p>
+<h3>Ampliaciones y motor (2 minutos)</h3><p>«La base se amplió con recetas, fichas del juego, recomendaciones y fragmentos de la Wiki. Por eso el total activo es mayor, pero no significa que todo sea raspado de foros. Las reglas atienden casos claros; si hace falta se recuperan documentos y el modelo local puede redactar con esas referencias.»</p>
+<h3>Memoria y límites (1 a 2 minutos)</h3><p>«El historial se guarda aparte en SQLite. Recordar dónde está mi base no equivale a entrenar otra vez la IA. También registré pruebas y errores corregidos. El chatbot funciona sin internet después de instalarlo, aunque abrir las fuentes externas sí requiere conexión. Todavía puede no tener información suficiente para alguna consulta.»</p>
+</div><h2 id="preguntas">9. Preguntas que pueden hacerte</h2><details><summary>¿Dónde están el tópico, las frases y las palabras clave?</summary><p>En los CSV del corpus original y preparado. Abre un ejemplo en la sección 4 para señalar los nombres reales de los campos.</p></details>
+<details><summary>¿Todo lo que descargaste está siendo utilizado?</summary><p>No. Hay material inicial, descartes, borradores y publicaciones pendientes. El motor utiliza la base activa descrita en el desglose, no todos los archivos descargados indiscriminadamente.</p></details>
+<details><summary>¿El chatbot es un árbol de decisión?</summary><p>Es un sistema híbrido: reglas, recuperación, datos estructurados y un modelo local opcional. El árbol apoya la clasificación del tópico; no genera todas las respuestas.</p></details>
+<details><summary>¿Cómo compruebas que no inventa?</summary><p>Se conservan fuentes y versiones, se usan respuestas directas para datos claros y se descartan ciertas generaciones sin respaldo. Eso reduce errores, pero no demuestra que toda respuesta sea verdadera. Se muestran también las limitaciones y fallos de las pruebas.</p></details>
+<details><summary>¿Qué subiste a GitHub y qué permanece local?</summary><p>Se publican código, corpus preparado, créditos, recursos necesarios y evaluaciones sintéticas. Los originales de data/, las conversaciones SQLite y los pesos de Ollama quedan fuera. El historial personal no debe formar parte del repositorio.</p></details>
+<details><summary>¿La investigación de cuatro firmas es la rúbrica de este proyecto?</summary><p>No se ha confirmado eso. Esta guía presenta funcionamiento y estructura; los criterios finales de calificación del proyecto deben contrastarse con la rúbrica que entregue el profesor.</p></details>
+<h2>10. Antes de exponer</h2><ol><li>Abre la carpeta correcta: GithubCorpusChatbot.</li><li>Ejecuta <code>python -m streamlit run app.py</code> y prueba una conversación breve.</li><li>Abre esta guía y deja a mano los CSV y JSON que vas a señalar.</li><li>Usa un chat de demostración, sin datos personales.</li><li>Explica primero lo que funciona directamente; indica que Ollama puede tardar.</li><li>Conserva una copia local: GitHub no incluye tu memoria ni los modelos instalados.</li></ol>
+<p>Archivos de apoyo: <a href="inventario_corpus.json">Inventario calculado y hashes</a>, <a href="ejemplos_anotados.json">Muestras anotadas</a> y <a href="traza_consultas.json">Trazas del motor</a>. Para regenerarlos: <code>python preparar_presentacion_corpus.py</code>. Esta orden no descarga páginas ni modifica conversaciones reales.</p>
+</html>

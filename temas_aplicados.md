@@ -1,5 +1,7 @@
 # Temas aplicados al chatbot
 
+Para la exposición del estado actual del corpus consulta [la guía de archivos y ejemplos](presentacion/guia_corpus.html). Este documento explica la relación técnica con la materia; no sustituye el temario o la rúbrica del profesor.
+
 La correspondencia se basa en los ejercicios disponibles del proyecto y en las
 conversaciones consultadas sobre corpus, intenciones e inferencia. La lista formal
 del temario del profesor puede servir después para comprobar otros requisitos.
